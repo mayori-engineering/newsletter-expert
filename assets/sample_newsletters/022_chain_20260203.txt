@@ -1,0 +1,71 @@
+From: "Chain Brief" <news@chainbrief.example>
+To: miguel@example.com
+Subject: Chain Brief #104: Validators on Base approved proposal AFEZ-6, whi
+Date: Tue, 03 Feb 2026 07:13:00 GMT
+Message-ID: <d86a59a1120e.22@chainbrief.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://chainbrief.example/unsubscribe?u=d86a59a1120e>
+Content-Type: multipart/alternative; boundary="==bd86a59a1120e=="
+
+--==bd86a59a1120e==
+Content-Type: text/plain; charset=utf-8
+
+Chain Brief - Issue 104
+
+## Validators on Base approved proposal AFEZ-6, which raises the block ga
+Validators on Base approved proposal AFEZ-6, which raises the block gas limit by 27%. Kenji Arai argued the change mostly benefits stablecoin settlement volume.
+Read more: https://chainbrief.example/r?u=d86a59a1120e
+
+## Xandro launched a Arbitrum indexer that cuts reorg detection time to 5
+Xandro launched a Arbitrum indexer that cuts reorg detection time to 5 seconds. The indexer exposes a webhook for confirmed deposits and a separate one for reversals.
+Read more: https://chainbrief.example/r?u=d86a59a1120e
+
+## Ivorline disclosed an exploit that drained $59M from a bridge contract
+Ivorline disclosed an exploit that drained $59M from a bridge contract. Funds were frozen within 44 hours after Tomasz Wiel coordinated with three exchanges.
+Read more: https://chainbrief.example/r?u=d86a59a1120e
+
+Thanks for reading. Reply to this email if you have a tip for next week.
+--
+You are receiving this email because you subscribed to Chain Brief.
+Unsubscribe: https://chainbrief.example/unsubscribe?u=d86a59a1120e | Manage preferences: https://chainbrief.example/prefs?u=d86a59a1120e
+To cancel your subscription at any time, click unsubscribe. Chain Brief Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==bd86a59a1120e==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>Chain Brief</h1></div>
+<p style=3D"display:none">Preview: Validators on Base approved proposal AFE=
+Z-6, which raises the block ga</p>
+<h2>Validators on Base approved proposal AFEZ-6, which raises the block ga<=
+/h2><p class=3D"col">Validators on Base approved proposal AFEZ-6, which rai=
+ses the block gas limit by 27%. Kenji Arai argued the change mostly benefit=
+s stablecoin settlement volume. <a href=3D"https://chainbrief.example/r?u=
+=3Dd86a59a1120e&l=3D226">Read more</a></p>
+<h2>Xandro launched a Arbitrum indexer that cuts reorg detection time to 5<=
+/h2><p class=3D"col">Xandro launched a Arbitrum indexer that cuts reorg det=
+ection time to 5 seconds. The indexer exposes a webhook for confirmed depos=
+its and a separate one for reversals. <a href=3D"https://chainbrief.example=
+/r?u=3Dd86a59a1120e&l=3D405">Read more</a></p>
+<h2>Ivorline disclosed an exploit that drained $59M from a bridge contract<=
+/h2><p class=3D"col">Ivorline disclosed an exploit that drained $59M from a=
+ bridge contract. Funds were frozen within 44 hours after Tomasz Wiel coord=
+inated with three exchanges. <a href=3D"https://chainbrief.example/r?u=3Dd8=
+6a59a1120e&l=3D614">Read more</a></p>
+<p>Thanks for reading. Reply to this email if you have a tip for next week.=
+</p>
+<img src=3D"https://chainbrief.example/open.gif?u=3Dd86a59a1120e" width=3D"=
+1" height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/d86a59a1120e.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://chainbrief.example/unsub=
+scribe?u=3Dd86a59a1120e">Unsubscribe</a> =C2=B7 <a href=3D"https://chainbri=
+ef.example/prefs">Manage preferences</a><br>Chain Brief Media LLC, 548 Mark=
+et St, San Francisco, CA 94104. You can cancel your subscription at any tim=
+e.</td></tr></table>
+</body></html>
+--==bd86a59a1120e==--

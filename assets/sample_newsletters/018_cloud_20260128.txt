@@ -1,0 +1,63 @@
+From: "Cloud Native Weekly" <hello@cnweekly.example>
+To: miguel@example.com
+Subject: Cloud Native Weekly #103: Kubernetes SIG HPX shipped a proposal for topolo
+Date: Wed, 28 Jan 2026 07:41:00 GMT
+Message-ID: <6a5ebf5ae7e6.18@cnweekly.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://cnweekly.example/unsubscribe?u=6a5ebf5ae7e6>
+Content-Type: multipart/alternative; boundary="==b6a5ebf5ae7e6=="
+
+--==b6a5ebf5ae7e6==
+Content-Type: text/plain; charset=utf-8
+
+Cloud Native Weekly - Issue 103
+
+## Kubernetes SIG HPX shipped a proposal for topology-aware autoscaling
+Kubernetes SIG HPX shipped a proposal for topology-aware autoscaling. Early adopters at Zephira saw a 59% drop in cross-zone egress costs over 7 weeks.
+Read more: https://cnweekly.example/r?u=6a5ebf5ae7e6
+
+## Arvexa moved 68% of its workloads off a managed queue onto self-hosted
+Arvexa moved 68% of its workloads off a managed queue onto self-hosted NATS. The postmortem credits idempotent consumers and a dead-letter budget for the zero-downtime cutover.
+Read more: https://cnweekly.example/r?u=6a5ebf5ae7e6
+
+Quick housekeeping: we moved our send time to 7am Pacific.
+--
+You are receiving this email because you subscribed to Cloud Native Weekly.
+Unsubscribe: https://cnweekly.example/unsubscribe?u=6a5ebf5ae7e6 | Manage preferences: https://cnweekly.example/prefs?u=6a5ebf5ae7e6
+To cancel your subscription at any time, click unsubscribe. Cloud Native Weekly Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==b6a5ebf5ae7e6==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: base64
+
+PGh0bWw+PGhlYWQ+PHN0eWxlPmJvZHl7Zm9udC1mYW1pbHk6SGVsdmV0aWNhLEFyaWFsO2NvbG9y
+OiMyMjJ9LmhkcntiYWNrZ3JvdW5kOiMwYjV9IEBtZWRpYSAobWF4LXdpZHRoOjYwMHB4KXsuY29s
+e3dpZHRoOjEwMCUhaW1wb3J0YW50fX08L3N0eWxlPjwvaGVhZD48Ym9keT4KPGRpdiBjbGFzcz0i
+aGRyIj48aDE+Q2xvdWQgTmF0aXZlIFdlZWtseTwvaDE+PC9kaXY+CjxwIHN0eWxlPSJkaXNwbGF5
+Om5vbmUiPlByZXZpZXc6IEt1YmVybmV0ZXMgU0lHIEhQWCBzaGlwcGVkIGEgcHJvcG9zYWwgZm9y
+IHRvcG9sb2d5LWF3YXJlIGF1dG9zY2FsaW5nPC9wPgo8aDI+S3ViZXJuZXRlcyBTSUcgSFBYIHNo
+aXBwZWQgYSBwcm9wb3NhbCBmb3IgdG9wb2xvZ3ktYXdhcmUgYXV0b3NjYWxpbmc8L2gyPjxwIGNs
+YXNzPSJjb2wiPkt1YmVybmV0ZXMgU0lHIEhQWCBzaGlwcGVkIGEgcHJvcG9zYWwgZm9yIHRvcG9s
+b2d5LWF3YXJlIGF1dG9zY2FsaW5nLiBFYXJseSBhZG9wdGVycyBhdCBaZXBoaXJhIHNhdyBhIDU5
+JSBkcm9wIGluIGNyb3NzLXpvbmUgZWdyZXNzIGNvc3RzIG92ZXIgNyB3ZWVrcy4gPGEgaHJlZj0i
+aHR0cHM6Ly9jbndlZWtseS5leGFtcGxlL3I/dT02YTVlYmY1YWU3ZTYmbD0zMTAiPlJlYWQgbW9y
+ZTwvYT48L3A+CjxoMj5BcnZleGEgbW92ZWQgNjglIG9mIGl0cyB3b3JrbG9hZHMgb2ZmIGEgbWFu
+YWdlZCBxdWV1ZSBvbnRvIHNlbGYtaG9zdGVkPC9oMj48cCBjbGFzcz0iY29sIj5BcnZleGEgbW92
+ZWQgNjglIG9mIGl0cyB3b3JrbG9hZHMgb2ZmIGEgbWFuYWdlZCBxdWV1ZSBvbnRvIHNlbGYtaG9z
+dGVkIE5BVFMuIFRoZSBwb3N0bW9ydGVtIGNyZWRpdHMgaWRlbXBvdGVudCBjb25zdW1lcnMgYW5k
+IGEgZGVhZC1sZXR0ZXIgYnVkZ2V0IGZvciB0aGUgemVyby1kb3dudGltZSBjdXRvdmVyLiA8YSBo
+cmVmPSJodHRwczovL2Nud2Vla2x5LmV4YW1wbGUvcj91PTZhNWViZjVhZTdlNiZsPTY2NSI+UmVh
+ZCBtb3JlPC9hPjwvcD4KPHA+V2UgcmVhZCBldmVyeSByZXBseSwgZXZlbiB0aGUgYW5ncnkgb25l
+cy48L3A+CjxpbWcgc3JjPSJodHRwczovL2Nud2Vla2x5LmV4YW1wbGUvb3Blbi5naWY/dT02YTVl
+YmY1YWU3ZTYiIHdpZHRoPSIxIiBoZWlnaHQ9IjEiIGFsdD0iIiBzdHlsZT0iZGlzcGxheTpub25l
+Ij4KPGltZyBzcmM9Imh0dHBzOi8vcHgubWFpbHRyYWNrLmV4YW1wbGUvdC82YTVlYmY1YWU3ZTYu
+cG5nIiB3aWR0aD0iMSIgaGVpZ2h0PSIxIj4KPHRhYmxlIGNsYXNzPSJmb290ZXIiPjx0cj48dGQ+
+PGEgaHJlZj0iaHR0cHM6Ly9jbndlZWtseS5leGFtcGxlL3Vuc3Vic2NyaWJlP3U9NmE1ZWJmNWFl
+N2U2Ij5VbnN1YnNjcmliZTwvYT4gwrcgPGEgaHJlZj0iaHR0cHM6Ly9jbndlZWtseS5leGFtcGxl
+L3ByZWZzIj5NYW5hZ2UgcHJlZmVyZW5jZXM8L2E+PGJyPkNsb3VkIE5hdGl2ZSBXZWVrbHkgTWVk
+aWEgTExDLCA1NDggTWFya2V0IFN0LCBTYW4gRnJhbmNpc2NvLCBDQSA5NDEwNC4gWW91IGNhbiBj
+YW5jZWwgeW91ciBzdWJzY3JpcHRpb24gYXQgYW55IHRpbWUuPC90ZD48L3RyPjwvdGFibGU+Cjwv
+Ym9keT48L2h0bWw+
+
+--==b6a5ebf5ae7e6==--

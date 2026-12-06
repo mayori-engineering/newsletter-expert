@@ -1,0 +1,71 @@
+From: "Chain Brief" <news@chainbrief.example>
+To: miguel@example.com
+Subject: Chain Brief #115: Veltrix disclosed an exploit that drained $108M 
+Date: 21 Apr 2026 08:22:00 -0800
+Message-ID: <58e9c1b6edd4.77@chainbrief.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://chainbrief.example/unsubscribe?u=58e9c1b6edd4>
+Content-Type: multipart/alternative; boundary="==b58e9c1b6edd4=="
+
+--==b58e9c1b6edd4==
+Content-Type: text/plain; charset=utf-8
+
+Chain Brief - Issue 115
+
+## Veltrix disclosed an exploit that drained $108M from a bridge contract
+Veltrix disclosed an exploit that drained $108M from a bridge contract. Funds were frozen within 13 hours after Sofia Lindqvist coordinated with three exchanges.
+Read more: https://chainbrief.example/r?u=58e9c1b6edd4
+
+## Glimmera launched a Solana indexer that cuts reorg detection time to 6
+Glimmera launched a Solana indexer that cuts reorg detection time to 60 seconds. The indexer exposes a webhook for confirmed deposits and a separate one for reversals.
+Read more: https://chainbrief.example/r?u=58e9c1b6edd4
+
+## Validators on Arbitrum approved proposal LCG-8, which raises the block
+Validators on Arbitrum approved proposal LCG-8, which raises the block gas limit by 21%. Kenji Arai argued the change mostly benefits stablecoin settlement volume.
+Read more: https://chainbrief.example/r?u=58e9c1b6edd4
+
+Quick housekeeping: we moved our send time to 7am Pacific.
+--
+You are receiving this email because you subscribed to Chain Brief.
+Unsubscribe: https://chainbrief.example/unsubscribe?u=58e9c1b6edd4 | Manage preferences: https://chainbrief.example/prefs?u=58e9c1b6edd4
+To cancel your subscription at any time, click unsubscribe. Chain Brief Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==b58e9c1b6edd4==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>Chain Brief</h1></div>
+<p style=3D"display:none">Preview: Veltrix disclosed an exploit that draine=
+d $108M from a bridge contract</p>
+<h2>Veltrix disclosed an exploit that drained $108M from a bridge contract<=
+/h2><p class=3D"col">Veltrix disclosed an exploit that drained $108M from a=
+ bridge contract. Funds were frozen within 13 hours after Sofia Lindqvist c=
+oordinated with three exchanges. <a href=3D"https://chainbrief.example/r?u=
+=3D58e9c1b6edd4&l=3D237">Read more</a></p>
+<h2>Glimmera launched a Solana indexer that cuts reorg detection time to 6<=
+/h2><p class=3D"col">Glimmera launched a Solana indexer that cuts reorg det=
+ection time to 60 seconds. The indexer exposes a webhook for confirmed depo=
+sits and a separate one for reversals. <a href=3D"https://chainbrief.exampl=
+e/r?u=3D58e9c1b6edd4&l=3D545">Read more</a></p>
+<h2>Validators on Arbitrum approved proposal LCG-8, which raises the block<=
+/h2><p class=3D"col">Validators on Arbitrum approved proposal LCG-8, which =
+raises the block gas limit by 21%. Kenji Arai argued the change mostly bene=
+fits stablecoin settlement volume. <a href=3D"https://chainbrief.example/r?=
+u=3D58e9c1b6edd4&l=3D395">Read more</a></p>
+<p>Thanks for reading. Reply to this email if you have a tip for next week.=
+</p>
+<img src=3D"https://chainbrief.example/open.gif?u=3D58e9c1b6edd4" width=3D"=
+1" height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/58e9c1b6edd4.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://chainbrief.example/unsub=
+scribe?u=3D58e9c1b6edd4">Unsubscribe</a> =C2=B7 <a href=3D"https://chainbri=
+ef.example/prefs">Manage preferences</a><br>Chain Brief Media LLC, 548 Mark=
+et St, San Francisco, CA 94104. You can cancel your subscription at any tim=
+e.</td></tr></table>
+</body></html>
+--==b58e9c1b6edd4==--

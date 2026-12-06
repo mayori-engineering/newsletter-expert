@@ -1,0 +1,43 @@
+From: "Ledger Lines" <team@ledgerlines.example>
+To: miguel@example.com
+Subject: Ledger Lines #112: Corvane received a payments license in Bogota an
+Date: Thu, 02 Apr 2026 07:30:00 -0800
+Message-ID: <f85b54b58635.64@ledgerlines.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://ledgerlines.example/unsubscribe?u=f85b54b58635>
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>Ledger Lines</h1></div>
+<p style=3D"display:none">Preview: Corvane received a payments license in B=
+ogota and will offer instant p</p>
+<h2>Corvane received a payments license in Bogota and will offer instant p<=
+/h2><p class=3D"col">Corvane received a payments license in Bogota and will=
+ offer instant payouts to 23 markets. Sofia Lindqvist, its head of complian=
+ce, said KYC tiers will be enforced at the ledger level. <a href=3D"https:/=
+/ledgerlines.example/r?u=3Df85b54b58635&l=3D800">Read more</a></p>
+<h2>Regulators published the GGDP framework for stablecoin reserves</h2><p =
+class=3D"col">Regulators published the GGDP framework for stablecoin reserv=
+es. Issuers must attest reserves every 31 days, and Umbrel Ops was the firs=
+t to file. <a href=3D"https://ledgerlines.example/r?u=3Df85b54b58635&l=3D94=
+4">Read more</a></p>
+<h2>Wyncrest rebuilt its ledger on double-entry with two-phase transfers</h=
+2><p class=3D"col">Wyncrest rebuilt its ledger on double-entry with two-pha=
+se transfers. Settlement breaks fell 70% and month-end close went from 55 d=
+ays to one. <a href=3D"https://ledgerlines.example/r?u=3Df85b54b58635&l=3D9=
+33">Read more</a></p>
+<p>Thanks for reading. Reply to this email if you have a tip for next week.=
+</p>
+<img src=3D"https://ledgerlines.example/open.gif?u=3Df85b54b58635" width=3D=
+"1" height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/f85b54b58635.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://ledgerlines.example/unsu=
+bscribe?u=3Df85b54b58635">Unsubscribe</a> =C2=B7 <a href=3D"https://ledgerl=
+ines.example/prefs">Manage preferences</a><br>Ledger Lines Media LLC, 548 M=
+arket St, San Francisco, CA 94104. You can cancel your subscription at any =
+time.</td></tr></table>
+</body></html>

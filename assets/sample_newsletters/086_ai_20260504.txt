@@ -1,0 +1,61 @@
+From: "AI Daily" <editor@aidaily.example>
+To: miguel@example.com
+Subject: AI Daily #117: Lumivo released Sepi-9, an open-weight model wit
+Date: Mon, 04 May 2026 08:00:00 GMT
+Message-ID: <f28b3b504fda.86@aidaily.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://aidaily.example/unsubscribe?u=f28b3b504fda>
+Content-Type: multipart/alternative; boundary="==bf28b3b504fda=="
+
+--==bf28b3b504fda==
+Content-Type: text/plain; charset=utf-8
+
+AI Daily - Issue 117
+
+## Lumivo released Sepi-9, an open-weight model with a 512K-token context
+Lumivo released Sepi-9, an open-weight model with a 512K-token context window. The team reports 62% on their internal reasoning benchmark and says it runs on a single 24 GB GPU.
+Read more: https://aidaily.example/r?u=f28b3b504fda
+
+## Quintara raised a $106M Series C led by Diego Salvatierra to build ret
+Quintara raised a $106M Series C led by Diego Salvatierra to build retrieval tooling for regulated industries. The company plans to open an office in Toronto by the end of the quarter.
+Read more: https://aidaily.example/r?u=f28b3b504fda
+
+Thanks for reading. Reply to this email if you have a tip for next week.
+--
+You are receiving this email because you subscribed to AI Daily.
+Unsubscribe: https://aidaily.example/unsubscribe?u=f28b3b504fda | Manage preferences: https://aidaily.example/prefs?u=f28b3b504fda
+To cancel your subscription at any time, click unsubscribe. AI Daily Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==bf28b3b504fda==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>AI Daily</h1></div>
+<p style=3D"display:none">Preview: Lumivo released Sepi-9, an open-weight m=
+odel with a 512K-token context</p>
+<h2>Lumivo released Sepi-9, an open-weight model with a 512K-token context<=
+/h2><p class=3D"col">Lumivo released Sepi-9, an open-weight model with a 51=
+2K-token context window. The team reports 62% on their internal reasoning b=
+enchmark and says it runs on a single 24 GB GPU. <a href=3D"https://aidaily=
+.example/r?u=3Df28b3b504fda&l=3D834">Read more</a></p>
+<h2>Quintara raised a $106M Series C led by Diego Salvatierra to build ret<=
+/h2><p class=3D"col">Quintara raised a $106M Series C led by Diego Salvatie=
+rra to build retrieval tooling for regulated industries. The company plans =
+to open an office in Toronto by the end of the quarter. <a href=3D"https://=
+aidaily.example/r?u=3Df28b3b504fda&l=3D711">Read more</a></p>
+<p>Quick housekeeping: we moved our send time to 7am Pacific.</p>
+<img src=3D"https://aidaily.example/open.gif?u=3Df28b3b504fda" width=3D"1" =
+height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/f28b3b504fda.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://aidaily.example/unsubscr=
+ibe?u=3Df28b3b504fda">Unsubscribe</a> =C2=B7 <a href=3D"https://aidaily.exa=
+mple/prefs">Manage preferences</a><br>AI Daily Media LLC, 548 Market St, Sa=
+n Francisco, CA 94104. You can cancel your subscription at any time.</td></=
+tr></table>
+</body></html>
+--==bf28b3b504fda==--

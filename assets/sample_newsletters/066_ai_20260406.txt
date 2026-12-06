@@ -1,0 +1,73 @@
+From: "AI Daily" <editor@aidaily.example>
+To: miguel@example.com
+Subject: AI Daily #113: Brightquill raised a $136M Series B led by Omar 
+Date: Mon, 06 Apr 2026 07:01:00 GMT
+Message-ID: <ab3f1d5e6aee.66@aidaily.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://aidaily.example/unsubscribe?u=ab3f1d5e6aee>
+Content-Type: multipart/alternative; boundary="==bab3f1d5e6aee=="
+
+--==bab3f1d5e6aee==
+Content-Type: text/plain; charset=utf-8
+
+AI Daily - Issue 113
+
+## Brightquill raised a $136M Series B led by Omar Haddad to build retrie
+Brightquill raised a $136M Series B led by Omar Haddad to build retrieval tooling for regulated industries. The company plans to open an office in Bogota by the end of the quarter.
+Read more: https://aidaily.example/r?u=ab3f1d5e6aee
+
+## Fennwick released Bake-8, an open-weight model with a 64K-token contex
+Fennwick released Bake-8, an open-weight model with a 64K-token context window. The team reports 74% on their internal reasoning benchmark and says it runs on a single 24 GB GPU.
+Read more: https://aidaily.example/r?u=ab3f1d5e6aee
+
+## A new evaluation suite called APDX landed this week
+A new evaluation suite called APDX landed this week. APDX scores RAG pipelines on faithfulness, citation precision and refusal correctness without human graders. Diego Salvatierra maintains it.
+Read more: https://aidaily.example/r?u=ab3f1d5e6aee
+
+Quick housekeeping: we moved our send time to 7am Pacific.
+--
+You are receiving this email because you subscribed to AI Daily.
+Unsubscribe: https://aidaily.example/unsubscribe?u=ab3f1d5e6aee | Manage preferences: https://aidaily.example/prefs?u=ab3f1d5e6aee
+To cancel your subscription at any time, click unsubscribe. AI Daily Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==bab3f1d5e6aee==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: base64
+
+PGh0bWw+PGhlYWQ+PHN0eWxlPmJvZHl7Zm9udC1mYW1pbHk6SGVsdmV0aWNhLEFyaWFsO2NvbG9y
+OiMyMjJ9LmhkcntiYWNrZ3JvdW5kOiMwYjV9IEBtZWRpYSAobWF4LXdpZHRoOjYwMHB4KXsuY29s
+e3dpZHRoOjEwMCUhaW1wb3J0YW50fX08L3N0eWxlPjwvaGVhZD48Ym9keT4KPGRpdiBjbGFzcz0i
+aGRyIj48aDE+QUkgRGFpbHk8L2gxPjwvZGl2Pgo8cCBzdHlsZT0iZGlzcGxheTpub25lIj5QcmV2
+aWV3OiBCcmlnaHRxdWlsbCByYWlzZWQgYSAkMTM2TSBTZXJpZXMgQiBsZWQgYnkgT21hciBIYWRk
+YWQgdG8gYnVpbGQgcmV0cmllPC9wPgo8aDI+QnJpZ2h0cXVpbGwgcmFpc2VkIGEgJDEzNk0gU2Vy
+aWVzIEIgbGVkIGJ5IE9tYXIgSGFkZGFkIHRvIGJ1aWxkIHJldHJpZTwvaDI+PHAgY2xhc3M9ImNv
+bCI+QnJpZ2h0cXVpbGwgcmFpc2VkIGEgJDEzNk0gU2VyaWVzIEIgbGVkIGJ5IE9tYXIgSGFkZGFk
+IHRvIGJ1aWxkIHJldHJpZXZhbCB0b29saW5nIGZvciByZWd1bGF0ZWQgaW5kdXN0cmllcy4gVGhl
+IGNvbXBhbnkgcGxhbnMgdG8gb3BlbiBhbiBvZmZpY2UgaW4gQm9nb3RhIGJ5IHRoZSBlbmQgb2Yg
+dGhlIHF1YXJ0ZXIuIDxhIGhyZWY9Imh0dHBzOi8vYWlkYWlseS5leGFtcGxlL3I/dT1hYjNmMWQ1
+ZTZhZWUmbD02MDAiPlJlYWQgbW9yZTwvYT48L3A+CjxoMj5GZW5ud2ljayByZWxlYXNlZCBCYWtl
+LTgsIGFuIG9wZW4td2VpZ2h0IG1vZGVsIHdpdGggYSA2NEstdG9rZW4gY29udGV4PC9oMj48cCBj
+bGFzcz0iY29sIj5GZW5ud2ljayByZWxlYXNlZCBCYWtlLTgsIGFuIG9wZW4td2VpZ2h0IG1vZGVs
+IHdpdGggYSA2NEstdG9rZW4gY29udGV4dCB3aW5kb3cuIFRoZSB0ZWFtIHJlcG9ydHMgNzQlIG9u
+IHRoZWlyIGludGVybmFsIHJlYXNvbmluZyBiZW5jaG1hcmsgYW5kIHNheXMgaXQgcnVucyBvbiBh
+IHNpbmdsZSAyNCBHQiBHUFUuIDxhIGhyZWY9Imh0dHBzOi8vYWlkYWlseS5leGFtcGxlL3I/dT1h
+YjNmMWQ1ZTZhZWUmbD00NyI+UmVhZCBtb3JlPC9hPjwvcD4KPGgyPkEgbmV3IGV2YWx1YXRpb24g
+c3VpdGUgY2FsbGVkIEFQRFggbGFuZGVkIHRoaXMgd2VlazwvaDI+PHAgY2xhc3M9ImNvbCI+QSBu
+ZXcgZXZhbHVhdGlvbiBzdWl0ZSBjYWxsZWQgQVBEWCBsYW5kZWQgdGhpcyB3ZWVrLiBBUERYIHNj
+b3JlcyBSQUcgcGlwZWxpbmVzIG9uIGZhaXRoZnVsbmVzcywgY2l0YXRpb24gcHJlY2lzaW9uIGFu
+ZCByZWZ1c2FsIGNvcnJlY3RuZXNzIHdpdGhvdXQgaHVtYW4gZ3JhZGVycy4gRGllZ28gU2FsdmF0
+aWVycmEgbWFpbnRhaW5zIGl0LiA8YSBocmVmPSJodHRwczovL2FpZGFpbHkuZXhhbXBsZS9yP3U9
+YWIzZjFkNWU2YWVlJmw9NzE4Ij5SZWFkIG1vcmU8L2E+PC9wPgo8cD5UaGFua3MgZm9yIHJlYWRp
+bmcuIFJlcGx5IHRvIHRoaXMgZW1haWwgaWYgeW91IGhhdmUgYSB0aXAgZm9yIG5leHQgd2Vlay48
+L3A+CjxpbWcgc3JjPSJodHRwczovL2FpZGFpbHkuZXhhbXBsZS9vcGVuLmdpZj91PWFiM2YxZDVl
+NmFlZSIgd2lkdGg9IjEiIGhlaWdodD0iMSIgYWx0PSIiIHN0eWxlPSJkaXNwbGF5Om5vbmUiPgo8
+aW1nIHNyYz0iaHR0cHM6Ly9weC5tYWlsdHJhY2suZXhhbXBsZS90L2FiM2YxZDVlNmFlZS5wbmci
+IHdpZHRoPSIxIiBoZWlnaHQ9IjEiPgo8dGFibGUgY2xhc3M9ImZvb3RlciI+PHRyPjx0ZD48YSBo
+cmVmPSJodHRwczovL2FpZGFpbHkuZXhhbXBsZS91bnN1YnNjcmliZT91PWFiM2YxZDVlNmFlZSI+
+VW5zdWJzY3JpYmU8L2E+IMK3IDxhIGhyZWY9Imh0dHBzOi8vYWlkYWlseS5leGFtcGxlL3ByZWZz
+Ij5NYW5hZ2UgcHJlZmVyZW5jZXM8L2E+PGJyPkFJIERhaWx5IE1lZGlhIExMQywgNTQ4IE1hcmtl
+dCBTdCwgU2FuIEZyYW5jaXNjbywgQ0EgOTQxMDQuIFlvdSBjYW4gY2FuY2VsIHlvdXIgc3Vic2Ny
+aXB0aW9uIGF0IGFueSB0aW1lLjwvdGQ+PC90cj48L3RhYmxlPgo8L2JvZHk+PC9odG1sPg==
+
+--==bab3f1d5e6aee==--

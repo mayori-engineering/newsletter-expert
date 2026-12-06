@@ -1,0 +1,70 @@
+From: "Cloud Native Weekly" <hello@cnweekly.example>
+To: miguel@example.com
+Subject: Cloud Native Weekly #116: Orbisant open-sourced Vafe-4, an event-driven si
+Date: Wed, 29 Apr 2026 07:36:00 -0800 (UTC-08:00)
+Message-ID: <2a9e761ad914.83@cnweekly.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://cnweekly.example/unsubscribe?u=2a9e761ad914>
+Content-Type: multipart/alternative; boundary="==b2a9e761ad914=="
+
+--==b2a9e761ad914==
+Content-Type: text/plain; charset=utf-8
+
+Cloud Native Weekly - Issue 116
+
+## Orbisant open-sourced Vafe-4, an event-driven sidecar that replaces po
+Orbisant open-sourced Vafe-4, an event-driven sidecar that replaces polling with change-data-capture. Priya Natarajan said it handled 22K events per second in their Singapore region.
+Read more: https://cnweekly.example/r?u=2a9e761ad914
+
+## Kubernetes SIG XPBF shipped a proposal for topology-aware autoscaling
+Kubernetes SIG XPBF shipped a proposal for topology-aware autoscaling. Early adopters at Wyncrest saw a 28% drop in cross-zone egress costs over 38 weeks.
+Read more: https://cnweekly.example/r?u=2a9e761ad914
+
+## Xandro moved 61% of its workloads off a managed queue onto self-hosted
+Xandro moved 61% of its workloads off a managed queue onto self-hosted NATS. The postmortem credits idempotent consumers and a dead-letter budget for the zero-downtime cutover.
+Read more: https://cnweekly.example/r?u=2a9e761ad914
+
+Quick housekeeping: we moved our send time to 7am Pacific.
+--
+You are receiving this email because you subscribed to Cloud Native Weekly.
+Unsubscribe: https://cnweekly.example/unsubscribe?u=2a9e761ad914 | Manage preferences: https://cnweekly.example/prefs?u=2a9e761ad914
+To cancel your subscription at any time, click unsubscribe. Cloud Native Weekly Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==b2a9e761ad914==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>Cloud Native Weekly</h1></div>
+<p style=3D"display:none">Preview: Orbisant open-sourced Vafe-4, an event-d=
+riven sidecar that replaces po</p>
+<h2>Orbisant open-sourced Vafe-4, an event-driven sidecar that replaces po<=
+/h2><p class=3D"col">Orbisant open-sourced Vafe-4, an event-driven sidecar =
+that replaces polling with change-data-capture. Priya Natarajan said it han=
+dled 22K events per second in their Singapore region. <a href=3D"https://cn=
+weekly.example/r?u=3D2a9e761ad914&l=3D215">Read more</a></p>
+<h2>Kubernetes SIG XPBF shipped a proposal for topology-aware autoscaling</=
+h2><p class=3D"col">Kubernetes SIG XPBF shipped a proposal for topology-awa=
+re autoscaling. Early adopters at Wyncrest saw a 28% drop in cross-zone egr=
+ess costs over 38 weeks. <a href=3D"https://cnweekly.example/r?u=3D2a9e761a=
+d914&l=3D713">Read more</a></p>
+<h2>Xandro moved 61% of its workloads off a managed queue onto self-hosted<=
+/h2><p class=3D"col">Xandro moved 61% of its workloads off a managed queue =
+onto self-hosted NATS. The postmortem credits idempotent consumers and a de=
+ad-letter budget for the zero-downtime cutover. <a href=3D"https://cnweekly=
+.example/r?u=3D2a9e761ad914&l=3D215">Read more</a></p>
+<p>Quick housekeeping: we moved our send time to 7am Pacific.</p>
+<img src=3D"https://cnweekly.example/open.gif?u=3D2a9e761ad914" width=3D"1"=
+ height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/2a9e761ad914.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://cnweekly.example/unsubsc=
+ribe?u=3D2a9e761ad914">Unsubscribe</a> =C2=B7 <a href=3D"https://cnweekly.e=
+xample/prefs">Manage preferences</a><br>Cloud Native Weekly Media LLC, 548 =
+Market St, San Francisco, CA 94104. You can cancel your subscription at any=
+ time.</td></tr></table>
+</body></html>
+--==b2a9e761ad914==--

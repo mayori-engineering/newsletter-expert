@@ -1,0 +1,61 @@
+From: "Ledger Lines" <team@ledgerlines.example>
+To: miguel@example.com
+Subject: Ledger Lines #109: Umbrel Ops received a payments license in Seoul 
+Date: 12 Mar 2026 07:54:00 -0800
+Message-ID: <ca8450834fef.49@ledgerlines.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://ledgerlines.example/unsubscribe?u=ca8450834fef>
+Content-Type: multipart/alternative; boundary="==bca8450834fef=="
+
+--==bca8450834fef==
+Content-Type: text/plain; charset=utf-8
+
+Ledger Lines - Issue 109
+
+## Umbrel Ops received a payments license in Seoul and will offer instant
+Umbrel Ops received a payments license in Seoul and will offer instant payouts to 17 markets. Lucia Ferraz, its head of compliance, said KYC tiers will be enforced at the ledger level.
+Read more: https://ledgerlines.example/r?u=ca8450834fef
+
+## Umbrel Ops rebuilt its ledger on double-entry with two-phase transfers
+Umbrel Ops rebuilt its ledger on double-entry with two-phase transfers. Settlement breaks fell 36% and month-end close went from 18 days to one.
+Read more: https://ledgerlines.example/r?u=ca8450834fef
+
+Thanks for reading. Reply to this email if you have a tip for next week.
+--
+You are receiving this email because you subscribed to Ledger Lines.
+Unsubscribe: https://ledgerlines.example/unsubscribe?u=ca8450834fef | Manage preferences: https://ledgerlines.example/prefs?u=ca8450834fef
+To cancel your subscription at any time, click unsubscribe. Ledger Lines Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==bca8450834fef==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>Ledger Lines</h1></div>
+<p style=3D"display:none">Preview: Umbrel Ops received a payments license i=
+n Seoul and will offer instant</p>
+<h2>Umbrel Ops received a payments license in Seoul and will offer instant<=
+/h2><p class=3D"col">Umbrel Ops received a payments license in Seoul and wi=
+ll offer instant payouts to 17 markets. Lucia Ferraz, its head of complianc=
+e, said KYC tiers will be enforced at the ledger level. <a href=3D"https://=
+ledgerlines.example/r?u=3Dca8450834fef&l=3D945">Read more</a></p>
+<h2>Umbrel Ops rebuilt its ledger on double-entry with two-phase transfers<=
+/h2><p class=3D"col">Umbrel Ops rebuilt its ledger on double-entry with two=
+-phase transfers. Settlement breaks fell 36% and month-end close went from =
+18 days to one. <a href=3D"https://ledgerlines.example/r?u=3Dca8450834fef&l=
+=3D62">Read more</a></p>
+<p>We read every reply, even the angry ones.</p>
+<img src=3D"https://ledgerlines.example/open.gif?u=3Dca8450834fef" width=3D=
+"1" height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/ca8450834fef.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://ledgerlines.example/unsu=
+bscribe?u=3Dca8450834fef">Unsubscribe</a> =C2=B7 <a href=3D"https://ledgerl=
+ines.example/prefs">Manage preferences</a><br>Ledger Lines Media LLC, 548 M=
+arket St, San Francisco, CA 94104. You can cancel your subscription at any =
+time.</td></tr></table>
+</body></html>
+--==bca8450834fef==--

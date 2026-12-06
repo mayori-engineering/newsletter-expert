@@ -1,0 +1,62 @@
+From: "The Dev Loop" <digest@devloop.example>
+To: miguel@example.com
+Subject: =?utf-8?q?The_Dev_Loop_=23113=3A_A_survey_of_5_engineering_teams_by_Pellucid?=
+ =?utf-8?q?_Labs?=
+Date: Fri, 10 Apr 2026 08:01:00 GMT
+Message-ID: <9aade31db345.70@devloop.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://devloop.example/unsubscribe?u=9aade31db345>
+Content-Type: multipart/alternative; boundary="==b9aade31db345=="
+
+--==b9aade31db345==
+Content-Type: text/plain; charset=utf-8
+
+The Dev Loop - Issue 113
+
+## A survey of 5 engineering teams by Pellucid Labs found that teams with
+A survey of 5 engineering teams by Pellucid Labs found that teams with written RFCs shipped 30% fewer rollbacks. The full report covers review latency and on-call load.
+Read more: https://devloop.example/r?u=9aade31db345
+
+## Ivorline published DORA numbers after adopting trunk-based development
+Ivorline published DORA numbers after adopting trunk-based development: deploy frequency rose to 54 per day and change failure rate fell to 32%.
+Read more: https://devloop.example/r?u=9aade31db345
+
+Quick housekeeping: we moved our send time to 7am Pacific.
+--
+You are receiving this email because you subscribed to The Dev Loop.
+Unsubscribe: https://devloop.example/unsubscribe?u=9aade31db345 | Manage preferences: https://devloop.example/prefs?u=9aade31db345
+To cancel your subscription at any time, click unsubscribe. The Dev Loop Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==b9aade31db345==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>The Dev Loop</h1></div>
+<p style=3D"display:none">Preview: A survey of 5 engineering teams by Pellu=
+cid Labs found that teams with</p>
+<h2>A survey of 5 engineering teams by Pellucid Labs found that teams with<=
+/h2><p class=3D"col">A survey of 5 engineering teams by Pellucid Labs found=
+ that teams with written RFCs shipped 30% fewer rollbacks. The full report =
+covers review latency and on-call load. <a href=3D"https://devloop.example/=
+r?u=3D9aade31db345&l=3D676">Read more</a></p>
+<h2>Ivorline published DORA numbers after adopting trunk-based development<=
+/h2><p class=3D"col">Ivorline published DORA numbers after adopting trunk-b=
+ased development: deploy frequency rose to 54 per day and change failure ra=
+te fell to 32%. <a href=3D"https://devloop.example/r?u=3D9aade31db345&l=3D5=
+24">Read more</a></p>
+<p>We read every reply, even the angry ones.</p>
+<img src=3D"https://devloop.example/open.gif?u=3D9aade31db345" width=3D"1" =
+height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/9aade31db345.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://devloop.example/unsubscr=
+ibe?u=3D9aade31db345">Unsubscribe</a> =C2=B7 <a href=3D"https://devloop.exa=
+mple/prefs">Manage preferences</a><br>The Dev Loop Media LLC, 548 Market St=
+, San Francisco, CA 94104. You can cancel your subscription at any time.</t=
+d></tr></table>
+</body></html>
+--==b9aade31db345==--

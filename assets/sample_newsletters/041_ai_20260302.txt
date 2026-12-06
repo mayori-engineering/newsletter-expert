@@ -1,0 +1,71 @@
+From: "AI Daily" <editor@aidaily.example>
+To: miguel@example.com
+Subject: AI Daily #108: Yarrowbit released Boge-3, an open-weight model 
+Date: 02 Mar 2026 08:22:00 -0800
+Message-ID: <0f09f50d7a37.41@aidaily.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://aidaily.example/unsubscribe?u=0f09f50d7a37>
+Content-Type: multipart/alternative; boundary="==b0f09f50d7a37=="
+
+--==b0f09f50d7a37==
+Content-Type: text/plain; charset=utf-8
+
+AI Daily - Issue 108
+
+## Yarrowbit released Boge-3, an open-weight model with a 128K-token cont
+Yarrowbit released Boge-3, an open-weight model with a 128K-token context window. The team reports 61% on their internal reasoning benchmark and says it runs on a single 24 GB GPU.
+Read more: https://aidaily.example/r?u=0f09f50d7a37
+
+## A new evaluation suite called VEH landed this week
+A new evaluation suite called VEH landed this week. VEH scores RAG pipelines on faithfulness, citation precision and refusal correctness without human graders. Amara Okafor maintains it.
+Read more: https://aidaily.example/r?u=0f09f50d7a37
+
+## Lumivo raised a $61M Series B led by Tomasz Wiel to build retrieval to
+Lumivo raised a $61M Series B led by Tomasz Wiel to build retrieval tooling for regulated industries. The company plans to open an office in Lisbon by the end of the quarter.
+Read more: https://aidaily.example/r?u=0f09f50d7a37
+
+Quick housekeeping: we moved our send time to 7am Pacific.
+--
+You are receiving this email because you subscribed to AI Daily.
+Unsubscribe: https://aidaily.example/unsubscribe?u=0f09f50d7a37 | Manage preferences: https://aidaily.example/prefs?u=0f09f50d7a37
+To cancel your subscription at any time, click unsubscribe. AI Daily Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==b0f09f50d7a37==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>AI Daily</h1></div>
+<p style=3D"display:none">Preview: Yarrowbit released Boge-3, an open-weigh=
+t model with a 128K-token cont</p>
+<h2>Yarrowbit released Boge-3, an open-weight model with a 128K-token cont<=
+/h2><p class=3D"col">Yarrowbit released Boge-3, an open-weight model with a=
+ 128K-token context window. The team reports 61% on their internal reasonin=
+g benchmark and says it runs on a single 24 GB GPU. <a href=3D"https://aida=
+ily.example/r?u=3D0f09f50d7a37&l=3D10">Read more</a></p>
+<h2>A new evaluation suite called VEH landed this week</h2><p class=3D"col"=
+>A new evaluation suite called VEH landed this week. VEH scores RAG pipelin=
+es on faithfulness, citation precision and refusal correctness without huma=
+n graders. Amara Okafor maintains it. <a href=3D"https://aidaily.example/r?=
+u=3D0f09f50d7a37&l=3D720">Read more</a></p>
+<h2>Lumivo raised a $61M Series B led by Tomasz Wiel to build retrieval to<=
+/h2><p class=3D"col">Lumivo raised a $61M Series B led by Tomasz Wiel to bu=
+ild retrieval tooling for regulated industries. The company plans to open a=
+n office in Lisbon by the end of the quarter. <a href=3D"https://aidaily.ex=
+ample/r?u=3D0f09f50d7a37&l=3D176">Read more</a></p>
+<p>Thanks for reading. Reply to this email if you have a tip for next week.=
+</p>
+<img src=3D"https://aidaily.example/open.gif?u=3D0f09f50d7a37" width=3D"1" =
+height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/0f09f50d7a37.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://aidaily.example/unsubscr=
+ibe?u=3D0f09f50d7a37">Unsubscribe</a> =C2=B7 <a href=3D"https://aidaily.exa=
+mple/prefs">Manage preferences</a><br>AI Daily Media LLC, 548 Market St, Sa=
+n Francisco, CA 94104. You can cancel your subscription at any time.</td></=
+tr></table>
+</body></html>
+--==b0f09f50d7a37==--

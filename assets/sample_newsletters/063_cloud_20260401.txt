@@ -1,0 +1,73 @@
+From: "Cloud Native Weekly" <hello@cnweekly.example>
+To: miguel@example.com
+Subject: Cloud Native Weekly #112: Kubernetes SIG BFD shipped a proposal for topolo
+Date: Wed, 1 Apr 2026 08:19:00 -0800 (UTC-08:00)
+Message-ID: <e0e344afecb7.63@cnweekly.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://cnweekly.example/unsubscribe?u=e0e344afecb7>
+Content-Type: multipart/alternative; boundary="==be0e344afecb7=="
+
+--==be0e344afecb7==
+Content-Type: text/plain; charset=utf-8
+
+Cloud Native Weekly - Issue 112
+
+## Kubernetes SIG BFD shipped a proposal for topology-aware autoscaling
+Kubernetes SIG BFD shipped a proposal for topology-aware autoscaling. Early adopters at Fennwick saw a 70% drop in cross-zone egress costs over 60 weeks.
+Read more: https://cnweekly.example/r?u=e0e344afecb7
+
+## Zephira open-sourced Vesi-2, an event-driven sidecar that replaces pol
+Zephira open-sourced Vesi-2, an event-driven sidecar that replaces polling with change-data-capture. Diego Salvatierra said it handled 47K events per second in their Bogota region.
+Read more: https://cnweekly.example/r?u=e0e344afecb7
+
+## Veltrix moved 72% of its workloads off a managed queue onto self-hoste
+Veltrix moved 72% of its workloads off a managed queue onto self-hosted NATS. The postmortem credits idempotent consumers and a dead-letter budget for the zero-downtime cutover.
+Read more: https://cnweekly.example/r?u=e0e344afecb7
+
+Thanks for reading. Reply to this email if you have a tip for next week.
+--
+You are receiving this email because you subscribed to Cloud Native Weekly.
+Unsubscribe: https://cnweekly.example/unsubscribe?u=e0e344afecb7 | Manage preferences: https://cnweekly.example/prefs?u=e0e344afecb7
+To cancel your subscription at any time, click unsubscribe. Cloud Native Weekly Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==be0e344afecb7==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: base64
+
+PGh0bWw+PGhlYWQ+PHN0eWxlPmJvZHl7Zm9udC1mYW1pbHk6SGVsdmV0aWNhLEFyaWFsO2NvbG9y
+OiMyMjJ9LmhkcntiYWNrZ3JvdW5kOiMwYjV9IEBtZWRpYSAobWF4LXdpZHRoOjYwMHB4KXsuY29s
+e3dpZHRoOjEwMCUhaW1wb3J0YW50fX08L3N0eWxlPjwvaGVhZD48Ym9keT4KPGRpdiBjbGFzcz0i
+aGRyIj48aDE+Q2xvdWQgTmF0aXZlIFdlZWtseTwvaDE+PC9kaXY+CjxwIHN0eWxlPSJkaXNwbGF5
+Om5vbmUiPlByZXZpZXc6IEt1YmVybmV0ZXMgU0lHIEJGRCBzaGlwcGVkIGEgcHJvcG9zYWwgZm9y
+IHRvcG9sb2d5LWF3YXJlIGF1dG9zY2FsaW5nPC9wPgo8aDI+S3ViZXJuZXRlcyBTSUcgQkZEIHNo
+aXBwZWQgYSBwcm9wb3NhbCBmb3IgdG9wb2xvZ3ktYXdhcmUgYXV0b3NjYWxpbmc8L2gyPjxwIGNs
+YXNzPSJjb2wiPkt1YmVybmV0ZXMgU0lHIEJGRCBzaGlwcGVkIGEgcHJvcG9zYWwgZm9yIHRvcG9s
+b2d5LWF3YXJlIGF1dG9zY2FsaW5nLiBFYXJseSBhZG9wdGVycyBhdCBGZW5ud2ljayBzYXcgYSA3
+MCUgZHJvcCBpbiBjcm9zcy16b25lIGVncmVzcyBjb3N0cyBvdmVyIDYwIHdlZWtzLiA8YSBocmVm
+PSJodHRwczovL2Nud2Vla2x5LmV4YW1wbGUvcj91PWUwZTM0NGFmZWNiNyZsPTc3Ij5SZWFkIG1v
+cmU8L2E+PC9wPgo8aDI+WmVwaGlyYSBvcGVuLXNvdXJjZWQgVmVzaS0yLCBhbiBldmVudC1kcml2
+ZW4gc2lkZWNhciB0aGF0IHJlcGxhY2VzIHBvbDwvaDI+PHAgY2xhc3M9ImNvbCI+WmVwaGlyYSBv
+cGVuLXNvdXJjZWQgVmVzaS0yLCBhbiBldmVudC1kcml2ZW4gc2lkZWNhciB0aGF0IHJlcGxhY2Vz
+IHBvbGxpbmcgd2l0aCBjaGFuZ2UtZGF0YS1jYXB0dXJlLiBEaWVnbyBTYWx2YXRpZXJyYSBzYWlk
+IGl0IGhhbmRsZWQgNDdLIGV2ZW50cyBwZXIgc2Vjb25kIGluIHRoZWlyIEJvZ290YSByZWdpb24u
+IDxhIGhyZWY9Imh0dHBzOi8vY253ZWVrbHkuZXhhbXBsZS9yP3U9ZTBlMzQ0YWZlY2I3Jmw9Nzcw
+Ij5SZWFkIG1vcmU8L2E+PC9wPgo8aDI+VmVsdHJpeCBtb3ZlZCA3MiUgb2YgaXRzIHdvcmtsb2Fk
+cyBvZmYgYSBtYW5hZ2VkIHF1ZXVlIG9udG8gc2VsZi1ob3N0ZTwvaDI+PHAgY2xhc3M9ImNvbCI+
+VmVsdHJpeCBtb3ZlZCA3MiUgb2YgaXRzIHdvcmtsb2FkcyBvZmYgYSBtYW5hZ2VkIHF1ZXVlIG9u
+dG8gc2VsZi1ob3N0ZWQgTkFUUy4gVGhlIHBvc3Rtb3J0ZW0gY3JlZGl0cyBpZGVtcG90ZW50IGNv
+bnN1bWVycyBhbmQgYSBkZWFkLWxldHRlciBidWRnZXQgZm9yIHRoZSB6ZXJvLWRvd250aW1lIGN1
+dG92ZXIuIDxhIGhyZWY9Imh0dHBzOi8vY253ZWVrbHkuZXhhbXBsZS9yP3U9ZTBlMzQ0YWZlY2I3
+Jmw9NTA0Ij5SZWFkIG1vcmU8L2E+PC9wPgo8cD5XZSByZWFkIGV2ZXJ5IHJlcGx5LCBldmVuIHRo
+ZSBhbmdyeSBvbmVzLjwvcD4KPGltZyBzcmM9Imh0dHBzOi8vY253ZWVrbHkuZXhhbXBsZS9vcGVu
+LmdpZj91PWUwZTM0NGFmZWNiNyIgd2lkdGg9IjEiIGhlaWdodD0iMSIgYWx0PSIiIHN0eWxlPSJk
+aXNwbGF5Om5vbmUiPgo8aW1nIHNyYz0iaHR0cHM6Ly9weC5tYWlsdHJhY2suZXhhbXBsZS90L2Uw
+ZTM0NGFmZWNiNy5wbmciIHdpZHRoPSIxIiBoZWlnaHQ9IjEiPgo8dGFibGUgY2xhc3M9ImZvb3Rl
+ciI+PHRyPjx0ZD48YSBocmVmPSJodHRwczovL2Nud2Vla2x5LmV4YW1wbGUvdW5zdWJzY3JpYmU/
+dT1lMGUzNDRhZmVjYjciPlVuc3Vic2NyaWJlPC9hPiDCtyA8YSBocmVmPSJodHRwczovL2Nud2Vl
+a2x5LmV4YW1wbGUvcHJlZnMiPk1hbmFnZSBwcmVmZXJlbmNlczwvYT48YnI+Q2xvdWQgTmF0aXZl
+IFdlZWtseSBNZWRpYSBMTEMsIDU0OCBNYXJrZXQgU3QsIFNhbiBGcmFuY2lzY28sIENBIDk0MTA0
+LiBZb3UgY2FuIGNhbmNlbCB5b3VyIHN1YnNjcmlwdGlvbiBhdCBhbnkgdGltZS48L3RkPjwvdHI+
+PC90YWJsZT4KPC9ib2R5PjwvaHRtbD4=
+
+--==be0e344afecb7==--

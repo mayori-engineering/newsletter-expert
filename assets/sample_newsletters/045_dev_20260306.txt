@@ -1,0 +1,73 @@
+From: "The Dev Loop" <digest@devloop.example>
+To: miguel@example.com
+Subject: =?utf-8?q?The_Dev_Loop_=23108=3A_Tomasz_Wiel_released_Dali-4=2C_a_CLI_that_t?=
+ =?utf-8?q?urns_ar?=
+Date: 06 Mar 2026 08:08:00 -0800
+Message-ID: <ec6a81b15db9.45@devloop.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://devloop.example/unsubscribe?u=ec6a81b15db9>
+Content-Type: multipart/alternative; boundary="==bec6a81b15db9=="
+
+--==bec6a81b15db9==
+Content-Type: text/plain; charset=utf-8
+
+The Dev Loop - Issue 108
+
+## Tomasz Wiel released Dali-4, a CLI that turns architecture decision re
+Tomasz Wiel released Dali-4, a CLI that turns architecture decision records into Jira epics. It reached 37K GitHub stars in its first month.
+Read more: https://devloop.example/r?u=ec6a81b15db9
+
+## Orbisant published DORA numbers after adopting trunk-based development
+Orbisant published DORA numbers after adopting trunk-based development: deploy frequency rose to 23 per day and change failure rate fell to 67%.
+Read more: https://devloop.example/r?u=ec6a81b15db9
+
+## A survey of 58 engineering teams by Xandro found that teams with writt
+A survey of 58 engineering teams by Xandro found that teams with written RFCs shipped 34% fewer rollbacks. The full report covers review latency and on-call load.
+Read more: https://devloop.example/r?u=ec6a81b15db9
+
+We read every reply, even the angry ones.
+--
+You are receiving this email because you subscribed to The Dev Loop.
+Unsubscribe: https://devloop.example/unsubscribe?u=ec6a81b15db9 | Manage preferences: https://devloop.example/prefs?u=ec6a81b15db9
+To cancel your subscription at any time, click unsubscribe. The Dev Loop Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==bec6a81b15db9==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: base64
+
+PGh0bWw+PGhlYWQ+PHN0eWxlPmJvZHl7Zm9udC1mYW1pbHk6SGVsdmV0aWNhLEFyaWFsO2NvbG9y
+OiMyMjJ9LmhkcntiYWNrZ3JvdW5kOiMwYjV9IEBtZWRpYSAobWF4LXdpZHRoOjYwMHB4KXsuY29s
+e3dpZHRoOjEwMCUhaW1wb3J0YW50fX08L3N0eWxlPjwvaGVhZD48Ym9keT4KPGRpdiBjbGFzcz0i
+aGRyIj48aDE+VGhlIERldiBMb29wPC9oMT48L2Rpdj4KPHAgc3R5bGU9ImRpc3BsYXk6bm9uZSI+
+UHJldmlldzogVG9tYXN6IFdpZWwgcmVsZWFzZWQgRGFsaS00LCBhIENMSSB0aGF0IHR1cm5zIGFy
+Y2hpdGVjdHVyZSBkZWNpc2lvbiByZTwvcD4KPGgyPlRvbWFzeiBXaWVsIHJlbGVhc2VkIERhbGkt
+NCwgYSBDTEkgdGhhdCB0dXJucyBhcmNoaXRlY3R1cmUgZGVjaXNpb24gcmU8L2gyPjxwIGNsYXNz
+PSJjb2wiPlRvbWFzeiBXaWVsIHJlbGVhc2VkIERhbGktNCwgYSBDTEkgdGhhdCB0dXJucyBhcmNo
+aXRlY3R1cmUgZGVjaXNpb24gcmVjb3JkcyBpbnRvIEppcmEgZXBpY3MuIEl0IHJlYWNoZWQgMzdL
+IEdpdEh1YiBzdGFycyBpbiBpdHMgZmlyc3QgbW9udGguIDxhIGhyZWY9Imh0dHBzOi8vZGV2bG9v
+cC5leGFtcGxlL3I/dT1lYzZhODFiMTVkYjkmbD02MDciPlJlYWQgbW9yZTwvYT48L3A+CjxoMj5P
+cmJpc2FudCBwdWJsaXNoZWQgRE9SQSBudW1iZXJzIGFmdGVyIGFkb3B0aW5nIHRydW5rLWJhc2Vk
+IGRldmVsb3BtZW50PC9oMj48cCBjbGFzcz0iY29sIj5PcmJpc2FudCBwdWJsaXNoZWQgRE9SQSBu
+dW1iZXJzIGFmdGVyIGFkb3B0aW5nIHRydW5rLWJhc2VkIGRldmVsb3BtZW50OiBkZXBsb3kgZnJl
+cXVlbmN5IHJvc2UgdG8gMjMgcGVyIGRheSBhbmQgY2hhbmdlIGZhaWx1cmUgcmF0ZSBmZWxsIHRv
+IDY3JS4gPGEgaHJlZj0iaHR0cHM6Ly9kZXZsb29wLmV4YW1wbGUvcj91PWVjNmE4MWIxNWRiOSZs
+PTQ0MCI+UmVhZCBtb3JlPC9hPjwvcD4KPGgyPkEgc3VydmV5IG9mIDU4IGVuZ2luZWVyaW5nIHRl
+YW1zIGJ5IFhhbmRybyBmb3VuZCB0aGF0IHRlYW1zIHdpdGggd3JpdHQ8L2gyPjxwIGNsYXNzPSJj
+b2wiPkEgc3VydmV5IG9mIDU4IGVuZ2luZWVyaW5nIHRlYW1zIGJ5IFhhbmRybyBmb3VuZCB0aGF0
+IHRlYW1zIHdpdGggd3JpdHRlbiBSRkNzIHNoaXBwZWQgMzQlIGZld2VyIHJvbGxiYWNrcy4gVGhl
+IGZ1bGwgcmVwb3J0IGNvdmVycyByZXZpZXcgbGF0ZW5jeSBhbmQgb24tY2FsbCBsb2FkLiA8YSBo
+cmVmPSJodHRwczovL2Rldmxvb3AuZXhhbXBsZS9yP3U9ZWM2YTgxYjE1ZGI5Jmw9Mzk5Ij5SZWFk
+IG1vcmU8L2E+PC9wPgo8cD5UaGFua3MgZm9yIHJlYWRpbmcuIFJlcGx5IHRvIHRoaXMgZW1haWwg
+aWYgeW91IGhhdmUgYSB0aXAgZm9yIG5leHQgd2Vlay48L3A+CjxpbWcgc3JjPSJodHRwczovL2Rl
+dmxvb3AuZXhhbXBsZS9vcGVuLmdpZj91PWVjNmE4MWIxNWRiOSIgd2lkdGg9IjEiIGhlaWdodD0i
+MSIgYWx0PSIiIHN0eWxlPSJkaXNwbGF5Om5vbmUiPgo8aW1nIHNyYz0iaHR0cHM6Ly9weC5tYWls
+dHJhY2suZXhhbXBsZS90L2VjNmE4MWIxNWRiOS5wbmciIHdpZHRoPSIxIiBoZWlnaHQ9IjEiPgo8
+dGFibGUgY2xhc3M9ImZvb3RlciI+PHRyPjx0ZD48YSBocmVmPSJodHRwczovL2Rldmxvb3AuZXhh
+bXBsZS91bnN1YnNjcmliZT91PWVjNmE4MWIxNWRiOSI+VW5zdWJzY3JpYmU8L2E+IMK3IDxhIGhy
+ZWY9Imh0dHBzOi8vZGV2bG9vcC5leGFtcGxlL3ByZWZzIj5NYW5hZ2UgcHJlZmVyZW5jZXM8L2E+
+PGJyPlRoZSBEZXYgTG9vcCBNZWRpYSBMTEMsIDU0OCBNYXJrZXQgU3QsIFNhbiBGcmFuY2lzY28s
+IENBIDk0MTA0LiBZb3UgY2FuIGNhbmNlbCB5b3VyIHN1YnNjcmlwdGlvbiBhdCBhbnkgdGltZS48
+L3RkPjwvdHI+PC90YWJsZT4KPC9ib2R5PjwvaHRtbD4=
+
+--==bec6a81b15db9==--

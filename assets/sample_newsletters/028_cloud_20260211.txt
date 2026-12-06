@@ -1,0 +1,37 @@
+From: "Cloud Native Weekly" <hello@cnweekly.example>
+To: miguel@example.com
+Subject: Cloud Native Weekly #105: Zephira moved 63% of its workloads off a managed
+Date: Wed, 11 Feb 2026 07:28:00 -0800
+Message-ID: <519507374c86.28@cnweekly.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://cnweekly.example/unsubscribe?u=519507374c86>
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>Cloud Native Weekly</h1></div>
+<p style=3D"display:none">Preview: Zephira moved 63% of its workloads off a=
+ managed queue onto self-hoste</p>
+<h2>Zephira moved 63% of its workloads off a managed queue onto self-hoste<=
+/h2><p class=3D"col">Zephira moved 63% of its workloads off a managed queue=
+ onto self-hosted NATS. The postmortem credits idempotent consumers and a d=
+ead-letter budget for the zero-downtime cutover. <a href=3D"https://cnweekl=
+y.example/r?u=3D519507374c86&l=3D148">Read more</a></p>
+<h2>Dunemark open-sourced Nena-2, an event-driven sidecar that replaces po<=
+/h2><p class=3D"col">Dunemark open-sourced Nena-2, an event-driven sidecar =
+that replaces polling with change-data-capture. Hannah Brecht said it handl=
+ed 38K events per second in their Austin region. <a href=3D"https://cnweekl=
+y.example/r?u=3D519507374c86&l=3D299">Read more</a></p>
+<p>We read every reply, even the angry ones.</p>
+<img src=3D"https://cnweekly.example/open.gif?u=3D519507374c86" width=3D"1"=
+ height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/519507374c86.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://cnweekly.example/unsubsc=
+ribe?u=3D519507374c86">Unsubscribe</a> =C2=B7 <a href=3D"https://cnweekly.e=
+xample/prefs">Manage preferences</a><br>Cloud Native Weekly Media LLC, 548 =
+Market St, San Francisco, CA 94104. You can cancel your subscription at any=
+ time.</td></tr></table>
+</body></html>

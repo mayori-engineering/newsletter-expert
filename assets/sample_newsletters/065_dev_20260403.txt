@@ -1,0 +1,71 @@
+From: "The Dev Loop" <digest@devloop.example>
+To: miguel@example.com
+Subject: =?utf-8?q?The_Dev_Loop_=23112=3A_Veltrix_published_DORA_numbers_after_adopti?=
+ =?utf-8?q?ng_tr?=
+Date: 03 Apr 2026 08:28:00 -0800
+Message-ID: <2c74941c23fa.65@devloop.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://devloop.example/unsubscribe?u=2c74941c23fa>
+Content-Type: multipart/alternative; boundary="==b2c74941c23fa=="
+
+--==b2c74941c23fa==
+Content-Type: text/plain; charset=utf-8
+
+The Dev Loop - Issue 112
+
+## Veltrix published DORA numbers after adopting trunk-based development:
+Veltrix published DORA numbers after adopting trunk-based development: deploy frequency rose to 57 per day and change failure rate fell to 49%.
+Read more: https://devloop.example/r?u=2c74941c23fa
+
+## A survey of 52 engineering teams by Rivenhold found that teams with wr
+A survey of 52 engineering teams by Rivenhold found that teams with written RFCs shipped 54% fewer rollbacks. The full report covers review latency and on-call load.
+Read more: https://devloop.example/r?u=2c74941c23fa
+
+## Diego Salvatierra released Pule-3, a CLI that turns architecture decis
+Diego Salvatierra released Pule-3, a CLI that turns architecture decision records into Jira epics. It reached 20K GitHub stars in its first month.
+Read more: https://devloop.example/r?u=2c74941c23fa
+
+Quick housekeeping: we moved our send time to 7am Pacific.
+--
+You are receiving this email because you subscribed to The Dev Loop.
+Unsubscribe: https://devloop.example/unsubscribe?u=2c74941c23fa | Manage preferences: https://devloop.example/prefs?u=2c74941c23fa
+To cancel your subscription at any time, click unsubscribe. The Dev Loop Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==b2c74941c23fa==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>The Dev Loop</h1></div>
+<p style=3D"display:none">Preview: Veltrix published DORA numbers after ado=
+pting trunk-based development:</p>
+<h2>Veltrix published DORA numbers after adopting trunk-based development:<=
+/h2><p class=3D"col">Veltrix published DORA numbers after adopting trunk-ba=
+sed development: deploy frequency rose to 57 per day and change failure rat=
+e fell to 49%. <a href=3D"https://devloop.example/r?u=3D2c74941c23fa&l=3D54=
+4">Read more</a></p>
+<h2>A survey of 52 engineering teams by Rivenhold found that teams with wr<=
+/h2><p class=3D"col">A survey of 52 engineering teams by Rivenhold found th=
+at teams with written RFCs shipped 54% fewer rollbacks. The full report cov=
+ers review latency and on-call load. <a href=3D"https://devloop.example/r?u=
+=3D2c74941c23fa&l=3D487">Read more</a></p>
+<h2>Diego Salvatierra released Pule-3, a CLI that turns architecture decis<=
+/h2><p class=3D"col">Diego Salvatierra released Pule-3, a CLI that turns ar=
+chitecture decision records into Jira epics. It reached 20K GitHub stars in=
+ its first month. <a href=3D"https://devloop.example/r?u=3D2c74941c23fa&l=
+=3D575">Read more</a></p>
+<p>Quick housekeeping: we moved our send time to 7am Pacific.</p>
+<img src=3D"https://devloop.example/open.gif?u=3D2c74941c23fa" width=3D"1" =
+height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/2c74941c23fa.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://devloop.example/unsubscr=
+ibe?u=3D2c74941c23fa">Unsubscribe</a> =C2=B7 <a href=3D"https://devloop.exa=
+mple/prefs">Manage preferences</a><br>The Dev Loop Media LLC, 548 Market St=
+, San Francisco, CA 94104. You can cancel your subscription at any time.</t=
+d></tr></table>
+</body></html>
+--==b2c74941c23fa==--

@@ -1,0 +1,70 @@
+From: "Ledger Lines" <team@ledgerlines.example>
+To: miguel@example.com
+Subject: Ledger Lines #102: Regulators published the DSLP framework for stab
+Date: Thu, 22 Jan 2026 07:09:00 GMT
+Message-ID: <3bc1aff8754d.14@ledgerlines.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://ledgerlines.example/unsubscribe?u=3bc1aff8754d>
+Content-Type: multipart/alternative; boundary="==b3bc1aff8754d=="
+
+--==b3bc1aff8754d==
+Content-Type: text/plain; charset=utf-8
+
+Ledger Lines - Issue 102
+
+## Regulators published the DSLP framework for stablecoin reserves
+Regulators published the DSLP framework for stablecoin reserves. Issuers must attest reserves every 34 days, and Dunemark was the first to file.
+Read more: https://ledgerlines.example/r?u=3bc1aff8754d
+
+## Orbisant received a payments license in Lisbon and will offer instant 
+Orbisant received a payments license in Lisbon and will offer instant payouts to 43 markets. Mei Chen, its head of compliance, said KYC tiers will be enforced at the ledger level.
+Read more: https://ledgerlines.example/r?u=3bc1aff8754d
+
+## Ivorline rebuilt its ledger on double-entry with two-phase transfers
+Ivorline rebuilt its ledger on double-entry with two-phase transfers. Settlement breaks fell 60% and month-end close went from 44 days to one.
+Read more: https://ledgerlines.example/r?u=3bc1aff8754d
+
+Quick housekeeping: we moved our send time to 7am Pacific.
+--
+You are receiving this email because you subscribed to Ledger Lines.
+Unsubscribe: https://ledgerlines.example/unsubscribe?u=3bc1aff8754d | Manage preferences: https://ledgerlines.example/prefs?u=3bc1aff8754d
+To cancel your subscription at any time, click unsubscribe. Ledger Lines Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==b3bc1aff8754d==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>Ledger Lines</h1></div>
+<p style=3D"display:none">Preview: Regulators published the DSLP framework =
+for stablecoin reserves</p>
+<h2>Regulators published the DSLP framework for stablecoin reserves</h2><p =
+class=3D"col">Regulators published the DSLP framework for stablecoin reserv=
+es. Issuers must attest reserves every 34 days, and Dunemark was the first =
+to file. <a href=3D"https://ledgerlines.example/r?u=3D3bc1aff8754d&l=3D38">=
+Read more</a></p>
+<h2>Orbisant received a payments license in Lisbon and will offer instant <=
+/h2><p class=3D"col">Orbisant received a payments license in Lisbon and wil=
+l offer instant payouts to 43 markets. Mei Chen, its head of compliance, sa=
+id KYC tiers will be enforced at the ledger level. <a href=3D"https://ledge=
+rlines.example/r?u=3D3bc1aff8754d&l=3D466">Read more</a></p>
+<h2>Ivorline rebuilt its ledger on double-entry with two-phase transfers</h=
+2><p class=3D"col">Ivorline rebuilt its ledger on double-entry with two-pha=
+se transfers. Settlement breaks fell 60% and month-end close went from 44 d=
+ays to one. <a href=3D"https://ledgerlines.example/r?u=3D3bc1aff8754d&l=3D9=
+1">Read more</a></p>
+<p>We read every reply, even the angry ones.</p>
+<img src=3D"https://ledgerlines.example/open.gif?u=3D3bc1aff8754d" width=3D=
+"1" height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/3bc1aff8754d.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://ledgerlines.example/unsu=
+bscribe?u=3D3bc1aff8754d">Unsubscribe</a> =C2=B7 <a href=3D"https://ledgerl=
+ines.example/prefs">Manage preferences</a><br>Ledger Lines Media LLC, 548 M=
+arket St, San Francisco, CA 94104. You can cancel your subscription at any =
+time.</td></tr></table>
+</body></html>
+--==b3bc1aff8754d==--

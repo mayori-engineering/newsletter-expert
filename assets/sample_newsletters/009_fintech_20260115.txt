@@ -1,0 +1,63 @@
+From: "Ledger Lines" <team@ledgerlines.example>
+To: miguel@example.com
+Subject: Ledger Lines #101: Halcyra received a payments license in Toronto a
+Date: 15 Jan 2026 08:21:00 -0800
+Message-ID: <55ce9e87e04c.9@ledgerlines.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://ledgerlines.example/unsubscribe?u=55ce9e87e04c>
+Content-Type: multipart/alternative; boundary="==b55ce9e87e04c=="
+
+--==b55ce9e87e04c==
+Content-Type: text/plain; charset=utf-8
+
+Ledger Lines - Issue 101
+
+## Halcyra received a payments license in Toronto and will offer instant 
+Halcyra received a payments license in Toronto and will offer instant payouts to 59 markets. Mei Chen, its head of compliance, said KYC tiers will be enforced at the ledger level.
+Read more: https://ledgerlines.example/r?u=55ce9e87e04c
+
+## Yarrowbit rebuilt its ledger on double-entry with two-phase transfers
+Yarrowbit rebuilt its ledger on double-entry with two-phase transfers. Settlement breaks fell 29% and month-end close went from 59 days to one.
+Read more: https://ledgerlines.example/r?u=55ce9e87e04c
+
+Quick housekeeping: we moved our send time to 7am Pacific.
+--
+You are receiving this email because you subscribed to Ledger Lines.
+Unsubscribe: https://ledgerlines.example/unsubscribe?u=55ce9e87e04c | Manage preferences: https://ledgerlines.example/prefs?u=55ce9e87e04c
+To cancel your subscription at any time, click unsubscribe. Ledger Lines Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==b55ce9e87e04c==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: base64
+
+PGh0bWw+PGhlYWQ+PHN0eWxlPmJvZHl7Zm9udC1mYW1pbHk6SGVsdmV0aWNhLEFyaWFsO2NvbG9y
+OiMyMjJ9LmhkcntiYWNrZ3JvdW5kOiMwYjV9IEBtZWRpYSAobWF4LXdpZHRoOjYwMHB4KXsuY29s
+e3dpZHRoOjEwMCUhaW1wb3J0YW50fX08L3N0eWxlPjwvaGVhZD48Ym9keT4KPGRpdiBjbGFzcz0i
+aGRyIj48aDE+TGVkZ2VyIExpbmVzPC9oMT48L2Rpdj4KPHAgc3R5bGU9ImRpc3BsYXk6bm9uZSI+
+UHJldmlldzogSGFsY3lyYSByZWNlaXZlZCBhIHBheW1lbnRzIGxpY2Vuc2UgaW4gVG9yb250byBh
+bmQgd2lsbCBvZmZlciBpbnN0YW50IDwvcD4KPGgyPkhhbGN5cmEgcmVjZWl2ZWQgYSBwYXltZW50
+cyBsaWNlbnNlIGluIFRvcm9udG8gYW5kIHdpbGwgb2ZmZXIgaW5zdGFudCA8L2gyPjxwIGNsYXNz
+PSJjb2wiPkhhbGN5cmEgcmVjZWl2ZWQgYSBwYXltZW50cyBsaWNlbnNlIGluIFRvcm9udG8gYW5k
+IHdpbGwgb2ZmZXIgaW5zdGFudCBwYXlvdXRzIHRvIDU5IG1hcmtldHMuIE1laSBDaGVuLCBpdHMg
+aGVhZCBvZiBjb21wbGlhbmNlLCBzYWlkIEtZQyB0aWVycyB3aWxsIGJlIGVuZm9yY2VkIGF0IHRo
+ZSBsZWRnZXIgbGV2ZWwuIDxhIGhyZWY9Imh0dHBzOi8vbGVkZ2VybGluZXMuZXhhbXBsZS9yP3U9
+NTVjZTllODdlMDRjJmw9ODgzIj5SZWFkIG1vcmU8L2E+PC9wPgo8aDI+WWFycm93Yml0IHJlYnVp
+bHQgaXRzIGxlZGdlciBvbiBkb3VibGUtZW50cnkgd2l0aCB0d28tcGhhc2UgdHJhbnNmZXJzPC9o
+Mj48cCBjbGFzcz0iY29sIj5ZYXJyb3diaXQgcmVidWlsdCBpdHMgbGVkZ2VyIG9uIGRvdWJsZS1l
+bnRyeSB3aXRoIHR3by1waGFzZSB0cmFuc2ZlcnMuIFNldHRsZW1lbnQgYnJlYWtzIGZlbGwgMjkl
+IGFuZCBtb250aC1lbmQgY2xvc2Ugd2VudCBmcm9tIDU5IGRheXMgdG8gb25lLiA8YSBocmVmPSJo
+dHRwczovL2xlZGdlcmxpbmVzLmV4YW1wbGUvcj91PTU1Y2U5ZTg3ZTA0YyZsPTQ4NyI+UmVhZCBt
+b3JlPC9hPjwvcD4KPHA+V2UgcmVhZCBldmVyeSByZXBseSwgZXZlbiB0aGUgYW5ncnkgb25lcy48
+L3A+CjxpbWcgc3JjPSJodHRwczovL2xlZGdlcmxpbmVzLmV4YW1wbGUvb3Blbi5naWY/dT01NWNl
+OWU4N2UwNGMiIHdpZHRoPSIxIiBoZWlnaHQ9IjEiIGFsdD0iIiBzdHlsZT0iZGlzcGxheTpub25l
+Ij4KPGltZyBzcmM9Imh0dHBzOi8vcHgubWFpbHRyYWNrLmV4YW1wbGUvdC81NWNlOWU4N2UwNGMu
+cG5nIiB3aWR0aD0iMSIgaGVpZ2h0PSIxIj4KPHRhYmxlIGNsYXNzPSJmb290ZXIiPjx0cj48dGQ+
+PGEgaHJlZj0iaHR0cHM6Ly9sZWRnZXJsaW5lcy5leGFtcGxlL3Vuc3Vic2NyaWJlP3U9NTVjZTll
+ODdlMDRjIj5VbnN1YnNjcmliZTwvYT4gwrcgPGEgaHJlZj0iaHR0cHM6Ly9sZWRnZXJsaW5lcy5l
+eGFtcGxlL3ByZWZzIj5NYW5hZ2UgcHJlZmVyZW5jZXM8L2E+PGJyPkxlZGdlciBMaW5lcyBNZWRp
+YSBMTEMsIDU0OCBNYXJrZXQgU3QsIFNhbiBGcmFuY2lzY28sIENBIDk0MTA0LiBZb3UgY2FuIGNh
+bmNlbCB5b3VyIHN1YnNjcmlwdGlvbiBhdCBhbnkgdGltZS48L3RkPjwvdHI+PC90YWJsZT4KPC9i
+b2R5PjwvaHRtbD4=
+
+--==b55ce9e87e04c==--

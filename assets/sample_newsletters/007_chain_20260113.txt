@@ -1,0 +1,70 @@
+From: "Chain Brief" <news@chainbrief.example>
+To: miguel@example.com
+Subject: Chain Brief #101: Yarrowbit launched a Ethereum indexer that cuts 
+Date: Tue, 13 Jan 2026 07:11:00 -0800 (UTC-08:00)
+Message-ID: <6c6fa2607723.7@chainbrief.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://chainbrief.example/unsubscribe?u=6c6fa2607723>
+Content-Type: multipart/alternative; boundary="==b6c6fa2607723=="
+
+--==b6c6fa2607723==
+Content-Type: text/plain; charset=utf-8
+
+Chain Brief - Issue 101
+
+## Yarrowbit launched a Ethereum indexer that cuts reorg detection time t
+Yarrowbit launched a Ethereum indexer that cuts reorg detection time to 4 seconds. The indexer exposes a webhook for confirmed deposits and a separate one for reversals.
+Read more: https://chainbrief.example/r?u=6c6fa2607723
+
+## Lumivo disclosed an exploit that drained $162M from a bridge contract
+Lumivo disclosed an exploit that drained $162M from a bridge contract. Funds were frozen within 49 hours after Amara Okafor coordinated with three exchanges.
+Read more: https://chainbrief.example/r?u=6c6fa2607723
+
+## Validators on Ethereum approved proposal LHHA-27, which raises the blo
+Validators on Ethereum approved proposal LHHA-27, which raises the block gas limit by 51%. Lucia Ferraz argued the change mostly benefits stablecoin settlement volume.
+Read more: https://chainbrief.example/r?u=6c6fa2607723
+
+We read every reply, even the angry ones.
+--
+You are receiving this email because you subscribed to Chain Brief.
+Unsubscribe: https://chainbrief.example/unsubscribe?u=6c6fa2607723 | Manage preferences: https://chainbrief.example/prefs?u=6c6fa2607723
+To cancel your subscription at any time, click unsubscribe. Chain Brief Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==b6c6fa2607723==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>Chain Brief</h1></div>
+<p style=3D"display:none">Preview: Yarrowbit launched a Ethereum indexer th=
+at cuts reorg detection time t</p>
+<h2>Yarrowbit launched a Ethereum indexer that cuts reorg detection time t<=
+/h2><p class=3D"col">Yarrowbit launched a Ethereum indexer that cuts reorg =
+detection time to 4 seconds. The indexer exposes a webhook for confirmed de=
+posits and a separate one for reversals. <a href=3D"https://chainbrief.exam=
+ple/r?u=3D6c6fa2607723&l=3D886">Read more</a></p>
+<h2>Lumivo disclosed an exploit that drained $162M from a bridge contract</=
+h2><p class=3D"col">Lumivo disclosed an exploit that drained $162M from a b=
+ridge contract. Funds were frozen within 49 hours after Amara Okafor coordi=
+nated with three exchanges. <a href=3D"https://chainbrief.example/r?u=3D6c6=
+fa2607723&l=3D72">Read more</a></p>
+<h2>Validators on Ethereum approved proposal LHHA-27, which raises the blo<=
+/h2><p class=3D"col">Validators on Ethereum approved proposal LHHA-27, whic=
+h raises the block gas limit by 51%. Lucia Ferraz argued the change mostly =
+benefits stablecoin settlement volume. <a href=3D"https://chainbrief.exampl=
+e/r?u=3D6c6fa2607723&l=3D991">Read more</a></p>
+<p>We read every reply, even the angry ones.</p>
+<img src=3D"https://chainbrief.example/open.gif?u=3D6c6fa2607723" width=3D"=
+1" height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/6c6fa2607723.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://chainbrief.example/unsub=
+scribe?u=3D6c6fa2607723">Unsubscribe</a> =C2=B7 <a href=3D"https://chainbri=
+ef.example/prefs">Manage preferences</a><br>Chain Brief Media LLC, 548 Mark=
+et St, San Francisco, CA 94104. You can cancel your subscription at any tim=
+e.</td></tr></table>
+</body></html>
+--==b6c6fa2607723==--

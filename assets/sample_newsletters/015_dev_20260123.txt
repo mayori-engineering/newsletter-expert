@@ -1,0 +1,73 @@
+From: "The Dev Loop" <digest@devloop.example>
+To: miguel@example.com
+Subject: =?utf-8?q?The_Dev_Loop_=23102=3A_A_survey_of_53_engineering_teams_by_Nexquil?=
+ =?utf-8?q?l_fou?=
+Date: Fri, 23 Jan 2026 07:32:00 -0800 (UTC-08:00)
+Message-ID: <1dad52c21221.15@devloop.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://devloop.example/unsubscribe?u=1dad52c21221>
+Content-Type: multipart/alternative; boundary="==b1dad52c21221=="
+
+--==b1dad52c21221==
+Content-Type: text/plain; charset=utf-8
+
+The Dev Loop - Issue 102
+
+## A survey of 53 engineering teams by Nexquill found that teams with wri
+A survey of 53 engineering teams by Nexquill found that teams with written RFCs shipped 39% fewer rollbacks. The full report covers review latency and on-call load.
+Read more: https://devloop.example/r?u=1dad52c21221
+
+## Wyncrest published DORA numbers after adopting trunk-based development
+Wyncrest published DORA numbers after adopting trunk-based development: deploy frequency rose to 32 per day and change failure rate fell to 40%.
+Read more: https://devloop.example/r?u=1dad52c21221
+
+## Omar Haddad released Goku-4, a CLI that turns architecture decision re
+Omar Haddad released Goku-4, a CLI that turns architecture decision records into Jira epics. It reached 44K GitHub stars in its first month.
+Read more: https://devloop.example/r?u=1dad52c21221
+
+Thanks for reading. Reply to this email if you have a tip for next week.
+--
+You are receiving this email because you subscribed to The Dev Loop.
+Unsubscribe: https://devloop.example/unsubscribe?u=1dad52c21221 | Manage preferences: https://devloop.example/prefs?u=1dad52c21221
+To cancel your subscription at any time, click unsubscribe. The Dev Loop Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==b1dad52c21221==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: base64
+
+PGh0bWw+PGhlYWQ+PHN0eWxlPmJvZHl7Zm9udC1mYW1pbHk6SGVsdmV0aWNhLEFyaWFsO2NvbG9y
+OiMyMjJ9LmhkcntiYWNrZ3JvdW5kOiMwYjV9IEBtZWRpYSAobWF4LXdpZHRoOjYwMHB4KXsuY29s
+e3dpZHRoOjEwMCUhaW1wb3J0YW50fX08L3N0eWxlPjwvaGVhZD48Ym9keT4KPGRpdiBjbGFzcz0i
+aGRyIj48aDE+VGhlIERldiBMb29wPC9oMT48L2Rpdj4KPHAgc3R5bGU9ImRpc3BsYXk6bm9uZSI+
+UHJldmlldzogQSBzdXJ2ZXkgb2YgNTMgZW5naW5lZXJpbmcgdGVhbXMgYnkgTmV4cXVpbGwgZm91
+bmQgdGhhdCB0ZWFtcyB3aXRoIHdyaTwvcD4KPGgyPkEgc3VydmV5IG9mIDUzIGVuZ2luZWVyaW5n
+IHRlYW1zIGJ5IE5leHF1aWxsIGZvdW5kIHRoYXQgdGVhbXMgd2l0aCB3cmk8L2gyPjxwIGNsYXNz
+PSJjb2wiPkEgc3VydmV5IG9mIDUzIGVuZ2luZWVyaW5nIHRlYW1zIGJ5IE5leHF1aWxsIGZvdW5k
+IHRoYXQgdGVhbXMgd2l0aCB3cml0dGVuIFJGQ3Mgc2hpcHBlZCAzOSUgZmV3ZXIgcm9sbGJhY2tz
+LiBUaGUgZnVsbCByZXBvcnQgY292ZXJzIHJldmlldyBsYXRlbmN5IGFuZCBvbi1jYWxsIGxvYWQu
+IDxhIGhyZWY9Imh0dHBzOi8vZGV2bG9vcC5leGFtcGxlL3I/dT0xZGFkNTJjMjEyMjEmbD00NTgi
+PlJlYWQgbW9yZTwvYT48L3A+CjxoMj5XeW5jcmVzdCBwdWJsaXNoZWQgRE9SQSBudW1iZXJzIGFm
+dGVyIGFkb3B0aW5nIHRydW5rLWJhc2VkIGRldmVsb3BtZW50PC9oMj48cCBjbGFzcz0iY29sIj5X
+eW5jcmVzdCBwdWJsaXNoZWQgRE9SQSBudW1iZXJzIGFmdGVyIGFkb3B0aW5nIHRydW5rLWJhc2Vk
+IGRldmVsb3BtZW50OiBkZXBsb3kgZnJlcXVlbmN5IHJvc2UgdG8gMzIgcGVyIGRheSBhbmQgY2hh
+bmdlIGZhaWx1cmUgcmF0ZSBmZWxsIHRvIDQwJS4gPGEgaHJlZj0iaHR0cHM6Ly9kZXZsb29wLmV4
+YW1wbGUvcj91PTFkYWQ1MmMyMTIyMSZsPTU1MiI+UmVhZCBtb3JlPC9hPjwvcD4KPGgyPk9tYXIg
+SGFkZGFkIHJlbGVhc2VkIEdva3UtNCwgYSBDTEkgdGhhdCB0dXJucyBhcmNoaXRlY3R1cmUgZGVj
+aXNpb24gcmU8L2gyPjxwIGNsYXNzPSJjb2wiPk9tYXIgSGFkZGFkIHJlbGVhc2VkIEdva3UtNCwg
+YSBDTEkgdGhhdCB0dXJucyBhcmNoaXRlY3R1cmUgZGVjaXNpb24gcmVjb3JkcyBpbnRvIEppcmEg
+ZXBpY3MuIEl0IHJlYWNoZWQgNDRLIEdpdEh1YiBzdGFycyBpbiBpdHMgZmlyc3QgbW9udGguIDxh
+IGhyZWY9Imh0dHBzOi8vZGV2bG9vcC5leGFtcGxlL3I/dT0xZGFkNTJjMjEyMjEmbD00OTYiPlJl
+YWQgbW9yZTwvYT48L3A+CjxwPldlIHJlYWQgZXZlcnkgcmVwbHksIGV2ZW4gdGhlIGFuZ3J5IG9u
+ZXMuPC9wPgo8aW1nIHNyYz0iaHR0cHM6Ly9kZXZsb29wLmV4YW1wbGUvb3Blbi5naWY/dT0xZGFk
+NTJjMjEyMjEiIHdpZHRoPSIxIiBoZWlnaHQ9IjEiIGFsdD0iIiBzdHlsZT0iZGlzcGxheTpub25l
+Ij4KPGltZyBzcmM9Imh0dHBzOi8vcHgubWFpbHRyYWNrLmV4YW1wbGUvdC8xZGFkNTJjMjEyMjEu
+cG5nIiB3aWR0aD0iMSIgaGVpZ2h0PSIxIj4KPHRhYmxlIGNsYXNzPSJmb290ZXIiPjx0cj48dGQ+
+PGEgaHJlZj0iaHR0cHM6Ly9kZXZsb29wLmV4YW1wbGUvdW5zdWJzY3JpYmU/dT0xZGFkNTJjMjEy
+MjEiPlVuc3Vic2NyaWJlPC9hPiDCtyA8YSBocmVmPSJodHRwczovL2Rldmxvb3AuZXhhbXBsZS9w
+cmVmcyI+TWFuYWdlIHByZWZlcmVuY2VzPC9hPjxicj5UaGUgRGV2IExvb3AgTWVkaWEgTExDLCA1
+NDggTWFya2V0IFN0LCBTYW4gRnJhbmNpc2NvLCBDQSA5NDEwNC4gWW91IGNhbiBjYW5jZWwgeW91
+ciBzdWJzY3JpcHRpb24gYXQgYW55IHRpbWUuPC90ZD48L3RyPjwvdGFibGU+CjwvYm9keT48L2h0
+bWw+
+
+--==b1dad52c21221==--

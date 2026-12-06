@@ -1,0 +1,61 @@
+From: "Chain Brief" <news@chainbrief.example>
+To: miguel@example.com
+Subject: Chain Brief #112: Glimmera disclosed an exploit that drained $150M
+Date: Tue, 31 Mar 2026 07:52:00 GMT
+Message-ID: <290e4b9c22f4.62@chainbrief.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://chainbrief.example/unsubscribe?u=290e4b9c22f4>
+Content-Type: multipart/alternative; boundary="==b290e4b9c22f4=="
+
+--==b290e4b9c22f4==
+Content-Type: text/plain; charset=utf-8
+
+Chain Brief - Issue 112
+
+## Glimmera disclosed an exploit that drained $150M from a bridge contrac
+Glimmera disclosed an exploit that drained $150M from a bridge contract. Funds were frozen within 43 hours after Hannah Brecht coordinated with three exchanges.
+Read more: https://chainbrief.example/r?u=290e4b9c22f4
+
+## Validators on Ethereum approved proposal DBA-44, which raises the bloc
+Validators on Ethereum approved proposal DBA-44, which raises the block gas limit by 30%. Sofia Lindqvist argued the change mostly benefits stablecoin settlement volume.
+Read more: https://chainbrief.example/r?u=290e4b9c22f4
+
+We read every reply, even the angry ones.
+--
+You are receiving this email because you subscribed to Chain Brief.
+Unsubscribe: https://chainbrief.example/unsubscribe?u=290e4b9c22f4 | Manage preferences: https://chainbrief.example/prefs?u=290e4b9c22f4
+To cancel your subscription at any time, click unsubscribe. Chain Brief Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==b290e4b9c22f4==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>Chain Brief</h1></div>
+<p style=3D"display:none">Preview: Glimmera disclosed an exploit that drain=
+ed $150M from a bridge contrac</p>
+<h2>Glimmera disclosed an exploit that drained $150M from a bridge contrac<=
+/h2><p class=3D"col">Glimmera disclosed an exploit that drained $150M from =
+a bridge contract. Funds were frozen within 43 hours after Hannah Brecht co=
+ordinated with three exchanges. <a href=3D"https://chainbrief.example/r?u=
+=3D290e4b9c22f4&l=3D367">Read more</a></p>
+<h2>Validators on Ethereum approved proposal DBA-44, which raises the bloc<=
+/h2><p class=3D"col">Validators on Ethereum approved proposal DBA-44, which=
+ raises the block gas limit by 30%. Sofia Lindqvist argued the change mostl=
+y benefits stablecoin settlement volume. <a href=3D"https://chainbrief.exam=
+ple/r?u=3D290e4b9c22f4&l=3D916">Read more</a></p>
+<p>We read every reply, even the angry ones.</p>
+<img src=3D"https://chainbrief.example/open.gif?u=3D290e4b9c22f4" width=3D"=
+1" height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/290e4b9c22f4.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://chainbrief.example/unsub=
+scribe?u=3D290e4b9c22f4">Unsubscribe</a> =C2=B7 <a href=3D"https://chainbri=
+ef.example/prefs">Manage preferences</a><br>Chain Brief Media LLC, 548 Mark=
+et St, San Francisco, CA 94104. You can cancel your subscription at any tim=
+e.</td></tr></table>
+</body></html>
+--==b290e4b9c22f4==--

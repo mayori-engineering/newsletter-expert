@@ -1,0 +1,70 @@
+From: "Chain Brief" <news@chainbrief.example>
+To: miguel@example.com
+Subject: Chain Brief #100: Rivenhold disclosed an exploit that drained $18M
+Date: Tue, 06 Jan 2026 07:34:00 GMT
+Message-ID: <efc8b3aa7efe.2@chainbrief.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://chainbrief.example/unsubscribe?u=efc8b3aa7efe>
+Content-Type: multipart/alternative; boundary="==befc8b3aa7efe=="
+
+--==befc8b3aa7efe==
+Content-Type: text/plain; charset=utf-8
+
+Chain Brief - Issue 100
+
+## Rivenhold disclosed an exploit that drained $18M from a bridge contrac
+Rivenhold disclosed an exploit that drained $18M from a bridge contract. Funds were frozen within 15 hours after Priya Natarajan coordinated with three exchanges.
+Read more: https://chainbrief.example/r?u=efc8b3aa7efe
+
+## Moravent launched a Solana indexer that cuts reorg detection time to 5
+Moravent launched a Solana indexer that cuts reorg detection time to 57 seconds. The indexer exposes a webhook for confirmed deposits and a separate one for reversals.
+Read more: https://chainbrief.example/r?u=efc8b3aa7efe
+
+## Validators on Ethereum approved proposal MDLR-31, which raises the blo
+Validators on Ethereum approved proposal MDLR-31, which raises the block gas limit by 9%. Priya Natarajan argued the change mostly benefits stablecoin settlement volume.
+Read more: https://chainbrief.example/r?u=efc8b3aa7efe
+
+Quick housekeeping: we moved our send time to 7am Pacific.
+--
+You are receiving this email because you subscribed to Chain Brief.
+Unsubscribe: https://chainbrief.example/unsubscribe?u=efc8b3aa7efe | Manage preferences: https://chainbrief.example/prefs?u=efc8b3aa7efe
+To cancel your subscription at any time, click unsubscribe. Chain Brief Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==befc8b3aa7efe==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>Chain Brief</h1></div>
+<p style=3D"display:none">Preview: Rivenhold disclosed an exploit that drai=
+ned $18M from a bridge contrac</p>
+<h2>Rivenhold disclosed an exploit that drained $18M from a bridge contrac<=
+/h2><p class=3D"col">Rivenhold disclosed an exploit that drained $18M from =
+a bridge contract. Funds were frozen within 15 hours after Priya Natarajan =
+coordinated with three exchanges. <a href=3D"https://chainbrief.example/r?u=
+=3Defc8b3aa7efe&l=3D897">Read more</a></p>
+<h2>Moravent launched a Solana indexer that cuts reorg detection time to 5<=
+/h2><p class=3D"col">Moravent launched a Solana indexer that cuts reorg det=
+ection time to 57 seconds. The indexer exposes a webhook for confirmed depo=
+sits and a separate one for reversals. <a href=3D"https://chainbrief.exampl=
+e/r?u=3Defc8b3aa7efe&l=3D737">Read more</a></p>
+<h2>Validators on Ethereum approved proposal MDLR-31, which raises the blo<=
+/h2><p class=3D"col">Validators on Ethereum approved proposal MDLR-31, whic=
+h raises the block gas limit by 9%. Priya Natarajan argued the change mostl=
+y benefits stablecoin settlement volume. <a href=3D"https://chainbrief.exam=
+ple/r?u=3Defc8b3aa7efe&l=3D270">Read more</a></p>
+<p>Quick housekeeping: we moved our send time to 7am Pacific.</p>
+<img src=3D"https://chainbrief.example/open.gif?u=3Defc8b3aa7efe" width=3D"=
+1" height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/efc8b3aa7efe.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://chainbrief.example/unsub=
+scribe?u=3Defc8b3aa7efe">Unsubscribe</a> =C2=B7 <a href=3D"https://chainbri=
+ef.example/prefs">Manage preferences</a><br>Chain Brief Media LLC, 548 Mark=
+et St, San Francisco, CA 94104. You can cancel your subscription at any tim=
+e.</td></tr></table>
+</body></html>
+--==befc8b3aa7efe==--

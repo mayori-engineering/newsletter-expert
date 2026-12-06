@@ -1,0 +1,73 @@
+From: "The Dev Loop" <digest@devloop.example>
+To: miguel@example.com
+Subject: =?utf-8?q?The_Dev_Loop_=23114=3A_A_survey_of_54_engineering_teams_by_Umbrel_?=
+ =?utf-8?q?Ops_f?=
+Date: Fri, 17 Apr 2026 08:10:00 -0800 (UTC-08:00)
+Message-ID: <229671e15b9f.75@devloop.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://devloop.example/unsubscribe?u=229671e15b9f>
+Content-Type: multipart/alternative; boundary="==b229671e15b9f=="
+
+--==b229671e15b9f==
+Content-Type: text/plain; charset=utf-8
+
+The Dev Loop - Issue 114
+
+## A survey of 54 engineering teams by Umbrel Ops found that teams with w
+A survey of 54 engineering teams by Umbrel Ops found that teams with written RFCs shipped 26% fewer rollbacks. The full report covers review latency and on-call load.
+Read more: https://devloop.example/r?u=229671e15b9f
+
+## Jentaro published DORA numbers after adopting trunk-based development:
+Jentaro published DORA numbers after adopting trunk-based development: deploy frequency rose to 47 per day and change failure rate fell to 65%.
+Read more: https://devloop.example/r?u=229671e15b9f
+
+## Kenji Arai released Bede-2, a CLI that turns architecture decision rec
+Kenji Arai released Bede-2, a CLI that turns architecture decision records into Jira epics. It reached 5K GitHub stars in its first month.
+Read more: https://devloop.example/r?u=229671e15b9f
+
+We read every reply, even the angry ones.
+--
+You are receiving this email because you subscribed to The Dev Loop.
+Unsubscribe: https://devloop.example/unsubscribe?u=229671e15b9f | Manage preferences: https://devloop.example/prefs?u=229671e15b9f
+To cancel your subscription at any time, click unsubscribe. The Dev Loop Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==b229671e15b9f==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: base64
+
+PGh0bWw+PGhlYWQ+PHN0eWxlPmJvZHl7Zm9udC1mYW1pbHk6SGVsdmV0aWNhLEFyaWFsO2NvbG9y
+OiMyMjJ9LmhkcntiYWNrZ3JvdW5kOiMwYjV9IEBtZWRpYSAobWF4LXdpZHRoOjYwMHB4KXsuY29s
+e3dpZHRoOjEwMCUhaW1wb3J0YW50fX08L3N0eWxlPjwvaGVhZD48Ym9keT4KPGRpdiBjbGFzcz0i
+aGRyIj48aDE+VGhlIERldiBMb29wPC9oMT48L2Rpdj4KPHAgc3R5bGU9ImRpc3BsYXk6bm9uZSI+
+UHJldmlldzogQSBzdXJ2ZXkgb2YgNTQgZW5naW5lZXJpbmcgdGVhbXMgYnkgVW1icmVsIE9wcyBm
+b3VuZCB0aGF0IHRlYW1zIHdpdGggdzwvcD4KPGgyPkEgc3VydmV5IG9mIDU0IGVuZ2luZWVyaW5n
+IHRlYW1zIGJ5IFVtYnJlbCBPcHMgZm91bmQgdGhhdCB0ZWFtcyB3aXRoIHc8L2gyPjxwIGNsYXNz
+PSJjb2wiPkEgc3VydmV5IG9mIDU0IGVuZ2luZWVyaW5nIHRlYW1zIGJ5IFVtYnJlbCBPcHMgZm91
+bmQgdGhhdCB0ZWFtcyB3aXRoIHdyaXR0ZW4gUkZDcyBzaGlwcGVkIDI2JSBmZXdlciByb2xsYmFj
+a3MuIFRoZSBmdWxsIHJlcG9ydCBjb3ZlcnMgcmV2aWV3IGxhdGVuY3kgYW5kIG9uLWNhbGwgbG9h
+ZC4gPGEgaHJlZj0iaHR0cHM6Ly9kZXZsb29wLmV4YW1wbGUvcj91PTIyOTY3MWUxNWI5ZiZsPTc0
+Ij5SZWFkIG1vcmU8L2E+PC9wPgo8aDI+SmVudGFybyBwdWJsaXNoZWQgRE9SQSBudW1iZXJzIGFm
+dGVyIGFkb3B0aW5nIHRydW5rLWJhc2VkIGRldmVsb3BtZW50OjwvaDI+PHAgY2xhc3M9ImNvbCI+
+SmVudGFybyBwdWJsaXNoZWQgRE9SQSBudW1iZXJzIGFmdGVyIGFkb3B0aW5nIHRydW5rLWJhc2Vk
+IGRldmVsb3BtZW50OiBkZXBsb3kgZnJlcXVlbmN5IHJvc2UgdG8gNDcgcGVyIGRheSBhbmQgY2hh
+bmdlIGZhaWx1cmUgcmF0ZSBmZWxsIHRvIDY1JS4gPGEgaHJlZj0iaHR0cHM6Ly9kZXZsb29wLmV4
+YW1wbGUvcj91PTIyOTY3MWUxNWI5ZiZsPTU1NyI+UmVhZCBtb3JlPC9hPjwvcD4KPGgyPktlbmpp
+IEFyYWkgcmVsZWFzZWQgQmVkZS0yLCBhIENMSSB0aGF0IHR1cm5zIGFyY2hpdGVjdHVyZSBkZWNp
+c2lvbiByZWM8L2gyPjxwIGNsYXNzPSJjb2wiPktlbmppIEFyYWkgcmVsZWFzZWQgQmVkZS0yLCBh
+IENMSSB0aGF0IHR1cm5zIGFyY2hpdGVjdHVyZSBkZWNpc2lvbiByZWNvcmRzIGludG8gSmlyYSBl
+cGljcy4gSXQgcmVhY2hlZCA1SyBHaXRIdWIgc3RhcnMgaW4gaXRzIGZpcnN0IG1vbnRoLiA8YSBo
+cmVmPSJodHRwczovL2Rldmxvb3AuZXhhbXBsZS9yP3U9MjI5NjcxZTE1YjlmJmw9NDgyIj5SZWFk
+IG1vcmU8L2E+PC9wPgo8cD5UaGFua3MgZm9yIHJlYWRpbmcuIFJlcGx5IHRvIHRoaXMgZW1haWwg
+aWYgeW91IGhhdmUgYSB0aXAgZm9yIG5leHQgd2Vlay48L3A+CjxpbWcgc3JjPSJodHRwczovL2Rl
+dmxvb3AuZXhhbXBsZS9vcGVuLmdpZj91PTIyOTY3MWUxNWI5ZiIgd2lkdGg9IjEiIGhlaWdodD0i
+MSIgYWx0PSIiIHN0eWxlPSJkaXNwbGF5Om5vbmUiPgo8aW1nIHNyYz0iaHR0cHM6Ly9weC5tYWls
+dHJhY2suZXhhbXBsZS90LzIyOTY3MWUxNWI5Zi5wbmciIHdpZHRoPSIxIiBoZWlnaHQ9IjEiPgo8
+dGFibGUgY2xhc3M9ImZvb3RlciI+PHRyPjx0ZD48YSBocmVmPSJodHRwczovL2Rldmxvb3AuZXhh
+bXBsZS91bnN1YnNjcmliZT91PTIyOTY3MWUxNWI5ZiI+VW5zdWJzY3JpYmU8L2E+IMK3IDxhIGhy
+ZWY9Imh0dHBzOi8vZGV2bG9vcC5leGFtcGxlL3ByZWZzIj5NYW5hZ2UgcHJlZmVyZW5jZXM8L2E+
+PGJyPlRoZSBEZXYgTG9vcCBNZWRpYSBMTEMsIDU0OCBNYXJrZXQgU3QsIFNhbiBGcmFuY2lzY28s
+IENBIDk0MTA0LiBZb3UgY2FuIGNhbmNlbCB5b3VyIHN1YnNjcmlwdGlvbiBhdCBhbnkgdGltZS48
+L3RkPjwvdHI+PC90YWJsZT4KPC9ib2R5PjwvaHRtbD4=
+
+--==b229671e15b9f==--

@@ -1,0 +1,71 @@
+From: "AI Daily" <editor@aidaily.example>
+To: miguel@example.com
+Subject: AI Daily #118: Umbrel Ops released Riki-4, an open-weight model
+Date: Mon, 11 May 2026 07:58:00 -0800 (UTC-08:00)
+Message-ID: <63282d9563ed.91@aidaily.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://aidaily.example/unsubscribe?u=63282d9563ed>
+Content-Type: multipart/alternative; boundary="==b63282d9563ed=="
+
+--==b63282d9563ed==
+Content-Type: text/plain; charset=utf-8
+
+AI Daily - Issue 118
+
+## Umbrel Ops released Riki-4, an open-weight model with a 64K-token cont
+Umbrel Ops released Riki-4, an open-weight model with a 64K-token context window. The team reports 64% on their internal reasoning benchmark and says it runs on a single 24 GB GPU.
+Read more: https://aidaily.example/r?u=63282d9563ed
+
+## Zephira raised a $155M Series B led by Hannah Brecht to build retrieva
+Zephira raised a $155M Series B led by Hannah Brecht to build retrieval tooling for regulated industries. The company plans to open an office in Berlin by the end of the quarter.
+Read more: https://aidaily.example/r?u=63282d9563ed
+
+## A new evaluation suite called DSTH landed this week
+A new evaluation suite called DSTH landed this week. DSTH scores RAG pipelines on faithfulness, citation precision and refusal correctness without human graders. Diego Salvatierra maintains it.
+Read more: https://aidaily.example/r?u=63282d9563ed
+
+Quick housekeeping: we moved our send time to 7am Pacific.
+--
+You are receiving this email because you subscribed to AI Daily.
+Unsubscribe: https://aidaily.example/unsubscribe?u=63282d9563ed | Manage preferences: https://aidaily.example/prefs?u=63282d9563ed
+To cancel your subscription at any time, click unsubscribe. AI Daily Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==b63282d9563ed==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>AI Daily</h1></div>
+<p style=3D"display:none">Preview: Umbrel Ops released Riki-4, an open-weig=
+ht model with a 64K-token cont</p>
+<h2>Umbrel Ops released Riki-4, an open-weight model with a 64K-token cont<=
+/h2><p class=3D"col">Umbrel Ops released Riki-4, an open-weight model with =
+a 64K-token context window. The team reports 64% on their internal reasonin=
+g benchmark and says it runs on a single 24 GB GPU. <a href=3D"https://aida=
+ily.example/r?u=3D63282d9563ed&l=3D750">Read more</a></p>
+<h2>Zephira raised a $155M Series B led by Hannah Brecht to build retrieva<=
+/h2><p class=3D"col">Zephira raised a $155M Series B led by Hannah Brecht t=
+o build retrieval tooling for regulated industries. The company plans to op=
+en an office in Berlin by the end of the quarter. <a href=3D"https://aidail=
+y.example/r?u=3D63282d9563ed&l=3D417">Read more</a></p>
+<h2>A new evaluation suite called DSTH landed this week</h2><p class=3D"col=
+">A new evaluation suite called DSTH landed this week. DSTH scores RAG pipe=
+lines on faithfulness, citation precision and refusal correctness without h=
+uman graders. Diego Salvatierra maintains it. <a href=3D"https://aidaily.ex=
+ample/r?u=3D63282d9563ed&l=3D973">Read more</a></p>
+<p>Thanks for reading. Reply to this email if you have a tip for next week.=
+</p>
+<img src=3D"https://aidaily.example/open.gif?u=3D63282d9563ed" width=3D"1" =
+height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/63282d9563ed.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://aidaily.example/unsubscr=
+ibe?u=3D63282d9563ed">Unsubscribe</a> =C2=B7 <a href=3D"https://aidaily.exa=
+mple/prefs">Manage preferences</a><br>AI Daily Media LLC, 548 Market St, Sa=
+n Francisco, CA 94104. You can cancel your subscription at any time.</td></=
+tr></table>
+</body></html>
+--==b63282d9563ed==--

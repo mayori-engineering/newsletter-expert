@@ -1,0 +1,61 @@
+From: "Cloud Native Weekly" <hello@cnweekly.example>
+To: miguel@example.com
+Subject: Cloud Native Weekly #104: Kubernetes SIG PBR shipped a proposal for topolo
+Date: Wed, 4 Feb 2026 07:00:00 -0800 (UTC-08:00)
+Message-ID: <4d29345512f7.23@cnweekly.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://cnweekly.example/unsubscribe?u=4d29345512f7>
+Content-Type: multipart/alternative; boundary="==b4d29345512f7=="
+
+--==b4d29345512f7==
+Content-Type: text/plain; charset=utf-8
+
+Cloud Native Weekly - Issue 104
+
+## Kubernetes SIG PBR shipped a proposal for topology-aware autoscaling
+Kubernetes SIG PBR shipped a proposal for topology-aware autoscaling. Early adopters at Jentaro saw a 18% drop in cross-zone egress costs over 31 weeks.
+Read more: https://cnweekly.example/r?u=4d29345512f7
+
+## Kestrova open-sourced Tuso-6, an event-driven sidecar that replaces po
+Kestrova open-sourced Tuso-6, an event-driven sidecar that replaces polling with change-data-capture. Amara Okafor said it handled 39K events per second in their Bogota region.
+Read more: https://cnweekly.example/r?u=4d29345512f7
+
+Quick housekeeping: we moved our send time to 7am Pacific.
+--
+You are receiving this email because you subscribed to Cloud Native Weekly.
+Unsubscribe: https://cnweekly.example/unsubscribe?u=4d29345512f7 | Manage preferences: https://cnweekly.example/prefs?u=4d29345512f7
+To cancel your subscription at any time, click unsubscribe. Cloud Native Weekly Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==b4d29345512f7==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>Cloud Native Weekly</h1></div>
+<p style=3D"display:none">Preview: Kubernetes SIG PBR shipped a proposal fo=
+r topology-aware autoscaling</p>
+<h2>Kubernetes SIG PBR shipped a proposal for topology-aware autoscaling</h=
+2><p class=3D"col">Kubernetes SIG PBR shipped a proposal for topology-aware=
+ autoscaling. Early adopters at Jentaro saw a 18% drop in cross-zone egress=
+ costs over 31 weeks. <a href=3D"https://cnweekly.example/r?u=3D4d29345512f=
+7&l=3D81">Read more</a></p>
+<h2>Kestrova open-sourced Tuso-6, an event-driven sidecar that replaces po<=
+/h2><p class=3D"col">Kestrova open-sourced Tuso-6, an event-driven sidecar =
+that replaces polling with change-data-capture. Amara Okafor said it handle=
+d 39K events per second in their Bogota region. <a href=3D"https://cnweekly=
+.example/r?u=3D4d29345512f7&l=3D406">Read more</a></p>
+<p>We read every reply, even the angry ones.</p>
+<img src=3D"https://cnweekly.example/open.gif?u=3D4d29345512f7" width=3D"1"=
+ height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/4d29345512f7.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://cnweekly.example/unsubsc=
+ribe?u=3D4d29345512f7">Unsubscribe</a> =C2=B7 <a href=3D"https://cnweekly.e=
+xample/prefs">Manage preferences</a><br>Cloud Native Weekly Media LLC, 548 =
+Market St, San Francisco, CA 94104. You can cancel your subscription at any=
+ time.</td></tr></table>
+</body></html>
+--==b4d29345512f7==--

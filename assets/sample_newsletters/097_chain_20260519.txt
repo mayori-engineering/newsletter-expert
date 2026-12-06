@@ -1,0 +1,70 @@
+From: "Chain Brief" <news@chainbrief.example>
+To: miguel@example.com
+Subject: Chain Brief #119: Validators on Base approved proposal PDH-48, whi
+Date: 19 May 2026 07:22:00 -0800
+Message-ID: <ffac0345eeda.97@chainbrief.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://chainbrief.example/unsubscribe?u=ffac0345eeda>
+Content-Type: multipart/alternative; boundary="==bffac0345eeda=="
+
+--==bffac0345eeda==
+Content-Type: text/plain; charset=utf-8
+
+Chain Brief - Issue 119
+
+## Validators on Base approved proposal PDH-48, which raises the block ga
+Validators on Base approved proposal PDH-48, which raises the block gas limit by 72%. Lucia Ferraz argued the change mostly benefits stablecoin settlement volume.
+Read more: https://chainbrief.example/r?u=ffac0345eeda
+
+## Ivorline launched a Ethereum indexer that cuts reorg detection time to
+Ivorline launched a Ethereum indexer that cuts reorg detection time to 42 seconds. The indexer exposes a webhook for confirmed deposits and a separate one for reversals.
+Read more: https://chainbrief.example/r?u=ffac0345eeda
+
+## Sablecrest disclosed an exploit that drained $155M from a bridge contr
+Sablecrest disclosed an exploit that drained $155M from a bridge contract. Funds were frozen within 29 hours after Amara Okafor coordinated with three exchanges.
+Read more: https://chainbrief.example/r?u=ffac0345eeda
+
+We read every reply, even the angry ones.
+--
+You are receiving this email because you subscribed to Chain Brief.
+Unsubscribe: https://chainbrief.example/unsubscribe?u=ffac0345eeda | Manage preferences: https://chainbrief.example/prefs?u=ffac0345eeda
+To cancel your subscription at any time, click unsubscribe. Chain Brief Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==bffac0345eeda==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>Chain Brief</h1></div>
+<p style=3D"display:none">Preview: Validators on Base approved proposal PDH=
+-48, which raises the block ga</p>
+<h2>Validators on Base approved proposal PDH-48, which raises the block ga<=
+/h2><p class=3D"col">Validators on Base approved proposal PDH-48, which rai=
+ses the block gas limit by 72%. Lucia Ferraz argued the change mostly benef=
+its stablecoin settlement volume. <a href=3D"https://chainbrief.example/r?u=
+=3Dffac0345eeda&l=3D422">Read more</a></p>
+<h2>Ivorline launched a Ethereum indexer that cuts reorg detection time to<=
+/h2><p class=3D"col">Ivorline launched a Ethereum indexer that cuts reorg d=
+etection time to 42 seconds. The indexer exposes a webhook for confirmed de=
+posits and a separate one for reversals. <a href=3D"https://chainbrief.exam=
+ple/r?u=3Dffac0345eeda&l=3D360">Read more</a></p>
+<h2>Sablecrest disclosed an exploit that drained $155M from a bridge contr<=
+/h2><p class=3D"col">Sablecrest disclosed an exploit that drained $155M fro=
+m a bridge contract. Funds were frozen within 29 hours after Amara Okafor c=
+oordinated with three exchanges. <a href=3D"https://chainbrief.example/r?u=
+=3Dffac0345eeda&l=3D58">Read more</a></p>
+<p>Quick housekeeping: we moved our send time to 7am Pacific.</p>
+<img src=3D"https://chainbrief.example/open.gif?u=3Dffac0345eeda" width=3D"=
+1" height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/ffac0345eeda.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://chainbrief.example/unsub=
+scribe?u=3Dffac0345eeda">Unsubscribe</a> =C2=B7 <a href=3D"https://chainbri=
+ef.example/prefs">Manage preferences</a><br>Chain Brief Media LLC, 548 Mark=
+et St, San Francisco, CA 94104. You can cancel your subscription at any tim=
+e.</td></tr></table>
+</body></html>
+--==bffac0345eeda==--

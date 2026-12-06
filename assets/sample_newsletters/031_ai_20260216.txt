@@ -1,0 +1,71 @@
+From: "AI Daily" <editor@aidaily.example>
+To: miguel@example.com
+Subject: AI Daily #106: A new evaluation suite called NCXX landed this w
+Date: Mon, 16 Feb 2026 07:15:00 -0800 (UTC-08:00)
+Message-ID: <c6644303cbc1.31@aidaily.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://aidaily.example/unsubscribe?u=c6644303cbc1>
+Content-Type: multipart/alternative; boundary="==bc6644303cbc1=="
+
+--==bc6644303cbc1==
+Content-Type: text/plain; charset=utf-8
+
+AI Daily - Issue 106
+
+## A new evaluation suite called NCXX landed this week
+A new evaluation suite called NCXX landed this week. NCXX scores RAG pipelines on faithfulness, citation precision and refusal correctness without human graders. Hannah Brecht maintains it.
+Read more: https://aidaily.example/r?u=c6644303cbc1
+
+## Fennwick raised a $130M Series A led by Sofia Lindqvist to build retri
+Fennwick raised a $130M Series A led by Sofia Lindqvist to build retrieval tooling for regulated industries. The company plans to open an office in Nairobi by the end of the quarter.
+Read more: https://aidaily.example/r?u=c6644303cbc1
+
+## Quintara released Tode-7, an open-weight model with a 64K-token contex
+Quintara released Tode-7, an open-weight model with a 64K-token context window. The team reports 89% on their internal reasoning benchmark and says it runs on a single 24 GB GPU.
+Read more: https://aidaily.example/r?u=c6644303cbc1
+
+Thanks for reading. Reply to this email if you have a tip for next week.
+--
+You are receiving this email because you subscribed to AI Daily.
+Unsubscribe: https://aidaily.example/unsubscribe?u=c6644303cbc1 | Manage preferences: https://aidaily.example/prefs?u=c6644303cbc1
+To cancel your subscription at any time, click unsubscribe. AI Daily Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==bc6644303cbc1==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>AI Daily</h1></div>
+<p style=3D"display:none">Preview: A new evaluation suite called NCXX lande=
+d this week</p>
+<h2>A new evaluation suite called NCXX landed this week</h2><p class=3D"col=
+">A new evaluation suite called NCXX landed this week. NCXX scores RAG pipe=
+lines on faithfulness, citation precision and refusal correctness without h=
+uman graders. Hannah Brecht maintains it. <a href=3D"https://aidaily.exampl=
+e/r?u=3Dc6644303cbc1&l=3D531">Read more</a></p>
+<h2>Fennwick raised a $130M Series A led by Sofia Lindqvist to build retri<=
+/h2><p class=3D"col">Fennwick raised a $130M Series A led by Sofia Lindqvis=
+t to build retrieval tooling for regulated industries. The company plans to=
+ open an office in Nairobi by the end of the quarter. <a href=3D"https://ai=
+daily.example/r?u=3Dc6644303cbc1&l=3D157">Read more</a></p>
+<h2>Quintara released Tode-7, an open-weight model with a 64K-token contex<=
+/h2><p class=3D"col">Quintara released Tode-7, an open-weight model with a =
+64K-token context window. The team reports 89% on their internal reasoning =
+benchmark and says it runs on a single 24 GB GPU. <a href=3D"https://aidail=
+y.example/r?u=3Dc6644303cbc1&l=3D312">Read more</a></p>
+<p>Thanks for reading. Reply to this email if you have a tip for next week.=
+</p>
+<img src=3D"https://aidaily.example/open.gif?u=3Dc6644303cbc1" width=3D"1" =
+height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/c6644303cbc1.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://aidaily.example/unsubscr=
+ibe?u=3Dc6644303cbc1">Unsubscribe</a> =C2=B7 <a href=3D"https://aidaily.exa=
+mple/prefs">Manage preferences</a><br>AI Daily Media LLC, 548 Market St, Sa=
+n Francisco, CA 94104. You can cancel your subscription at any time.</td></=
+tr></table>
+</body></html>
+--==bc6644303cbc1==--

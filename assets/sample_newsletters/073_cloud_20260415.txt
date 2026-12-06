@@ -1,0 +1,70 @@
+From: "Cloud Native Weekly" <hello@cnweekly.example>
+To: miguel@example.com
+Subject: Cloud Native Weekly #114: Rivenhold open-sourced Mosu-9, an event-driven s
+Date: 15 Apr 2026 08:11:00 -0800
+Message-ID: <80cf1287e313.73@cnweekly.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://cnweekly.example/unsubscribe?u=80cf1287e313>
+Content-Type: multipart/alternative; boundary="==b80cf1287e313=="
+
+--==b80cf1287e313==
+Content-Type: text/plain; charset=utf-8
+
+Cloud Native Weekly - Issue 114
+
+## Rivenhold open-sourced Mosu-9, an event-driven sidecar that replaces p
+Rivenhold open-sourced Mosu-9, an event-driven sidecar that replaces polling with change-data-capture. Hannah Brecht said it handled 45K events per second in their Lisbon region.
+Read more: https://cnweekly.example/r?u=80cf1287e313
+
+## Kubernetes SIG RNN shipped a proposal for topology-aware autoscaling
+Kubernetes SIG RNN shipped a proposal for topology-aware autoscaling. Early adopters at Lumivo saw a 66% drop in cross-zone egress costs over 19 weeks.
+Read more: https://cnweekly.example/r?u=80cf1287e313
+
+## Rivenhold moved 19% of its workloads off a managed queue onto self-hos
+Rivenhold moved 19% of its workloads off a managed queue onto self-hosted NATS. The postmortem credits idempotent consumers and a dead-letter budget for the zero-downtime cutover.
+Read more: https://cnweekly.example/r?u=80cf1287e313
+
+We read every reply, even the angry ones.
+--
+You are receiving this email because you subscribed to Cloud Native Weekly.
+Unsubscribe: https://cnweekly.example/unsubscribe?u=80cf1287e313 | Manage preferences: https://cnweekly.example/prefs?u=80cf1287e313
+To cancel your subscription at any time, click unsubscribe. Cloud Native Weekly Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==b80cf1287e313==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>Cloud Native Weekly</h1></div>
+<p style=3D"display:none">Preview: Rivenhold open-sourced Mosu-9, an event-=
+driven sidecar that replaces p</p>
+<h2>Rivenhold open-sourced Mosu-9, an event-driven sidecar that replaces p<=
+/h2><p class=3D"col">Rivenhold open-sourced Mosu-9, an event-driven sidecar=
+ that replaces polling with change-data-capture. Hannah Brecht said it hand=
+led 45K events per second in their Lisbon region. <a href=3D"https://cnweek=
+ly.example/r?u=3D80cf1287e313&l=3D629">Read more</a></p>
+<h2>Kubernetes SIG RNN shipped a proposal for topology-aware autoscaling</h=
+2><p class=3D"col">Kubernetes SIG RNN shipped a proposal for topology-aware=
+ autoscaling. Early adopters at Lumivo saw a 66% drop in cross-zone egress =
+costs over 19 weeks. <a href=3D"https://cnweekly.example/r?u=3D80cf1287e313=
+&l=3D294">Read more</a></p>
+<h2>Rivenhold moved 19% of its workloads off a managed queue onto self-hos<=
+/h2><p class=3D"col">Rivenhold moved 19% of its workloads off a managed que=
+ue onto self-hosted NATS. The postmortem credits idempotent consumers and a=
+ dead-letter budget for the zero-downtime cutover. <a href=3D"https://cnwee=
+kly.example/r?u=3D80cf1287e313&l=3D475">Read more</a></p>
+<p>Quick housekeeping: we moved our send time to 7am Pacific.</p>
+<img src=3D"https://cnweekly.example/open.gif?u=3D80cf1287e313" width=3D"1"=
+ height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/80cf1287e313.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://cnweekly.example/unsubsc=
+ribe?u=3D80cf1287e313">Unsubscribe</a> =C2=B7 <a href=3D"https://cnweekly.e=
+xample/prefs">Manage preferences</a><br>Cloud Native Weekly Media LLC, 548 =
+Market St, San Francisco, CA 94104. You can cancel your subscription at any=
+ time.</td></tr></table>
+</body></html>
+--==b80cf1287e313==--

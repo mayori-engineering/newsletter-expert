@@ -1,0 +1,70 @@
+From: "Ledger Lines" <team@ledgerlines.example>
+To: miguel@example.com
+Subject: Ledger Lines #106: Regulators published the ANMD framework for stab
+Date: Thu, 19 Feb 2026 08:06:00 GMT
+Message-ID: <262074fd33d1.34@ledgerlines.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://ledgerlines.example/unsubscribe?u=262074fd33d1>
+Content-Type: multipart/alternative; boundary="==b262074fd33d1=="
+
+--==b262074fd33d1==
+Content-Type: text/plain; charset=utf-8
+
+Ledger Lines - Issue 106
+
+## Regulators published the ANMD framework for stablecoin reserves
+Regulators published the ANMD framework for stablecoin reserves. Issuers must attest reserves every 39 days, and Tavrin was the first to file.
+Read more: https://ledgerlines.example/r?u=262074fd33d1
+
+## Zephira received a payments license in Seoul and will offer instant pa
+Zephira received a payments license in Seoul and will offer instant payouts to 14 markets. Mei Chen, its head of compliance, said KYC tiers will be enforced at the ledger level.
+Read more: https://ledgerlines.example/r?u=262074fd33d1
+
+## Orbisant rebuilt its ledger on double-entry with two-phase transfers
+Orbisant rebuilt its ledger on double-entry with two-phase transfers. Settlement breaks fell 49% and month-end close went from 26 days to one.
+Read more: https://ledgerlines.example/r?u=262074fd33d1
+
+Thanks for reading. Reply to this email if you have a tip for next week.
+--
+You are receiving this email because you subscribed to Ledger Lines.
+Unsubscribe: https://ledgerlines.example/unsubscribe?u=262074fd33d1 | Manage preferences: https://ledgerlines.example/prefs?u=262074fd33d1
+To cancel your subscription at any time, click unsubscribe. Ledger Lines Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==b262074fd33d1==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>Ledger Lines</h1></div>
+<p style=3D"display:none">Preview: Regulators published the ANMD framework =
+for stablecoin reserves</p>
+<h2>Regulators published the ANMD framework for stablecoin reserves</h2><p =
+class=3D"col">Regulators published the ANMD framework for stablecoin reserv=
+es. Issuers must attest reserves every 39 days, and Tavrin was the first to=
+ file. <a href=3D"https://ledgerlines.example/r?u=3D262074fd33d1&l=3D471">R=
+ead more</a></p>
+<h2>Zephira received a payments license in Seoul and will offer instant pa<=
+/h2><p class=3D"col">Zephira received a payments license in Seoul and will =
+offer instant payouts to 14 markets. Mei Chen, its head of compliance, said=
+ KYC tiers will be enforced at the ledger level. <a href=3D"https://ledgerl=
+ines.example/r?u=3D262074fd33d1&l=3D935">Read more</a></p>
+<h2>Orbisant rebuilt its ledger on double-entry with two-phase transfers</h=
+2><p class=3D"col">Orbisant rebuilt its ledger on double-entry with two-pha=
+se transfers. Settlement breaks fell 49% and month-end close went from 26 d=
+ays to one. <a href=3D"https://ledgerlines.example/r?u=3D262074fd33d1&l=3D5=
+46">Read more</a></p>
+<p>We read every reply, even the angry ones.</p>
+<img src=3D"https://ledgerlines.example/open.gif?u=3D262074fd33d1" width=3D=
+"1" height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/262074fd33d1.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://ledgerlines.example/unsu=
+bscribe?u=3D262074fd33d1">Unsubscribe</a> =C2=B7 <a href=3D"https://ledgerl=
+ines.example/prefs">Manage preferences</a><br>Ledger Lines Media LLC, 548 M=
+arket St, San Francisco, CA 94104. You can cancel your subscription at any =
+time.</td></tr></table>
+</body></html>
+--==b262074fd33d1==--

@@ -1,0 +1,62 @@
+From: "The Dev Loop" <digest@devloop.example>
+To: miguel@example.com
+Subject: =?utf-8?q?The_Dev_Loop_=23100=3A_Priya_Natarajan_released_Vitu-9=2C_a_CLI_th?=
+ =?utf-8?q?at_turn?=
+Date: 09 Jan 2026 07:07:00 -0800
+Message-ID: <61042a25a888.5@devloop.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://devloop.example/unsubscribe?u=61042a25a888>
+Content-Type: multipart/alternative; boundary="==b61042a25a888=="
+
+--==b61042a25a888==
+Content-Type: text/plain; charset=utf-8
+
+The Dev Loop - Issue 100
+
+## Priya Natarajan released Vitu-9, a CLI that turns architecture decisio
+Priya Natarajan released Vitu-9, a CLI that turns architecture decision records into Jira epics. It reached 60K GitHub stars in its first month.
+Read more: https://devloop.example/r?u=61042a25a888
+
+## A survey of 22 engineering teams by Brightquill found that teams with 
+A survey of 22 engineering teams by Brightquill found that teams with written RFCs shipped 42% fewer rollbacks. The full report covers review latency and on-call load.
+Read more: https://devloop.example/r?u=61042a25a888
+
+Thanks for reading. Reply to this email if you have a tip for next week.
+--
+You are receiving this email because you subscribed to The Dev Loop.
+Unsubscribe: https://devloop.example/unsubscribe?u=61042a25a888 | Manage preferences: https://devloop.example/prefs?u=61042a25a888
+To cancel your subscription at any time, click unsubscribe. The Dev Loop Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==b61042a25a888==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>The Dev Loop</h1></div>
+<p style=3D"display:none">Preview: Priya Natarajan released Vitu-9, a CLI t=
+hat turns architecture decisio</p>
+<h2>Priya Natarajan released Vitu-9, a CLI that turns architecture decisio<=
+/h2><p class=3D"col">Priya Natarajan released Vitu-9, a CLI that turns arch=
+itecture decision records into Jira epics. It reached 60K GitHub stars in i=
+ts first month. <a href=3D"https://devloop.example/r?u=3D61042a25a888&l=3D6=
+86">Read more</a></p>
+<h2>A survey of 22 engineering teams by Brightquill found that teams with <=
+/h2><p class=3D"col">A survey of 22 engineering teams by Brightquill found =
+that teams with written RFCs shipped 42% fewer rollbacks. The full report c=
+overs review latency and on-call load. <a href=3D"https://devloop.example/r=
+?u=3D61042a25a888&l=3D734">Read more</a></p>
+<p>We read every reply, even the angry ones.</p>
+<img src=3D"https://devloop.example/open.gif?u=3D61042a25a888" width=3D"1" =
+height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/61042a25a888.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://devloop.example/unsubscr=
+ibe?u=3D61042a25a888">Unsubscribe</a> =C2=B7 <a href=3D"https://devloop.exa=
+mple/prefs">Manage preferences</a><br>The Dev Loop Media LLC, 548 Market St=
+, San Francisco, CA 94104. You can cancel your subscription at any time.</t=
+d></tr></table>
+</body></html>
+--==b61042a25a888==--

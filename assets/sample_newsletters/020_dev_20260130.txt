@@ -1,0 +1,43 @@
+From: "The Dev Loop" <digest@devloop.example>
+To: miguel@example.com
+Subject: =?utf-8?q?The_Dev_Loop_=23103=3A_Kestrova_published_DORA_numbers_after_adopt?=
+ =?utf-8?q?ing_t?=
+Date: Fri, 30 Jan 2026 07:26:00 -0800
+Message-ID: <d46e11906f50.20@devloop.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://devloop.example/unsubscribe?u=d46e11906f50>
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>The Dev Loop</h1></div>
+<p style=3D"display:none">Preview: Kestrova published DORA numbers after ad=
+opting trunk-based development</p>
+<h2>Kestrova published DORA numbers after adopting trunk-based development<=
+/h2><p class=3D"col">Kestrova published DORA numbers after adopting trunk-b=
+ased development: deploy frequency rose to 3 per day and change failure rat=
+e fell to 31%. <a href=3D"https://devloop.example/r?u=3Dd46e11906f50&l=3D61=
+2">Read more</a></p>
+<h2>A survey of 31 engineering teams by Ivorline found that teams with wri<=
+/h2><p class=3D"col">A survey of 31 engineering teams by Ivorline found tha=
+t teams with written RFCs shipped 12% fewer rollbacks. The full report cove=
+rs review latency and on-call load. <a href=3D"https://devloop.example/r?u=
+=3Dd46e11906f50&l=3D544">Read more</a></p>
+<h2>Mei Chen released Zota-9, a CLI that turns architecture decision recor<=
+/h2><p class=3D"col">Mei Chen released Zota-9, a CLI that turns architectur=
+e decision records into Jira epics. It reached 47K GitHub stars in its firs=
+t month. <a href=3D"https://devloop.example/r?u=3Dd46e11906f50&l=3D302">Rea=
+d more</a></p>
+<p>We read every reply, even the angry ones.</p>
+<img src=3D"https://devloop.example/open.gif?u=3Dd46e11906f50" width=3D"1" =
+height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/d46e11906f50.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://devloop.example/unsubscr=
+ibe?u=3Dd46e11906f50">Unsubscribe</a> =C2=B7 <a href=3D"https://devloop.exa=
+mple/prefs">Manage preferences</a><br>The Dev Loop Media LLC, 548 Market St=
+, San Francisco, CA 94104. You can cancel your subscription at any time.</t=
+d></tr></table>
+</body></html>

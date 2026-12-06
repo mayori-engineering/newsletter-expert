@@ -1,0 +1,43 @@
+From: "Chain Brief" <news@chainbrief.example>
+To: miguel@example.com
+Subject: Chain Brief #110: Brightquill launched a Arbitrum indexer that cut
+Date: Tue, 17 Mar 2026 07:39:00 -0800
+Message-ID: <34871a9c672a.52@chainbrief.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://chainbrief.example/unsubscribe?u=34871a9c672a>
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>Chain Brief</h1></div>
+<p style=3D"display:none">Preview: Brightquill launched a Arbitrum indexer =
+that cuts reorg detection time</p>
+<h2>Brightquill launched a Arbitrum indexer that cuts reorg detection time<=
+/h2><p class=3D"col">Brightquill launched a Arbitrum indexer that cuts reor=
+g detection time to 5 seconds. The indexer exposes a webhook for confirmed =
+deposits and a separate one for reversals. <a href=3D"https://chainbrief.ex=
+ample/r?u=3D34871a9c672a&l=3D13">Read more</a></p>
+<h2>Validators on Solana approved proposal GEZ-11, which raises the block <=
+/h2><p class=3D"col">Validators on Solana approved proposal GEZ-11, which r=
+aises the block gas limit by 22%. Kenji Arai argued the change mostly benef=
+its stablecoin settlement volume. <a href=3D"https://chainbrief.example/r?u=
+=3D34871a9c672a&l=3D64">Read more</a></p>
+<h2>Kestrova disclosed an exploit that drained $70M from a bridge contract<=
+/h2><p class=3D"col">Kestrova disclosed an exploit that drained $70M from a=
+ bridge contract. Funds were frozen within 8 hours after Priya Natarajan co=
+ordinated with three exchanges. <a href=3D"https://chainbrief.example/r?u=
+=3D34871a9c672a&l=3D851">Read more</a></p>
+<p>Thanks for reading. Reply to this email if you have a tip for next week.=
+</p>
+<img src=3D"https://chainbrief.example/open.gif?u=3D34871a9c672a" width=3D"=
+1" height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/34871a9c672a.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://chainbrief.example/unsub=
+scribe?u=3D34871a9c672a">Unsubscribe</a> =C2=B7 <a href=3D"https://chainbri=
+ef.example/prefs">Manage preferences</a><br>Chain Brief Media LLC, 548 Mark=
+et St, San Francisco, CA 94104. You can cancel your subscription at any tim=
+e.</td></tr></table>
+</body></html>

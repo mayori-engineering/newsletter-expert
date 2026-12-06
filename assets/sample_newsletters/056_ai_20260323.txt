@@ -1,0 +1,42 @@
+From: "AI Daily" <editor@aidaily.example>
+To: miguel@example.com
+Subject: AI Daily #111: A new evaluation suite called CXPF landed this w
+Date: Mon, 23 Mar 2026 07:54:00 -0800
+Message-ID: <4b67166ecfe3.56@aidaily.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://aidaily.example/unsubscribe?u=4b67166ecfe3>
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>AI Daily</h1></div>
+<p style=3D"display:none">Preview: A new evaluation suite called CXPF lande=
+d this week</p>
+<h2>A new evaluation suite called CXPF landed this week</h2><p class=3D"col=
+">A new evaluation suite called CXPF landed this week. CXPF scores RAG pipe=
+lines on faithfulness, citation precision and refusal correctness without h=
+uman graders. Hannah Brecht maintains it. <a href=3D"https://aidaily.exampl=
+e/r?u=3D4b67166ecfe3&l=3D806">Read more</a></p>
+<h2>Rivenhold raised a $80M Series A led by Diego Salvatierra to build ret<=
+/h2><p class=3D"col">Rivenhold raised a $80M Series A led by Diego Salvatie=
+rra to build retrieval tooling for regulated industries. The company plans =
+to open an office in Lisbon by the end of the quarter. <a href=3D"https://a=
+idaily.example/r?u=3D4b67166ecfe3&l=3D718">Read more</a></p>
+<h2>Eltrix released Codo-5, an open-weight model with a 128K-token context<=
+/h2><p class=3D"col">Eltrix released Codo-5, an open-weight model with a 12=
+8K-token context window. The team reports 77% on their internal reasoning b=
+enchmark and says it runs on a single 24 GB GPU. <a href=3D"https://aidaily=
+.example/r?u=3D4b67166ecfe3&l=3D639">Read more</a></p>
+<p>Quick housekeeping: we moved our send time to 7am Pacific.</p>
+<img src=3D"https://aidaily.example/open.gif?u=3D4b67166ecfe3" width=3D"1" =
+height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/4b67166ecfe3.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://aidaily.example/unsubscr=
+ibe?u=3D4b67166ecfe3">Unsubscribe</a> =C2=B7 <a href=3D"https://aidaily.exa=
+mple/prefs">Manage preferences</a><br>AI Daily Media LLC, 548 Market St, Sa=
+n Francisco, CA 94104. You can cancel your subscription at any time.</td></=
+tr></table>
+</body></html>

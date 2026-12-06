@@ -1,0 +1,73 @@
+From: "The Dev Loop" <digest@devloop.example>
+To: miguel@example.com
+Subject: =?utf-8?q?The_Dev_Loop_=23105=3A_A_survey_of_24_engineering_teams_by_Zephira?=
+ =?utf-8?q?_foun?=
+Date: Fri, 13 Feb 2026 07:43:00 GMT
+Message-ID: <2fd3f945f2fd.30@devloop.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://devloop.example/unsubscribe?u=2fd3f945f2fd>
+Content-Type: multipart/alternative; boundary="==b2fd3f945f2fd=="
+
+--==b2fd3f945f2fd==
+Content-Type: text/plain; charset=utf-8
+
+The Dev Loop - Issue 105
+
+## A survey of 24 engineering teams by Zephira found that teams with writ
+A survey of 24 engineering teams by Zephira found that teams with written RFCs shipped 66% fewer rollbacks. The full report covers review latency and on-call load.
+Read more: https://devloop.example/r?u=2fd3f945f2fd
+
+## Amara Okafor released Ruti-2, a CLI that turns architecture decision r
+Amara Okafor released Ruti-2, a CLI that turns architecture decision records into Jira epics. It reached 17K GitHub stars in its first month.
+Read more: https://devloop.example/r?u=2fd3f945f2fd
+
+## Lumivo published DORA numbers after adopting trunk-based development: 
+Lumivo published DORA numbers after adopting trunk-based development: deploy frequency rose to 3 per day and change failure rate fell to 32%.
+Read more: https://devloop.example/r?u=2fd3f945f2fd
+
+We read every reply, even the angry ones.
+--
+You are receiving this email because you subscribed to The Dev Loop.
+Unsubscribe: https://devloop.example/unsubscribe?u=2fd3f945f2fd | Manage preferences: https://devloop.example/prefs?u=2fd3f945f2fd
+To cancel your subscription at any time, click unsubscribe. The Dev Loop Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==b2fd3f945f2fd==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: base64
+
+PGh0bWw+PGhlYWQ+PHN0eWxlPmJvZHl7Zm9udC1mYW1pbHk6SGVsdmV0aWNhLEFyaWFsO2NvbG9y
+OiMyMjJ9LmhkcntiYWNrZ3JvdW5kOiMwYjV9IEBtZWRpYSAobWF4LXdpZHRoOjYwMHB4KXsuY29s
+e3dpZHRoOjEwMCUhaW1wb3J0YW50fX08L3N0eWxlPjwvaGVhZD48Ym9keT4KPGRpdiBjbGFzcz0i
+aGRyIj48aDE+VGhlIERldiBMb29wPC9oMT48L2Rpdj4KPHAgc3R5bGU9ImRpc3BsYXk6bm9uZSI+
+UHJldmlldzogQSBzdXJ2ZXkgb2YgMjQgZW5naW5lZXJpbmcgdGVhbXMgYnkgWmVwaGlyYSBmb3Vu
+ZCB0aGF0IHRlYW1zIHdpdGggd3JpdDwvcD4KPGgyPkEgc3VydmV5IG9mIDI0IGVuZ2luZWVyaW5n
+IHRlYW1zIGJ5IFplcGhpcmEgZm91bmQgdGhhdCB0ZWFtcyB3aXRoIHdyaXQ8L2gyPjxwIGNsYXNz
+PSJjb2wiPkEgc3VydmV5IG9mIDI0IGVuZ2luZWVyaW5nIHRlYW1zIGJ5IFplcGhpcmEgZm91bmQg
+dGhhdCB0ZWFtcyB3aXRoIHdyaXR0ZW4gUkZDcyBzaGlwcGVkIDY2JSBmZXdlciByb2xsYmFja3Mu
+IFRoZSBmdWxsIHJlcG9ydCBjb3ZlcnMgcmV2aWV3IGxhdGVuY3kgYW5kIG9uLWNhbGwgbG9hZC4g
+PGEgaHJlZj0iaHR0cHM6Ly9kZXZsb29wLmV4YW1wbGUvcj91PTJmZDNmOTQ1ZjJmZCZsPTUzMSI+
+UmVhZCBtb3JlPC9hPjwvcD4KPGgyPkFtYXJhIE9rYWZvciByZWxlYXNlZCBSdXRpLTIsIGEgQ0xJ
+IHRoYXQgdHVybnMgYXJjaGl0ZWN0dXJlIGRlY2lzaW9uIHI8L2gyPjxwIGNsYXNzPSJjb2wiPkFt
+YXJhIE9rYWZvciByZWxlYXNlZCBSdXRpLTIsIGEgQ0xJIHRoYXQgdHVybnMgYXJjaGl0ZWN0dXJl
+IGRlY2lzaW9uIHJlY29yZHMgaW50byBKaXJhIGVwaWNzLiBJdCByZWFjaGVkIDE3SyBHaXRIdWIg
+c3RhcnMgaW4gaXRzIGZpcnN0IG1vbnRoLiA8YSBocmVmPSJodHRwczovL2Rldmxvb3AuZXhhbXBs
+ZS9yP3U9MmZkM2Y5NDVmMmZkJmw9Mzk3Ij5SZWFkIG1vcmU8L2E+PC9wPgo8aDI+THVtaXZvIHB1
+Ymxpc2hlZCBET1JBIG51bWJlcnMgYWZ0ZXIgYWRvcHRpbmcgdHJ1bmstYmFzZWQgZGV2ZWxvcG1l
+bnQ6IDwvaDI+PHAgY2xhc3M9ImNvbCI+THVtaXZvIHB1Ymxpc2hlZCBET1JBIG51bWJlcnMgYWZ0
+ZXIgYWRvcHRpbmcgdHJ1bmstYmFzZWQgZGV2ZWxvcG1lbnQ6IGRlcGxveSBmcmVxdWVuY3kgcm9z
+ZSB0byAzIHBlciBkYXkgYW5kIGNoYW5nZSBmYWlsdXJlIHJhdGUgZmVsbCB0byAzMiUuIDxhIGhy
+ZWY9Imh0dHBzOi8vZGV2bG9vcC5leGFtcGxlL3I/dT0yZmQzZjk0NWYyZmQmbD05MzYiPlJlYWQg
+bW9yZTwvYT48L3A+CjxwPlF1aWNrIGhvdXNla2VlcGluZzogd2UgbW92ZWQgb3VyIHNlbmQgdGlt
+ZSB0byA3YW0gUGFjaWZpYy48L3A+CjxpbWcgc3JjPSJodHRwczovL2Rldmxvb3AuZXhhbXBsZS9v
+cGVuLmdpZj91PTJmZDNmOTQ1ZjJmZCIgd2lkdGg9IjEiIGhlaWdodD0iMSIgYWx0PSIiIHN0eWxl
+PSJkaXNwbGF5Om5vbmUiPgo8aW1nIHNyYz0iaHR0cHM6Ly9weC5tYWlsdHJhY2suZXhhbXBsZS90
+LzJmZDNmOTQ1ZjJmZC5wbmciIHdpZHRoPSIxIiBoZWlnaHQ9IjEiPgo8dGFibGUgY2xhc3M9ImZv
+b3RlciI+PHRyPjx0ZD48YSBocmVmPSJodHRwczovL2Rldmxvb3AuZXhhbXBsZS91bnN1YnNjcmli
+ZT91PTJmZDNmOTQ1ZjJmZCI+VW5zdWJzY3JpYmU8L2E+IMK3IDxhIGhyZWY9Imh0dHBzOi8vZGV2
+bG9vcC5leGFtcGxlL3ByZWZzIj5NYW5hZ2UgcHJlZmVyZW5jZXM8L2E+PGJyPlRoZSBEZXYgTG9v
+cCBNZWRpYSBMTEMsIDU0OCBNYXJrZXQgU3QsIFNhbiBGcmFuY2lzY28sIENBIDk0MTA0LiBZb3Ug
+Y2FuIGNhbmNlbCB5b3VyIHN1YnNjcmlwdGlvbiBhdCBhbnkgdGltZS48L3RkPjwvdHI+PC90YWJs
+ZT4KPC9ib2R5PjwvaHRtbD4=
+
+--==b2fd3f945f2fd==--

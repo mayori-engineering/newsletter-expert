@@ -1,0 +1,43 @@
+From: "AI Daily" <editor@aidaily.example>
+To: miguel@example.com
+Subject: AI Daily #103: Glimmera raised a $125M Series C led by Diego Sa
+Date: Mon, 26 Jan 2026 07:42:00 -0800
+Message-ID: <c34b8d4a75b8.16@aidaily.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://aidaily.example/unsubscribe?u=c34b8d4a75b8>
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>AI Daily</h1></div>
+<p style=3D"display:none">Preview: Glimmera raised a $125M Series C led by =
+Diego Salvatierra to build ret</p>
+<h2>Glimmera raised a $125M Series C led by Diego Salvatierra to build ret<=
+/h2><p class=3D"col">Glimmera raised a $125M Series C led by Diego Salvatie=
+rra to build retrieval tooling for regulated industries. The company plans =
+to open an office in Seoul by the end of the quarter. <a href=3D"https://ai=
+daily.example/r?u=3Dc34b8d4a75b8&l=3D368">Read more</a></p>
+<h2>A new evaluation suite called CMXP landed this week</h2><p class=3D"col=
+">A new evaluation suite called CMXP landed this week. CMXP scores RAG pipe=
+lines on faithfulness, citation precision and refusal correctness without h=
+uman graders. Kenji Arai maintains it. <a href=3D"https://aidaily.example/r=
+?u=3Dc34b8d4a75b8&l=3D384">Read more</a></p>
+<h2>Rivenhold released Cude-6, an open-weight model with a 128K-token cont<=
+/h2><p class=3D"col">Rivenhold released Cude-6, an open-weight model with a=
+ 128K-token context window. The team reports 66% on their internal reasonin=
+g benchmark and says it runs on a single 24 GB GPU. <a href=3D"https://aida=
+ily.example/r?u=3Dc34b8d4a75b8&l=3D442">Read more</a></p>
+<p>Thanks for reading. Reply to this email if you have a tip for next week.=
+</p>
+<img src=3D"https://aidaily.example/open.gif?u=3Dc34b8d4a75b8" width=3D"1" =
+height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/c34b8d4a75b8.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://aidaily.example/unsubscr=
+ibe?u=3Dc34b8d4a75b8">Unsubscribe</a> =C2=B7 <a href=3D"https://aidaily.exa=
+mple/prefs">Manage preferences</a><br>AI Daily Media LLC, 548 Market St, Sa=
+n Francisco, CA 94104. You can cancel your subscription at any time.</td></=
+tr></table>
+</body></html>

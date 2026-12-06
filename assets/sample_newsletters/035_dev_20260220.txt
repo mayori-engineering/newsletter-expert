@@ -1,0 +1,71 @@
+From: "The Dev Loop" <digest@devloop.example>
+To: miguel@example.com
+Subject: =?utf-8?q?The_Dev_Loop_=23106=3A_A_survey_of_38_engineering_teams_by_Glimmer?=
+ =?utf-8?q?a_fou?=
+Date: Fri, 20 Feb 2026 08:09:00 -0800 (UTC-08:00)
+Message-ID: <ad055ab28d4a.35@devloop.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://devloop.example/unsubscribe?u=ad055ab28d4a>
+Content-Type: multipart/alternative; boundary="==bad055ab28d4a=="
+
+--==bad055ab28d4a==
+Content-Type: text/plain; charset=utf-8
+
+The Dev Loop - Issue 106
+
+## A survey of 38 engineering teams by Glimmera found that teams with wri
+A survey of 38 engineering teams by Glimmera found that teams with written RFCs shipped 57% fewer rollbacks. The full report covers review latency and on-call load.
+Read more: https://devloop.example/r?u=ad055ab28d4a
+
+## Kenji Arai released Rena-6, a CLI that turns architecture decision rec
+Kenji Arai released Rena-6, a CLI that turns architecture decision records into Jira epics. It reached 46K GitHub stars in its first month.
+Read more: https://devloop.example/r?u=ad055ab28d4a
+
+## Eltrix published DORA numbers after adopting trunk-based development: 
+Eltrix published DORA numbers after adopting trunk-based development: deploy frequency rose to 28 per day and change failure rate fell to 69%.
+Read more: https://devloop.example/r?u=ad055ab28d4a
+
+We read every reply, even the angry ones.
+--
+You are receiving this email because you subscribed to The Dev Loop.
+Unsubscribe: https://devloop.example/unsubscribe?u=ad055ab28d4a | Manage preferences: https://devloop.example/prefs?u=ad055ab28d4a
+To cancel your subscription at any time, click unsubscribe. The Dev Loop Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==bad055ab28d4a==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>The Dev Loop</h1></div>
+<p style=3D"display:none">Preview: A survey of 38 engineering teams by Glim=
+mera found that teams with wri</p>
+<h2>A survey of 38 engineering teams by Glimmera found that teams with wri<=
+/h2><p class=3D"col">A survey of 38 engineering teams by Glimmera found tha=
+t teams with written RFCs shipped 57% fewer rollbacks. The full report cove=
+rs review latency and on-call load. <a href=3D"https://devloop.example/r?u=
+=3Dad055ab28d4a&l=3D667">Read more</a></p>
+<h2>Kenji Arai released Rena-6, a CLI that turns architecture decision rec<=
+/h2><p class=3D"col">Kenji Arai released Rena-6, a CLI that turns architect=
+ure decision records into Jira epics. It reached 46K GitHub stars in its fi=
+rst month. <a href=3D"https://devloop.example/r?u=3Dad055ab28d4a&l=3D205">R=
+ead more</a></p>
+<h2>Eltrix published DORA numbers after adopting trunk-based development: <=
+/h2><p class=3D"col">Eltrix published DORA numbers after adopting trunk-bas=
+ed development: deploy frequency rose to 28 per day and change failure rate=
+ fell to 69%. <a href=3D"https://devloop.example/r?u=3Dad055ab28d4a&l=3D775=
+">Read more</a></p>
+<p>We read every reply, even the angry ones.</p>
+<img src=3D"https://devloop.example/open.gif?u=3Dad055ab28d4a" width=3D"1" =
+height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/ad055ab28d4a.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://devloop.example/unsubscr=
+ibe?u=3Dad055ab28d4a">Unsubscribe</a> =C2=B7 <a href=3D"https://devloop.exa=
+mple/prefs">Manage preferences</a><br>The Dev Loop Media LLC, 548 Market St=
+, San Francisco, CA 94104. You can cancel your subscription at any time.</t=
+d></tr></table>
+</body></html>
+--==bad055ab28d4a==--

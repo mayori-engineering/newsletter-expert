@@ -1,0 +1,73 @@
+From: "AI Daily" <editor@aidaily.example>
+To: miguel@example.com
+Subject: AI Daily #110: A new evaluation suite called HMHR landed this w
+Date: Mon, 16 Mar 2026 07:13:00 -0800 (UTC-08:00)
+Message-ID: <92ebe4eec67c.51@aidaily.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://aidaily.example/unsubscribe?u=92ebe4eec67c>
+Content-Type: multipart/alternative; boundary="==b92ebe4eec67c=="
+
+--==b92ebe4eec67c==
+Content-Type: text/plain; charset=utf-8
+
+AI Daily - Issue 110
+
+## A new evaluation suite called HMHR landed this week
+A new evaluation suite called HMHR landed this week. HMHR scores RAG pipelines on faithfulness, citation precision and refusal correctness without human graders. Amara Okafor maintains it.
+Read more: https://aidaily.example/r?u=92ebe4eec67c
+
+## Sablecrest released Race-5, an open-weight model with a 64K-token cont
+Sablecrest released Race-5, an open-weight model with a 64K-token context window. The team reports 86% on their internal reasoning benchmark and says it runs on a single 24 GB GPU.
+Read more: https://aidaily.example/r?u=92ebe4eec67c
+
+## Sablecrest raised a $143M Series A led by Amara Okafor to build retrie
+Sablecrest raised a $143M Series A led by Amara Okafor to build retrieval tooling for regulated industries. The company plans to open an office in Lisbon by the end of the quarter.
+Read more: https://aidaily.example/r?u=92ebe4eec67c
+
+Quick housekeeping: we moved our send time to 7am Pacific.
+--
+You are receiving this email because you subscribed to AI Daily.
+Unsubscribe: https://aidaily.example/unsubscribe?u=92ebe4eec67c | Manage preferences: https://aidaily.example/prefs?u=92ebe4eec67c
+To cancel your subscription at any time, click unsubscribe. AI Daily Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==b92ebe4eec67c==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: base64
+
+PGh0bWw+PGhlYWQ+PHN0eWxlPmJvZHl7Zm9udC1mYW1pbHk6SGVsdmV0aWNhLEFyaWFsO2NvbG9y
+OiMyMjJ9LmhkcntiYWNrZ3JvdW5kOiMwYjV9IEBtZWRpYSAobWF4LXdpZHRoOjYwMHB4KXsuY29s
+e3dpZHRoOjEwMCUhaW1wb3J0YW50fX08L3N0eWxlPjwvaGVhZD48Ym9keT4KPGRpdiBjbGFzcz0i
+aGRyIj48aDE+QUkgRGFpbHk8L2gxPjwvZGl2Pgo8cCBzdHlsZT0iZGlzcGxheTpub25lIj5QcmV2
+aWV3OiBBIG5ldyBldmFsdWF0aW9uIHN1aXRlIGNhbGxlZCBITUhSIGxhbmRlZCB0aGlzIHdlZWs8
+L3A+CjxoMj5BIG5ldyBldmFsdWF0aW9uIHN1aXRlIGNhbGxlZCBITUhSIGxhbmRlZCB0aGlzIHdl
+ZWs8L2gyPjxwIGNsYXNzPSJjb2wiPkEgbmV3IGV2YWx1YXRpb24gc3VpdGUgY2FsbGVkIEhNSFIg
+bGFuZGVkIHRoaXMgd2Vlay4gSE1IUiBzY29yZXMgUkFHIHBpcGVsaW5lcyBvbiBmYWl0aGZ1bG5l
+c3MsIGNpdGF0aW9uIHByZWNpc2lvbiBhbmQgcmVmdXNhbCBjb3JyZWN0bmVzcyB3aXRob3V0IGh1
+bWFuIGdyYWRlcnMuIEFtYXJhIE9rYWZvciBtYWludGFpbnMgaXQuIDxhIGhyZWY9Imh0dHBzOi8v
+YWlkYWlseS5leGFtcGxlL3I/dT05MmViZTRlZWM2N2MmbD0zODYiPlJlYWQgbW9yZTwvYT48L3A+
+CjxoMj5TYWJsZWNyZXN0IHJlbGVhc2VkIFJhY2UtNSwgYW4gb3Blbi13ZWlnaHQgbW9kZWwgd2l0
+aCBhIDY0Sy10b2tlbiBjb250PC9oMj48cCBjbGFzcz0iY29sIj5TYWJsZWNyZXN0IHJlbGVhc2Vk
+IFJhY2UtNSwgYW4gb3Blbi13ZWlnaHQgbW9kZWwgd2l0aCBhIDY0Sy10b2tlbiBjb250ZXh0IHdp
+bmRvdy4gVGhlIHRlYW0gcmVwb3J0cyA4NiUgb24gdGhlaXIgaW50ZXJuYWwgcmVhc29uaW5nIGJl
+bmNobWFyayBhbmQgc2F5cyBpdCBydW5zIG9uIGEgc2luZ2xlIDI0IEdCIEdQVS4gPGEgaHJlZj0i
+aHR0cHM6Ly9haWRhaWx5LmV4YW1wbGUvcj91PTkyZWJlNGVlYzY3YyZsPTg3MCI+UmVhZCBtb3Jl
+PC9hPjwvcD4KPGgyPlNhYmxlY3Jlc3QgcmFpc2VkIGEgJDE0M00gU2VyaWVzIEEgbGVkIGJ5IEFt
+YXJhIE9rYWZvciB0byBidWlsZCByZXRyaWU8L2gyPjxwIGNsYXNzPSJjb2wiPlNhYmxlY3Jlc3Qg
+cmFpc2VkIGEgJDE0M00gU2VyaWVzIEEgbGVkIGJ5IEFtYXJhIE9rYWZvciB0byBidWlsZCByZXRy
+aWV2YWwgdG9vbGluZyBmb3IgcmVndWxhdGVkIGluZHVzdHJpZXMuIFRoZSBjb21wYW55IHBsYW5z
+IHRvIG9wZW4gYW4gb2ZmaWNlIGluIExpc2JvbiBieSB0aGUgZW5kIG9mIHRoZSBxdWFydGVyLiA8
+YSBocmVmPSJodHRwczovL2FpZGFpbHkuZXhhbXBsZS9yP3U9OTJlYmU0ZWVjNjdjJmw9NzU2Ij5S
+ZWFkIG1vcmU8L2E+PC9wPgo8cD5RdWljayBob3VzZWtlZXBpbmc6IHdlIG1vdmVkIG91ciBzZW5k
+IHRpbWUgdG8gN2FtIFBhY2lmaWMuPC9wPgo8aW1nIHNyYz0iaHR0cHM6Ly9haWRhaWx5LmV4YW1w
+bGUvb3Blbi5naWY/dT05MmViZTRlZWM2N2MiIHdpZHRoPSIxIiBoZWlnaHQ9IjEiIGFsdD0iIiBz
+dHlsZT0iZGlzcGxheTpub25lIj4KPGltZyBzcmM9Imh0dHBzOi8vcHgubWFpbHRyYWNrLmV4YW1w
+bGUvdC85MmViZTRlZWM2N2MucG5nIiB3aWR0aD0iMSIgaGVpZ2h0PSIxIj4KPHRhYmxlIGNsYXNz
+PSJmb290ZXIiPjx0cj48dGQ+PGEgaHJlZj0iaHR0cHM6Ly9haWRhaWx5LmV4YW1wbGUvdW5zdWJz
+Y3JpYmU/dT05MmViZTRlZWM2N2MiPlVuc3Vic2NyaWJlPC9hPiDCtyA8YSBocmVmPSJodHRwczov
+L2FpZGFpbHkuZXhhbXBsZS9wcmVmcyI+TWFuYWdlIHByZWZlcmVuY2VzPC9hPjxicj5BSSBEYWls
+eSBNZWRpYSBMTEMsIDU0OCBNYXJrZXQgU3QsIFNhbiBGcmFuY2lzY28sIENBIDk0MTA0LiBZb3Ug
+Y2FuIGNhbmNlbCB5b3VyIHN1YnNjcmlwdGlvbiBhdCBhbnkgdGltZS48L3RkPjwvdHI+PC90YWJs
+ZT4KPC9ib2R5PjwvaHRtbD4=
+
+--==b92ebe4eec67c==--

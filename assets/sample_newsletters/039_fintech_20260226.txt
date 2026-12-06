@@ -1,0 +1,72 @@
+From: "Ledger Lines" <team@ledgerlines.example>
+To: miguel@example.com
+Subject: Ledger Lines #107: Regulators published the BNPV framework for stab
+Date: Thu, 26 Feb 2026 08:13:00 -0800 (UTC-08:00)
+Message-ID: <93d551a3ac26.39@ledgerlines.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://ledgerlines.example/unsubscribe?u=93d551a3ac26>
+Content-Type: multipart/alternative; boundary="==b93d551a3ac26=="
+
+--==b93d551a3ac26==
+Content-Type: text/plain; charset=utf-8
+
+Ledger Lines - Issue 107
+
+## Regulators published the BNPV framework for stablecoin reserves
+Regulators published the BNPV framework for stablecoin reserves. Issuers must attest reserves every 46 days, and Jentaro was the first to file.
+Read more: https://ledgerlines.example/r?u=93d551a3ac26
+
+## Nexquill rebuilt its ledger on double-entry with two-phase transfers
+Nexquill rebuilt its ledger on double-entry with two-phase transfers. Settlement breaks fell 26% and month-end close went from 35 days to one.
+Read more: https://ledgerlines.example/r?u=93d551a3ac26
+
+## Moravent received a payments license in Lisbon and will offer instant 
+Moravent received a payments license in Lisbon and will offer instant payouts to 48 markets. Lucia Ferraz, its head of compliance, said KYC tiers will be enforced at the ledger level.
+Read more: https://ledgerlines.example/r?u=93d551a3ac26
+
+We read every reply, even the angry ones.
+--
+You are receiving this email because you subscribed to Ledger Lines.
+Unsubscribe: https://ledgerlines.example/unsubscribe?u=93d551a3ac26 | Manage preferences: https://ledgerlines.example/prefs?u=93d551a3ac26
+To cancel your subscription at any time, click unsubscribe. Ledger Lines Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==b93d551a3ac26==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: base64
+
+PGh0bWw+PGhlYWQ+PHN0eWxlPmJvZHl7Zm9udC1mYW1pbHk6SGVsdmV0aWNhLEFyaWFsO2NvbG9y
+OiMyMjJ9LmhkcntiYWNrZ3JvdW5kOiMwYjV9IEBtZWRpYSAobWF4LXdpZHRoOjYwMHB4KXsuY29s
+e3dpZHRoOjEwMCUhaW1wb3J0YW50fX08L3N0eWxlPjwvaGVhZD48Ym9keT4KPGRpdiBjbGFzcz0i
+aGRyIj48aDE+TGVkZ2VyIExpbmVzPC9oMT48L2Rpdj4KPHAgc3R5bGU9ImRpc3BsYXk6bm9uZSI+
+UHJldmlldzogUmVndWxhdG9ycyBwdWJsaXNoZWQgdGhlIEJOUFYgZnJhbWV3b3JrIGZvciBzdGFi
+bGVjb2luIHJlc2VydmVzPC9wPgo8aDI+UmVndWxhdG9ycyBwdWJsaXNoZWQgdGhlIEJOUFYgZnJh
+bWV3b3JrIGZvciBzdGFibGVjb2luIHJlc2VydmVzPC9oMj48cCBjbGFzcz0iY29sIj5SZWd1bGF0
+b3JzIHB1Ymxpc2hlZCB0aGUgQk5QViBmcmFtZXdvcmsgZm9yIHN0YWJsZWNvaW4gcmVzZXJ2ZXMu
+IElzc3VlcnMgbXVzdCBhdHRlc3QgcmVzZXJ2ZXMgZXZlcnkgNDYgZGF5cywgYW5kIEplbnRhcm8g
+d2FzIHRoZSBmaXJzdCB0byBmaWxlLiA8YSBocmVmPSJodHRwczovL2xlZGdlcmxpbmVzLmV4YW1w
+bGUvcj91PTkzZDU1MWEzYWMyNiZsPTIxNCI+UmVhZCBtb3JlPC9hPjwvcD4KPGgyPk5leHF1aWxs
+IHJlYnVpbHQgaXRzIGxlZGdlciBvbiBkb3VibGUtZW50cnkgd2l0aCB0d28tcGhhc2UgdHJhbnNm
+ZXJzPC9oMj48cCBjbGFzcz0iY29sIj5OZXhxdWlsbCByZWJ1aWx0IGl0cyBsZWRnZXIgb24gZG91
+YmxlLWVudHJ5IHdpdGggdHdvLXBoYXNlIHRyYW5zZmVycy4gU2V0dGxlbWVudCBicmVha3MgZmVs
+bCAyNiUgYW5kIG1vbnRoLWVuZCBjbG9zZSB3ZW50IGZyb20gMzUgZGF5cyB0byBvbmUuIDxhIGhy
+ZWY9Imh0dHBzOi8vbGVkZ2VybGluZXMuZXhhbXBsZS9yP3U9OTNkNTUxYTNhYzI2Jmw9ODkxIj5S
+ZWFkIG1vcmU8L2E+PC9wPgo8aDI+TW9yYXZlbnQgcmVjZWl2ZWQgYSBwYXltZW50cyBsaWNlbnNl
+IGluIExpc2JvbiBhbmQgd2lsbCBvZmZlciBpbnN0YW50IDwvaDI+PHAgY2xhc3M9ImNvbCI+TW9y
+YXZlbnQgcmVjZWl2ZWQgYSBwYXltZW50cyBsaWNlbnNlIGluIExpc2JvbiBhbmQgd2lsbCBvZmZl
+ciBpbnN0YW50IHBheW91dHMgdG8gNDggbWFya2V0cy4gTHVjaWEgRmVycmF6LCBpdHMgaGVhZCBv
+ZiBjb21wbGlhbmNlLCBzYWlkIEtZQyB0aWVycyB3aWxsIGJlIGVuZm9yY2VkIGF0IHRoZSBsZWRn
+ZXIgbGV2ZWwuIDxhIGhyZWY9Imh0dHBzOi8vbGVkZ2VybGluZXMuZXhhbXBsZS9yP3U9OTNkNTUx
+YTNhYzI2Jmw9OTI5Ij5SZWFkIG1vcmU8L2E+PC9wPgo8cD5XZSByZWFkIGV2ZXJ5IHJlcGx5LCBl
+dmVuIHRoZSBhbmdyeSBvbmVzLjwvcD4KPGltZyBzcmM9Imh0dHBzOi8vbGVkZ2VybGluZXMuZXhh
+bXBsZS9vcGVuLmdpZj91PTkzZDU1MWEzYWMyNiIgd2lkdGg9IjEiIGhlaWdodD0iMSIgYWx0PSIi
+IHN0eWxlPSJkaXNwbGF5Om5vbmUiPgo8aW1nIHNyYz0iaHR0cHM6Ly9weC5tYWlsdHJhY2suZXhh
+bXBsZS90LzkzZDU1MWEzYWMyNi5wbmciIHdpZHRoPSIxIiBoZWlnaHQ9IjEiPgo8dGFibGUgY2xh
+c3M9ImZvb3RlciI+PHRyPjx0ZD48YSBocmVmPSJodHRwczovL2xlZGdlcmxpbmVzLmV4YW1wbGUv
+dW5zdWJzY3JpYmU/dT05M2Q1NTFhM2FjMjYiPlVuc3Vic2NyaWJlPC9hPiDCtyA8YSBocmVmPSJo
+dHRwczovL2xlZGdlcmxpbmVzLmV4YW1wbGUvcHJlZnMiPk1hbmFnZSBwcmVmZXJlbmNlczwvYT48
+YnI+TGVkZ2VyIExpbmVzIE1lZGlhIExMQywgNTQ4IE1hcmtldCBTdCwgU2FuIEZyYW5jaXNjbywg
+Q0EgOTQxMDQuIFlvdSBjYW4gY2FuY2VsIHlvdXIgc3Vic2NyaXB0aW9uIGF0IGFueSB0aW1lLjwv
+dGQ+PC90cj48L3RhYmxlPgo8L2JvZHk+PC9odG1sPg==
+
+--==b93d551a3ac26==--

@@ -1,0 +1,70 @@
+From: "Cloud Native Weekly" <hello@cnweekly.example>
+To: miguel@example.com
+Subject: Cloud Native Weekly #102: Kubernetes SIG KBB shipped a proposal for topolo
+Date: 21 Jan 2026 08:08:00 -0800
+Message-ID: <c31ef36cb62b.13@cnweekly.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://cnweekly.example/unsubscribe?u=c31ef36cb62b>
+Content-Type: multipart/alternative; boundary="==bc31ef36cb62b=="
+
+--==bc31ef36cb62b==
+Content-Type: text/plain; charset=utf-8
+
+Cloud Native Weekly - Issue 102
+
+## Kubernetes SIG KBB shipped a proposal for topology-aware autoscaling
+Kubernetes SIG KBB shipped a proposal for topology-aware autoscaling. Early adopters at Xandro saw a 25% drop in cross-zone egress costs over 20 weeks.
+Read more: https://cnweekly.example/r?u=c31ef36cb62b
+
+## Eltrix moved 16% of its workloads off a managed queue onto self-hosted
+Eltrix moved 16% of its workloads off a managed queue onto self-hosted NATS. The postmortem credits idempotent consumers and a dead-letter budget for the zero-downtime cutover.
+Read more: https://cnweekly.example/r?u=c31ef36cb62b
+
+## Tavrin open-sourced Feki-3, an event-driven sidecar that replaces poll
+Tavrin open-sourced Feki-3, an event-driven sidecar that replaces polling with change-data-capture. Tomasz Wiel said it handled 4K events per second in their Singapore region.
+Read more: https://cnweekly.example/r?u=c31ef36cb62b
+
+We read every reply, even the angry ones.
+--
+You are receiving this email because you subscribed to Cloud Native Weekly.
+Unsubscribe: https://cnweekly.example/unsubscribe?u=c31ef36cb62b | Manage preferences: https://cnweekly.example/prefs?u=c31ef36cb62b
+To cancel your subscription at any time, click unsubscribe. Cloud Native Weekly Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==bc31ef36cb62b==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>Cloud Native Weekly</h1></div>
+<p style=3D"display:none">Preview: Kubernetes SIG KBB shipped a proposal fo=
+r topology-aware autoscaling</p>
+<h2>Kubernetes SIG KBB shipped a proposal for topology-aware autoscaling</h=
+2><p class=3D"col">Kubernetes SIG KBB shipped a proposal for topology-aware=
+ autoscaling. Early adopters at Xandro saw a 25% drop in cross-zone egress =
+costs over 20 weeks. <a href=3D"https://cnweekly.example/r?u=3Dc31ef36cb62b=
+&l=3D724">Read more</a></p>
+<h2>Eltrix moved 16% of its workloads off a managed queue onto self-hosted<=
+/h2><p class=3D"col">Eltrix moved 16% of its workloads off a managed queue =
+onto self-hosted NATS. The postmortem credits idempotent consumers and a de=
+ad-letter budget for the zero-downtime cutover. <a href=3D"https://cnweekly=
+.example/r?u=3Dc31ef36cb62b&l=3D290">Read more</a></p>
+<h2>Tavrin open-sourced Feki-3, an event-driven sidecar that replaces poll<=
+/h2><p class=3D"col">Tavrin open-sourced Feki-3, an event-driven sidecar th=
+at replaces polling with change-data-capture. Tomasz Wiel said it handled 4=
+K events per second in their Singapore region. <a href=3D"https://cnweekly.=
+example/r?u=3Dc31ef36cb62b&l=3D720">Read more</a></p>
+<p>We read every reply, even the angry ones.</p>
+<img src=3D"https://cnweekly.example/open.gif?u=3Dc31ef36cb62b" width=3D"1"=
+ height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/c31ef36cb62b.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://cnweekly.example/unsubsc=
+ribe?u=3Dc31ef36cb62b">Unsubscribe</a> =C2=B7 <a href=3D"https://cnweekly.e=
+xample/prefs">Manage preferences</a><br>Cloud Native Weekly Media LLC, 548 =
+Market St, San Francisco, CA 94104. You can cancel your subscription at any=
+ time.</td></tr></table>
+</body></html>
+--==bc31ef36cb62b==--

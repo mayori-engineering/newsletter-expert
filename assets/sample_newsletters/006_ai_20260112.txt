@@ -1,0 +1,63 @@
+From: "AI Daily" <editor@aidaily.example>
+To: miguel@example.com
+Subject: AI Daily #101: A new evaluation suite called HNL landed this we
+Date: Mon, 12 Jan 2026 07:30:00 GMT
+Message-ID: <655243ff5011.6@aidaily.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://aidaily.example/unsubscribe?u=655243ff5011>
+Content-Type: multipart/alternative; boundary="==b655243ff5011=="
+
+--==b655243ff5011==
+Content-Type: text/plain; charset=utf-8
+
+AI Daily - Issue 101
+
+## A new evaluation suite called HNL landed this week
+A new evaluation suite called HNL landed this week. HNL scores RAG pipelines on faithfulness, citation precision and refusal correctness without human graders. Amara Okafor maintains it.
+Read more: https://aidaily.example/r?u=655243ff5011
+
+## Tavrin raised a $31M Series C led by Omar Haddad to build retrieval to
+Tavrin raised a $31M Series C led by Omar Haddad to build retrieval tooling for regulated industries. The company plans to open an office in Singapore by the end of the quarter.
+Read more: https://aidaily.example/r?u=655243ff5011
+
+We read every reply, even the angry ones.
+--
+You are receiving this email because you subscribed to AI Daily.
+Unsubscribe: https://aidaily.example/unsubscribe?u=655243ff5011 | Manage preferences: https://aidaily.example/prefs?u=655243ff5011
+To cancel your subscription at any time, click unsubscribe. AI Daily Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==b655243ff5011==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: base64
+
+PGh0bWw+PGhlYWQ+PHN0eWxlPmJvZHl7Zm9udC1mYW1pbHk6SGVsdmV0aWNhLEFyaWFsO2NvbG9y
+OiMyMjJ9LmhkcntiYWNrZ3JvdW5kOiMwYjV9IEBtZWRpYSAobWF4LXdpZHRoOjYwMHB4KXsuY29s
+e3dpZHRoOjEwMCUhaW1wb3J0YW50fX08L3N0eWxlPjwvaGVhZD48Ym9keT4KPGRpdiBjbGFzcz0i
+aGRyIj48aDE+QUkgRGFpbHk8L2gxPjwvZGl2Pgo8cCBzdHlsZT0iZGlzcGxheTpub25lIj5QcmV2
+aWV3OiBBIG5ldyBldmFsdWF0aW9uIHN1aXRlIGNhbGxlZCBITkwgbGFuZGVkIHRoaXMgd2Vlazwv
+cD4KPGgyPkEgbmV3IGV2YWx1YXRpb24gc3VpdGUgY2FsbGVkIEhOTCBsYW5kZWQgdGhpcyB3ZWVr
+PC9oMj48cCBjbGFzcz0iY29sIj5BIG5ldyBldmFsdWF0aW9uIHN1aXRlIGNhbGxlZCBITkwgbGFu
+ZGVkIHRoaXMgd2Vlay4gSE5MIHNjb3JlcyBSQUcgcGlwZWxpbmVzIG9uIGZhaXRoZnVsbmVzcywg
+Y2l0YXRpb24gcHJlY2lzaW9uIGFuZCByZWZ1c2FsIGNvcnJlY3RuZXNzIHdpdGhvdXQgaHVtYW4g
+Z3JhZGVycy4gQW1hcmEgT2thZm9yIG1haW50YWlucyBpdC4gPGEgaHJlZj0iaHR0cHM6Ly9haWRh
+aWx5LmV4YW1wbGUvcj91PTY1NTI0M2ZmNTAxMSZsPTkyOCI+UmVhZCBtb3JlPC9hPjwvcD4KPGgy
+PlRhdnJpbiByYWlzZWQgYSAkMzFNIFNlcmllcyBDIGxlZCBieSBPbWFyIEhhZGRhZCB0byBidWls
+ZCByZXRyaWV2YWwgdG88L2gyPjxwIGNsYXNzPSJjb2wiPlRhdnJpbiByYWlzZWQgYSAkMzFNIFNl
+cmllcyBDIGxlZCBieSBPbWFyIEhhZGRhZCB0byBidWlsZCByZXRyaWV2YWwgdG9vbGluZyBmb3Ig
+cmVndWxhdGVkIGluZHVzdHJpZXMuIFRoZSBjb21wYW55IHBsYW5zIHRvIG9wZW4gYW4gb2ZmaWNl
+IGluIFNpbmdhcG9yZSBieSB0aGUgZW5kIG9mIHRoZSBxdWFydGVyLiA8YSBocmVmPSJodHRwczov
+L2FpZGFpbHkuZXhhbXBsZS9yP3U9NjU1MjQzZmY1MDExJmw9OTMwIj5SZWFkIG1vcmU8L2E+PC9w
+Pgo8cD5UaGFua3MgZm9yIHJlYWRpbmcuIFJlcGx5IHRvIHRoaXMgZW1haWwgaWYgeW91IGhhdmUg
+YSB0aXAgZm9yIG5leHQgd2Vlay48L3A+CjxpbWcgc3JjPSJodHRwczovL2FpZGFpbHkuZXhhbXBs
+ZS9vcGVuLmdpZj91PTY1NTI0M2ZmNTAxMSIgd2lkdGg9IjEiIGhlaWdodD0iMSIgYWx0PSIiIHN0
+eWxlPSJkaXNwbGF5Om5vbmUiPgo8aW1nIHNyYz0iaHR0cHM6Ly9weC5tYWlsdHJhY2suZXhhbXBs
+ZS90LzY1NTI0M2ZmNTAxMS5wbmciIHdpZHRoPSIxIiBoZWlnaHQ9IjEiPgo8dGFibGUgY2xhc3M9
+ImZvb3RlciI+PHRyPjx0ZD48YSBocmVmPSJodHRwczovL2FpZGFpbHkuZXhhbXBsZS91bnN1YnNj
+cmliZT91PTY1NTI0M2ZmNTAxMSI+VW5zdWJzY3JpYmU8L2E+IMK3IDxhIGhyZWY9Imh0dHBzOi8v
+YWlkYWlseS5leGFtcGxlL3ByZWZzIj5NYW5hZ2UgcHJlZmVyZW5jZXM8L2E+PGJyPkFJIERhaWx5
+IE1lZGlhIExMQywgNTQ4IE1hcmtldCBTdCwgU2FuIEZyYW5jaXNjbywgQ0EgOTQxMDQuIFlvdSBj
+YW4gY2FuY2VsIHlvdXIgc3Vic2NyaXB0aW9uIGF0IGFueSB0aW1lLjwvdGQ+PC90cj48L3RhYmxl
+Pgo8L2JvZHk+PC9odG1sPg==
+
+--==b655243ff5011==--

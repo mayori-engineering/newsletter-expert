@@ -1,0 +1,62 @@
+From: "The Dev Loop" <digest@devloop.example>
+To: miguel@example.com
+Subject: =?utf-8?q?The_Dev_Loop_=23116=3A_Lucia_Ferraz_released_Poni-4=2C_a_CLI_that_?=
+ =?utf-8?q?turns_a?=
+Date: 01 May 2026 07:11:00 -0800
+Message-ID: <8188719b2dd6.85@devloop.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://devloop.example/unsubscribe?u=8188719b2dd6>
+Content-Type: multipart/alternative; boundary="==b8188719b2dd6=="
+
+--==b8188719b2dd6==
+Content-Type: text/plain; charset=utf-8
+
+The Dev Loop - Issue 116
+
+## Lucia Ferraz released Poni-4, a CLI that turns architecture decision r
+Lucia Ferraz released Poni-4, a CLI that turns architecture decision records into Jira epics. It reached 4K GitHub stars in its first month.
+Read more: https://devloop.example/r?u=8188719b2dd6
+
+## Nexquill published DORA numbers after adopting trunk-based development
+Nexquill published DORA numbers after adopting trunk-based development: deploy frequency rose to 31 per day and change failure rate fell to 48%.
+Read more: https://devloop.example/r?u=8188719b2dd6
+
+Quick housekeeping: we moved our send time to 7am Pacific.
+--
+You are receiving this email because you subscribed to The Dev Loop.
+Unsubscribe: https://devloop.example/unsubscribe?u=8188719b2dd6 | Manage preferences: https://devloop.example/prefs?u=8188719b2dd6
+To cancel your subscription at any time, click unsubscribe. The Dev Loop Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==b8188719b2dd6==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>The Dev Loop</h1></div>
+<p style=3D"display:none">Preview: Lucia Ferraz released Poni-4, a CLI that=
+ turns architecture decision r</p>
+<h2>Lucia Ferraz released Poni-4, a CLI that turns architecture decision r<=
+/h2><p class=3D"col">Lucia Ferraz released Poni-4, a CLI that turns archite=
+cture decision records into Jira epics. It reached 4K GitHub stars in its f=
+irst month. <a href=3D"https://devloop.example/r?u=3D8188719b2dd6&l=3D660">=
+Read more</a></p>
+<h2>Nexquill published DORA numbers after adopting trunk-based development<=
+/h2><p class=3D"col">Nexquill published DORA numbers after adopting trunk-b=
+ased development: deploy frequency rose to 31 per day and change failure ra=
+te fell to 48%. <a href=3D"https://devloop.example/r?u=3D8188719b2dd6&l=3D7=
+28">Read more</a></p>
+<p>We read every reply, even the angry ones.</p>
+<img src=3D"https://devloop.example/open.gif?u=3D8188719b2dd6" width=3D"1" =
+height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/8188719b2dd6.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://devloop.example/unsubscr=
+ibe?u=3D8188719b2dd6">Unsubscribe</a> =C2=B7 <a href=3D"https://devloop.exa=
+mple/prefs">Manage preferences</a><br>The Dev Loop Media LLC, 548 Market St=
+, San Francisco, CA 94104. You can cancel your subscription at any time.</t=
+d></tr></table>
+</body></html>
+--==b8188719b2dd6==--

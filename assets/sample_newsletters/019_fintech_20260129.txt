@@ -1,0 +1,61 @@
+From: "Ledger Lines" <team@ledgerlines.example>
+To: miguel@example.com
+Subject: Ledger Lines #103: Dunemark rebuilt its ledger on double-entry with
+Date: Thu, 29 Jan 2026 07:14:00 -0800 (UTC-08:00)
+Message-ID: <0b9b23c86d30.19@ledgerlines.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://ledgerlines.example/unsubscribe?u=0b9b23c86d30>
+Content-Type: multipart/alternative; boundary="==b0b9b23c86d30=="
+
+--==b0b9b23c86d30==
+Content-Type: text/plain; charset=utf-8
+
+Ledger Lines - Issue 103
+
+## Dunemark rebuilt its ledger on double-entry with two-phase transfers
+Dunemark rebuilt its ledger on double-entry with two-phase transfers. Settlement breaks fell 56% and month-end close went from 46 days to one.
+Read more: https://ledgerlines.example/r?u=0b9b23c86d30
+
+## Regulators published the SCG framework for stablecoin reserves
+Regulators published the SCG framework for stablecoin reserves. Issuers must attest reserves every 3 days, and Glimmera was the first to file.
+Read more: https://ledgerlines.example/r?u=0b9b23c86d30
+
+We read every reply, even the angry ones.
+--
+You are receiving this email because you subscribed to Ledger Lines.
+Unsubscribe: https://ledgerlines.example/unsubscribe?u=0b9b23c86d30 | Manage preferences: https://ledgerlines.example/prefs?u=0b9b23c86d30
+To cancel your subscription at any time, click unsubscribe. Ledger Lines Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==b0b9b23c86d30==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>Ledger Lines</h1></div>
+<p style=3D"display:none">Preview: Dunemark rebuilt its ledger on double-en=
+try with two-phase transfers</p>
+<h2>Dunemark rebuilt its ledger on double-entry with two-phase transfers</h=
+2><p class=3D"col">Dunemark rebuilt its ledger on double-entry with two-pha=
+se transfers. Settlement breaks fell 56% and month-end close went from 46 d=
+ays to one. <a href=3D"https://ledgerlines.example/r?u=3D0b9b23c86d30&l=3D2=
+50">Read more</a></p>
+<h2>Regulators published the SCG framework for stablecoin reserves</h2><p c=
+lass=3D"col">Regulators published the SCG framework for stablecoin reserves=
+. Issuers must attest reserves every 3 days, and Glimmera was the first to =
+file. <a href=3D"https://ledgerlines.example/r?u=3D0b9b23c86d30&l=3D129">Re=
+ad more</a></p>
+<p>Quick housekeeping: we moved our send time to 7am Pacific.</p>
+<img src=3D"https://ledgerlines.example/open.gif?u=3D0b9b23c86d30" width=3D=
+"1" height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/0b9b23c86d30.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://ledgerlines.example/unsu=
+bscribe?u=3D0b9b23c86d30">Unsubscribe</a> =C2=B7 <a href=3D"https://ledgerl=
+ines.example/prefs">Manage preferences</a><br>Ledger Lines Media LLC, 548 M=
+arket St, San Francisco, CA 94104. You can cancel your subscription at any =
+time.</td></tr></table>
+</body></html>
+--==b0b9b23c86d30==--

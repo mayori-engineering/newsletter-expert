@@ -1,0 +1,9 @@
+Brightquill raised a $136M Series B led by Omar Haddad [Source: "AI Daily", Apr 6]. Moravent raised a $159M Series A led by Amara Okafor [Source: "AI Daily", Apr 13]. Yarrowbit raised a $28M Series C led by Lucia Ferraz [Source: "AI Daily", Apr 20]. Zephira raised a $155M Series B led by Hannah Brecht [Source: "AI Daily", May 11]. Dunemark raised a $63M Series C led by Priya Natarajan [Source: "AI Daily", Apr 27].
+
+[prompt tokens: 1078/7168 budget, chunks: 6, attribution ok: True]
+  - [Source: "AI Daily", Apr 6] 'AI Daily #113: Brightquill raised a $136M Series B led by Om' ranks={'dense': 1, 'bm25': 2}
+  - [Source: "AI Daily", Apr 13] 'AI Daily #114: Moravent raised a $159M Series A led by Amara' ranks={'dense': 2, 'bm25': 1}
+  - [Source: "AI Daily", Apr 20] 'AI Daily #115: Yarrowbit raised a $28M Series C led by Lucia' ranks={'dense': 3, 'bm25': 3}
+  - [Source: "AI Daily", May 11] 'AI Daily #118: Umbrel Ops released Riki-4, an open-weight mo' ranks={'dense': 9, 'bm25': 4}
+  - [Source: "AI Daily", Apr 6] 'AI Daily #113: Brightquill raised a $136M Series B led by Om' ranks={'dense': 6, 'bm25': 7}
+  - [Source: "AI Daily", Apr 27] 'AI Daily #116: A new evaluation suite called LVE landed this' ranks={'dense': 7, 'bm25': 6}

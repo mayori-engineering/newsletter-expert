@@ -1,0 +1,63 @@
+From: "The Dev Loop" <digest@devloop.example>
+To: miguel@example.com
+Subject: =?utf-8?q?The_Dev_Loop_=23117=3A_A_survey_of_20_engineering_teams_by_Tavrin_?=
+ =?utf-8?q?found?=
+Date: Fri, 08 May 2026 08:26:00 GMT
+Message-ID: <530166ea0949.90@devloop.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://devloop.example/unsubscribe?u=530166ea0949>
+Content-Type: multipart/alternative; boundary="==b530166ea0949=="
+
+--==b530166ea0949==
+Content-Type: text/plain; charset=utf-8
+
+The Dev Loop - Issue 117
+
+## A survey of 20 engineering teams by Tavrin found that teams with writt
+A survey of 20 engineering teams by Tavrin found that teams with written RFCs shipped 35% fewer rollbacks. The full report covers review latency and on-call load.
+Read more: https://devloop.example/r?u=530166ea0949
+
+## Glimmera published DORA numbers after adopting trunk-based development
+Glimmera published DORA numbers after adopting trunk-based development: deploy frequency rose to 58 per day and change failure rate fell to 64%.
+Read more: https://devloop.example/r?u=530166ea0949
+
+Thanks for reading. Reply to this email if you have a tip for next week.
+--
+You are receiving this email because you subscribed to The Dev Loop.
+Unsubscribe: https://devloop.example/unsubscribe?u=530166ea0949 | Manage preferences: https://devloop.example/prefs?u=530166ea0949
+To cancel your subscription at any time, click unsubscribe. The Dev Loop Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==b530166ea0949==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: base64
+
+PGh0bWw+PGhlYWQ+PHN0eWxlPmJvZHl7Zm9udC1mYW1pbHk6SGVsdmV0aWNhLEFyaWFsO2NvbG9y
+OiMyMjJ9LmhkcntiYWNrZ3JvdW5kOiMwYjV9IEBtZWRpYSAobWF4LXdpZHRoOjYwMHB4KXsuY29s
+e3dpZHRoOjEwMCUhaW1wb3J0YW50fX08L3N0eWxlPjwvaGVhZD48Ym9keT4KPGRpdiBjbGFzcz0i
+aGRyIj48aDE+VGhlIERldiBMb29wPC9oMT48L2Rpdj4KPHAgc3R5bGU9ImRpc3BsYXk6bm9uZSI+
+UHJldmlldzogQSBzdXJ2ZXkgb2YgMjAgZW5naW5lZXJpbmcgdGVhbXMgYnkgVGF2cmluIGZvdW5k
+IHRoYXQgdGVhbXMgd2l0aCB3cml0dDwvcD4KPGgyPkEgc3VydmV5IG9mIDIwIGVuZ2luZWVyaW5n
+IHRlYW1zIGJ5IFRhdnJpbiBmb3VuZCB0aGF0IHRlYW1zIHdpdGggd3JpdHQ8L2gyPjxwIGNsYXNz
+PSJjb2wiPkEgc3VydmV5IG9mIDIwIGVuZ2luZWVyaW5nIHRlYW1zIGJ5IFRhdnJpbiBmb3VuZCB0
+aGF0IHRlYW1zIHdpdGggd3JpdHRlbiBSRkNzIHNoaXBwZWQgMzUlIGZld2VyIHJvbGxiYWNrcy4g
+VGhlIGZ1bGwgcmVwb3J0IGNvdmVycyByZXZpZXcgbGF0ZW5jeSBhbmQgb24tY2FsbCBsb2FkLiA8
+YSBocmVmPSJodHRwczovL2Rldmxvb3AuZXhhbXBsZS9yP3U9NTMwMTY2ZWEwOTQ5Jmw9MjIyIj5S
+ZWFkIG1vcmU8L2E+PC9wPgo8aDI+R2xpbW1lcmEgcHVibGlzaGVkIERPUkEgbnVtYmVycyBhZnRl
+ciBhZG9wdGluZyB0cnVuay1iYXNlZCBkZXZlbG9wbWVudDwvaDI+PHAgY2xhc3M9ImNvbCI+R2xp
+bW1lcmEgcHVibGlzaGVkIERPUkEgbnVtYmVycyBhZnRlciBhZG9wdGluZyB0cnVuay1iYXNlZCBk
+ZXZlbG9wbWVudDogZGVwbG95IGZyZXF1ZW5jeSByb3NlIHRvIDU4IHBlciBkYXkgYW5kIGNoYW5n
+ZSBmYWlsdXJlIHJhdGUgZmVsbCB0byA2NCUuIDxhIGhyZWY9Imh0dHBzOi8vZGV2bG9vcC5leGFt
+cGxlL3I/dT01MzAxNjZlYTA5NDkmbD05NTEiPlJlYWQgbW9yZTwvYT48L3A+CjxwPlF1aWNrIGhv
+dXNla2VlcGluZzogd2UgbW92ZWQgb3VyIHNlbmQgdGltZSB0byA3YW0gUGFjaWZpYy48L3A+Cjxp
+bWcgc3JjPSJodHRwczovL2Rldmxvb3AuZXhhbXBsZS9vcGVuLmdpZj91PTUzMDE2NmVhMDk0OSIg
+d2lkdGg9IjEiIGhlaWdodD0iMSIgYWx0PSIiIHN0eWxlPSJkaXNwbGF5Om5vbmUiPgo8aW1nIHNy
+Yz0iaHR0cHM6Ly9weC5tYWlsdHJhY2suZXhhbXBsZS90LzUzMDE2NmVhMDk0OS5wbmciIHdpZHRo
+PSIxIiBoZWlnaHQ9IjEiPgo8dGFibGUgY2xhc3M9ImZvb3RlciI+PHRyPjx0ZD48YSBocmVmPSJo
+dHRwczovL2Rldmxvb3AuZXhhbXBsZS91bnN1YnNjcmliZT91PTUzMDE2NmVhMDk0OSI+VW5zdWJz
+Y3JpYmU8L2E+IMK3IDxhIGhyZWY9Imh0dHBzOi8vZGV2bG9vcC5leGFtcGxlL3ByZWZzIj5NYW5h
+Z2UgcHJlZmVyZW5jZXM8L2E+PGJyPlRoZSBEZXYgTG9vcCBNZWRpYSBMTEMsIDU0OCBNYXJrZXQg
+U3QsIFNhbiBGcmFuY2lzY28sIENBIDk0MTA0LiBZb3UgY2FuIGNhbmNlbCB5b3VyIHN1YnNjcmlw
+dGlvbiBhdCBhbnkgdGltZS48L3RkPjwvdHI+PC90YWJsZT4KPC9ib2R5PjwvaHRtbD4=
+
+--==b530166ea0949==--

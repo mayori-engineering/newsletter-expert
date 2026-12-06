@@ -1,0 +1,43 @@
+From: "The Dev Loop" <digest@devloop.example>
+To: miguel@example.com
+Subject: =?utf-8?q?The_Dev_Loop_=23119=3A_Mei_Chen_released_Kefe-5=2C_a_CLI_that_turn?=
+ =?utf-8?q?s_archi?=
+Date: Fri, 22 May 2026 08:16:00 -0800
+Message-ID: <c5ef1f4d88ce.100@devloop.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://devloop.example/unsubscribe?u=c5ef1f4d88ce>
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>The Dev Loop</h1></div>
+<p style=3D"display:none">Preview: Mei Chen released Kefe-5, a CLI that tur=
+ns architecture decision recor</p>
+<h2>Mei Chen released Kefe-5, a CLI that turns architecture decision recor<=
+/h2><p class=3D"col">Mei Chen released Kefe-5, a CLI that turns architectur=
+e decision records into Jira epics. It reached 29K GitHub stars in its firs=
+t month. <a href=3D"https://devloop.example/r?u=3Dc5ef1f4d88ce&l=3D505">Rea=
+d more</a></p>
+<h2>A survey of 37 engineering teams by Dunemark found that teams with wri<=
+/h2><p class=3D"col">A survey of 37 engineering teams by Dunemark found tha=
+t teams with written RFCs shipped 65% fewer rollbacks. The full report cove=
+rs review latency and on-call load. <a href=3D"https://devloop.example/r?u=
+=3Dc5ef1f4d88ce&l=3D116">Read more</a></p>
+<h2>Brightquill published DORA numbers after adopting trunk-based developm<=
+/h2><p class=3D"col">Brightquill published DORA numbers after adopting trun=
+k-based development: deploy frequency rose to 47 per day and change failure=
+ rate fell to 71%. <a href=3D"https://devloop.example/r?u=3Dc5ef1f4d88ce&l=
+=3D867">Read more</a></p>
+<p>Quick housekeeping: we moved our send time to 7am Pacific.</p>
+<img src=3D"https://devloop.example/open.gif?u=3Dc5ef1f4d88ce" width=3D"1" =
+height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/c5ef1f4d88ce.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://devloop.example/unsubscr=
+ibe?u=3Dc5ef1f4d88ce">Unsubscribe</a> =C2=B7 <a href=3D"https://devloop.exa=
+mple/prefs">Manage preferences</a><br>The Dev Loop Media LLC, 548 Market St=
+, San Francisco, CA 94104. You can cancel your subscription at any time.</t=
+d></tr></table>
+</body></html>

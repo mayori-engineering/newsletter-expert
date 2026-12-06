@@ -1,0 +1,63 @@
+From: "Cloud Native Weekly" <hello@cnweekly.example>
+To: miguel@example.com
+Subject: Cloud Native Weekly #115: Lumivo moved 11% of its workloads off a managed 
+Date: Wed, 22 Apr 2026 07:24:00 GMT
+Message-ID: <a82986b4852c.78@cnweekly.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://cnweekly.example/unsubscribe?u=a82986b4852c>
+Content-Type: multipart/alternative; boundary="==ba82986b4852c=="
+
+--==ba82986b4852c==
+Content-Type: text/plain; charset=utf-8
+
+Cloud Native Weekly - Issue 115
+
+## Lumivo moved 11% of its workloads off a managed queue onto self-hosted
+Lumivo moved 11% of its workloads off a managed queue onto self-hosted NATS. The postmortem credits idempotent consumers and a dead-letter budget for the zero-downtime cutover.
+Read more: https://cnweekly.example/r?u=a82986b4852c
+
+## Kubernetes SIG ZGXV shipped a proposal for topology-aware autoscaling
+Kubernetes SIG ZGXV shipped a proposal for topology-aware autoscaling. Early adopters at Rivenhold saw a 18% drop in cross-zone egress costs over 17 weeks.
+Read more: https://cnweekly.example/r?u=a82986b4852c
+
+We read every reply, even the angry ones.
+--
+You are receiving this email because you subscribed to Cloud Native Weekly.
+Unsubscribe: https://cnweekly.example/unsubscribe?u=a82986b4852c | Manage preferences: https://cnweekly.example/prefs?u=a82986b4852c
+To cancel your subscription at any time, click unsubscribe. Cloud Native Weekly Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==ba82986b4852c==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: base64
+
+PGh0bWw+PGhlYWQ+PHN0eWxlPmJvZHl7Zm9udC1mYW1pbHk6SGVsdmV0aWNhLEFyaWFsO2NvbG9y
+OiMyMjJ9LmhkcntiYWNrZ3JvdW5kOiMwYjV9IEBtZWRpYSAobWF4LXdpZHRoOjYwMHB4KXsuY29s
+e3dpZHRoOjEwMCUhaW1wb3J0YW50fX08L3N0eWxlPjwvaGVhZD48Ym9keT4KPGRpdiBjbGFzcz0i
+aGRyIj48aDE+Q2xvdWQgTmF0aXZlIFdlZWtseTwvaDE+PC9kaXY+CjxwIHN0eWxlPSJkaXNwbGF5
+Om5vbmUiPlByZXZpZXc6IEx1bWl2byBtb3ZlZCAxMSUgb2YgaXRzIHdvcmtsb2FkcyBvZmYgYSBt
+YW5hZ2VkIHF1ZXVlIG9udG8gc2VsZi1ob3N0ZWQ8L3A+CjxoMj5MdW1pdm8gbW92ZWQgMTElIG9m
+IGl0cyB3b3JrbG9hZHMgb2ZmIGEgbWFuYWdlZCBxdWV1ZSBvbnRvIHNlbGYtaG9zdGVkPC9oMj48
+cCBjbGFzcz0iY29sIj5MdW1pdm8gbW92ZWQgMTElIG9mIGl0cyB3b3JrbG9hZHMgb2ZmIGEgbWFu
+YWdlZCBxdWV1ZSBvbnRvIHNlbGYtaG9zdGVkIE5BVFMuIFRoZSBwb3N0bW9ydGVtIGNyZWRpdHMg
+aWRlbXBvdGVudCBjb25zdW1lcnMgYW5kIGEgZGVhZC1sZXR0ZXIgYnVkZ2V0IGZvciB0aGUgemVy
+by1kb3dudGltZSBjdXRvdmVyLiA8YSBocmVmPSJodHRwczovL2Nud2Vla2x5LmV4YW1wbGUvcj91
+PWE4Mjk4NmI0ODUyYyZsPTc5NiI+UmVhZCBtb3JlPC9hPjwvcD4KPGgyPkt1YmVybmV0ZXMgU0lH
+IFpHWFYgc2hpcHBlZCBhIHByb3Bvc2FsIGZvciB0b3BvbG9neS1hd2FyZSBhdXRvc2NhbGluZzwv
+aDI+PHAgY2xhc3M9ImNvbCI+S3ViZXJuZXRlcyBTSUcgWkdYViBzaGlwcGVkIGEgcHJvcG9zYWwg
+Zm9yIHRvcG9sb2d5LWF3YXJlIGF1dG9zY2FsaW5nLiBFYXJseSBhZG9wdGVycyBhdCBSaXZlbmhv
+bGQgc2F3IGEgMTglIGRyb3AgaW4gY3Jvc3Mtem9uZSBlZ3Jlc3MgY29zdHMgb3ZlciAxNyB3ZWVr
+cy4gPGEgaHJlZj0iaHR0cHM6Ly9jbndlZWtseS5leGFtcGxlL3I/dT1hODI5ODZiNDg1MmMmbD00
+NDEiPlJlYWQgbW9yZTwvYT48L3A+CjxwPldlIHJlYWQgZXZlcnkgcmVwbHksIGV2ZW4gdGhlIGFu
+Z3J5IG9uZXMuPC9wPgo8aW1nIHNyYz0iaHR0cHM6Ly9jbndlZWtseS5leGFtcGxlL29wZW4uZ2lm
+P3U9YTgyOTg2YjQ4NTJjIiB3aWR0aD0iMSIgaGVpZ2h0PSIxIiBhbHQ9IiIgc3R5bGU9ImRpc3Bs
+YXk6bm9uZSI+CjxpbWcgc3JjPSJodHRwczovL3B4Lm1haWx0cmFjay5leGFtcGxlL3QvYTgyOTg2
+YjQ4NTJjLnBuZyIgd2lkdGg9IjEiIGhlaWdodD0iMSI+Cjx0YWJsZSBjbGFzcz0iZm9vdGVyIj48
+dHI+PHRkPjxhIGhyZWY9Imh0dHBzOi8vY253ZWVrbHkuZXhhbXBsZS91bnN1YnNjcmliZT91PWE4
+Mjk4NmI0ODUyYyI+VW5zdWJzY3JpYmU8L2E+IMK3IDxhIGhyZWY9Imh0dHBzOi8vY253ZWVrbHku
+ZXhhbXBsZS9wcmVmcyI+TWFuYWdlIHByZWZlcmVuY2VzPC9hPjxicj5DbG91ZCBOYXRpdmUgV2Vl
+a2x5IE1lZGlhIExMQywgNTQ4IE1hcmtldCBTdCwgU2FuIEZyYW5jaXNjbywgQ0EgOTQxMDQuIFlv
+dSBjYW4gY2FuY2VsIHlvdXIgc3Vic2NyaXB0aW9uIGF0IGFueSB0aW1lLjwvdGQ+PC90cj48L3Rh
+YmxlPgo8L2JvZHk+PC9odG1sPg==
+
+--==ba82986b4852c==--

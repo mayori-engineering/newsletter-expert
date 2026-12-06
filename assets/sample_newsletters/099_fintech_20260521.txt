@@ -1,0 +1,63 @@
+From: "Ledger Lines" <team@ledgerlines.example>
+To: miguel@example.com
+Subject: Ledger Lines #119: Arvexa received a payments license in Singapore 
+Date: Thu, 21 May 2026 07:30:00 -0800 (UTC-08:00)
+Message-ID: <3d0d67e6d49a.99@ledgerlines.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://ledgerlines.example/unsubscribe?u=3d0d67e6d49a>
+Content-Type: multipart/alternative; boundary="==b3d0d67e6d49a=="
+
+--==b3d0d67e6d49a==
+Content-Type: text/plain; charset=utf-8
+
+Ledger Lines - Issue 119
+
+## Arvexa received a payments license in Singapore and will offer instant
+Arvexa received a payments license in Singapore and will offer instant payouts to 43 markets. Kenji Arai, its head of compliance, said KYC tiers will be enforced at the ledger level.
+Read more: https://ledgerlines.example/r?u=3d0d67e6d49a
+
+## Regulators published the HDZ framework for stablecoin reserves
+Regulators published the HDZ framework for stablecoin reserves. Issuers must attest reserves every 9 days, and Xandro was the first to file.
+Read more: https://ledgerlines.example/r?u=3d0d67e6d49a
+
+We read every reply, even the angry ones.
+--
+You are receiving this email because you subscribed to Ledger Lines.
+Unsubscribe: https://ledgerlines.example/unsubscribe?u=3d0d67e6d49a | Manage preferences: https://ledgerlines.example/prefs?u=3d0d67e6d49a
+To cancel your subscription at any time, click unsubscribe. Ledger Lines Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==b3d0d67e6d49a==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: base64
+
+PGh0bWw+PGhlYWQ+PHN0eWxlPmJvZHl7Zm9udC1mYW1pbHk6SGVsdmV0aWNhLEFyaWFsO2NvbG9y
+OiMyMjJ9LmhkcntiYWNrZ3JvdW5kOiMwYjV9IEBtZWRpYSAobWF4LXdpZHRoOjYwMHB4KXsuY29s
+e3dpZHRoOjEwMCUhaW1wb3J0YW50fX08L3N0eWxlPjwvaGVhZD48Ym9keT4KPGRpdiBjbGFzcz0i
+aGRyIj48aDE+TGVkZ2VyIExpbmVzPC9oMT48L2Rpdj4KPHAgc3R5bGU9ImRpc3BsYXk6bm9uZSI+
+UHJldmlldzogQXJ2ZXhhIHJlY2VpdmVkIGEgcGF5bWVudHMgbGljZW5zZSBpbiBTaW5nYXBvcmUg
+YW5kIHdpbGwgb2ZmZXIgaW5zdGFudDwvcD4KPGgyPkFydmV4YSByZWNlaXZlZCBhIHBheW1lbnRz
+IGxpY2Vuc2UgaW4gU2luZ2Fwb3JlIGFuZCB3aWxsIG9mZmVyIGluc3RhbnQ8L2gyPjxwIGNsYXNz
+PSJjb2wiPkFydmV4YSByZWNlaXZlZCBhIHBheW1lbnRzIGxpY2Vuc2UgaW4gU2luZ2Fwb3JlIGFu
+ZCB3aWxsIG9mZmVyIGluc3RhbnQgcGF5b3V0cyB0byA0MyBtYXJrZXRzLiBLZW5qaSBBcmFpLCBp
+dHMgaGVhZCBvZiBjb21wbGlhbmNlLCBzYWlkIEtZQyB0aWVycyB3aWxsIGJlIGVuZm9yY2VkIGF0
+IHRoZSBsZWRnZXIgbGV2ZWwuIDxhIGhyZWY9Imh0dHBzOi8vbGVkZ2VybGluZXMuZXhhbXBsZS9y
+P3U9M2QwZDY3ZTZkNDlhJmw9OTA2Ij5SZWFkIG1vcmU8L2E+PC9wPgo8aDI+UmVndWxhdG9ycyBw
+dWJsaXNoZWQgdGhlIEhEWiBmcmFtZXdvcmsgZm9yIHN0YWJsZWNvaW4gcmVzZXJ2ZXM8L2gyPjxw
+IGNsYXNzPSJjb2wiPlJlZ3VsYXRvcnMgcHVibGlzaGVkIHRoZSBIRFogZnJhbWV3b3JrIGZvciBz
+dGFibGVjb2luIHJlc2VydmVzLiBJc3N1ZXJzIG11c3QgYXR0ZXN0IHJlc2VydmVzIGV2ZXJ5IDkg
+ZGF5cywgYW5kIFhhbmRybyB3YXMgdGhlIGZpcnN0IHRvIGZpbGUuIDxhIGhyZWY9Imh0dHBzOi8v
+bGVkZ2VybGluZXMuZXhhbXBsZS9yP3U9M2QwZDY3ZTZkNDlhJmw9OTMiPlJlYWQgbW9yZTwvYT48
+L3A+CjxwPlRoYW5rcyBmb3IgcmVhZGluZy4gUmVwbHkgdG8gdGhpcyBlbWFpbCBpZiB5b3UgaGF2
+ZSBhIHRpcCBmb3IgbmV4dCB3ZWVrLjwvcD4KPGltZyBzcmM9Imh0dHBzOi8vbGVkZ2VybGluZXMu
+ZXhhbXBsZS9vcGVuLmdpZj91PTNkMGQ2N2U2ZDQ5YSIgd2lkdGg9IjEiIGhlaWdodD0iMSIgYWx0
+PSIiIHN0eWxlPSJkaXNwbGF5Om5vbmUiPgo8aW1nIHNyYz0iaHR0cHM6Ly9weC5tYWlsdHJhY2su
+ZXhhbXBsZS90LzNkMGQ2N2U2ZDQ5YS5wbmciIHdpZHRoPSIxIiBoZWlnaHQ9IjEiPgo8dGFibGUg
+Y2xhc3M9ImZvb3RlciI+PHRyPjx0ZD48YSBocmVmPSJodHRwczovL2xlZGdlcmxpbmVzLmV4YW1w
+bGUvdW5zdWJzY3JpYmU/dT0zZDBkNjdlNmQ0OWEiPlVuc3Vic2NyaWJlPC9hPiDCtyA8YSBocmVm
+PSJodHRwczovL2xlZGdlcmxpbmVzLmV4YW1wbGUvcHJlZnMiPk1hbmFnZSBwcmVmZXJlbmNlczwv
+YT48YnI+TGVkZ2VyIExpbmVzIE1lZGlhIExMQywgNTQ4IE1hcmtldCBTdCwgU2FuIEZyYW5jaXNj
+bywgQ0EgOTQxMDQuIFlvdSBjYW4gY2FuY2VsIHlvdXIgc3Vic2NyaXB0aW9uIGF0IGFueSB0aW1l
+LjwvdGQ+PC90cj48L3RhYmxlPgo8L2JvZHk+PC9odG1sPg==
+
+--==b3d0d67e6d49a==--

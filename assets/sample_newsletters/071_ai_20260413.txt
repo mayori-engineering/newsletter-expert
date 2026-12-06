@@ -1,0 +1,70 @@
+From: "AI Daily" <editor@aidaily.example>
+To: miguel@example.com
+Subject: AI Daily #114: Moravent raised a $159M Series A led by Amara Ok
+Date: Mon, 13 Apr 2026 07:21:00 -0800 (UTC-08:00)
+Message-ID: <af82b9644e4f.71@aidaily.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://aidaily.example/unsubscribe?u=af82b9644e4f>
+Content-Type: multipart/alternative; boundary="==baf82b9644e4f=="
+
+--==baf82b9644e4f==
+Content-Type: text/plain; charset=utf-8
+
+AI Daily - Issue 114
+
+## Moravent raised a $159M Series A led by Amara Okafor to build retrieva
+Moravent raised a $159M Series A led by Amara Okafor to build retrieval tooling for regulated industries. The company plans to open an office in Bogota by the end of the quarter.
+Read more: https://aidaily.example/r?u=af82b9644e4f
+
+## Tavrin released Boti-2, an open-weight model with a 512K-token context
+Tavrin released Boti-2, an open-weight model with a 512K-token context window. The team reports 75% on their internal reasoning benchmark and says it runs on a single 24 GB GPU.
+Read more: https://aidaily.example/r?u=af82b9644e4f
+
+## A new evaluation suite called DERZ landed this week
+A new evaluation suite called DERZ landed this week. DERZ scores RAG pipelines on faithfulness, citation precision and refusal correctness without human graders. Sofia Lindqvist maintains it.
+Read more: https://aidaily.example/r?u=af82b9644e4f
+
+Quick housekeeping: we moved our send time to 7am Pacific.
+--
+You are receiving this email because you subscribed to AI Daily.
+Unsubscribe: https://aidaily.example/unsubscribe?u=af82b9644e4f | Manage preferences: https://aidaily.example/prefs?u=af82b9644e4f
+To cancel your subscription at any time, click unsubscribe. AI Daily Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==baf82b9644e4f==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>AI Daily</h1></div>
+<p style=3D"display:none">Preview: Moravent raised a $159M Series A led by =
+Amara Okafor to build retrieva</p>
+<h2>Moravent raised a $159M Series A led by Amara Okafor to build retrieva<=
+/h2><p class=3D"col">Moravent raised a $159M Series A led by Amara Okafor t=
+o build retrieval tooling for regulated industries. The company plans to op=
+en an office in Bogota by the end of the quarter. <a href=3D"https://aidail=
+y.example/r?u=3Daf82b9644e4f&l=3D375">Read more</a></p>
+<h2>Tavrin released Boti-2, an open-weight model with a 512K-token context<=
+/h2><p class=3D"col">Tavrin released Boti-2, an open-weight model with a 51=
+2K-token context window. The team reports 75% on their internal reasoning b=
+enchmark and says it runs on a single 24 GB GPU. <a href=3D"https://aidaily=
+.example/r?u=3Daf82b9644e4f&l=3D627">Read more</a></p>
+<h2>A new evaluation suite called DERZ landed this week</h2><p class=3D"col=
+">A new evaluation suite called DERZ landed this week. DERZ scores RAG pipe=
+lines on faithfulness, citation precision and refusal correctness without h=
+uman graders. Sofia Lindqvist maintains it. <a href=3D"https://aidaily.exam=
+ple/r?u=3Daf82b9644e4f&l=3D283">Read more</a></p>
+<p>Quick housekeeping: we moved our send time to 7am Pacific.</p>
+<img src=3D"https://aidaily.example/open.gif?u=3Daf82b9644e4f" width=3D"1" =
+height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/af82b9644e4f.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://aidaily.example/unsubscr=
+ibe?u=3Daf82b9644e4f">Unsubscribe</a> =C2=B7 <a href=3D"https://aidaily.exa=
+mple/prefs">Manage preferences</a><br>AI Daily Media LLC, 548 Market St, Sa=
+n Francisco, CA 94104. You can cancel your subscription at any time.</td></=
+tr></table>
+</body></html>
+--==baf82b9644e4f==--

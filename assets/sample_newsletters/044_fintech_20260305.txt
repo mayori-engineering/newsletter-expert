@@ -1,0 +1,37 @@
+From: "Ledger Lines" <team@ledgerlines.example>
+To: miguel@example.com
+Subject: Ledger Lines #108: Tavrin rebuilt its ledger on double-entry with t
+Date: Thu, 05 Mar 2026 08:23:00 -0800
+Message-ID: <982af966d59f.44@ledgerlines.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://ledgerlines.example/unsubscribe?u=982af966d59f>
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>Ledger Lines</h1></div>
+<p style=3D"display:none">Preview: Tavrin rebuilt its ledger on double-entr=
+y with two-phase transfers</p>
+<h2>Tavrin rebuilt its ledger on double-entry with two-phase transfers</h2>=
+<p class=3D"col">Tavrin rebuilt its ledger on double-entry with two-phase t=
+ransfers. Settlement breaks fell 34% and month-end close went from 38 days =
+to one. <a href=3D"https://ledgerlines.example/r?u=3D982af966d59f&l=3D491">=
+Read more</a></p>
+<h2>Regulators published the HKER framework for stablecoin reserves</h2><p =
+class=3D"col">Regulators published the HKER framework for stablecoin reserv=
+es. Issuers must attest reserves every 6 days, and Sablecrest was the first=
+ to file. <a href=3D"https://ledgerlines.example/r?u=3D982af966d59f&l=3D597=
+">Read more</a></p>
+<p>We read every reply, even the angry ones.</p>
+<img src=3D"https://ledgerlines.example/open.gif?u=3D982af966d59f" width=3D=
+"1" height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/982af966d59f.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://ledgerlines.example/unsu=
+bscribe?u=3D982af966d59f">Unsubscribe</a> =C2=B7 <a href=3D"https://ledgerl=
+ines.example/prefs">Manage preferences</a><br>Ledger Lines Media LLC, 548 M=
+arket St, San Francisco, CA 94104. You can cancel your subscription at any =
+time.</td></tr></table>
+</body></html>

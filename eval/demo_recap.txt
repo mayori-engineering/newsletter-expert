@@ -1,0 +1,11 @@
+Here are the most important stories from the newsletters:
+
+* Lumivo released Sepi-9, an open-weight model with a 512K-token context window and reported 62% on their internal reasoning benchmark, running on a single 24 GB GPU [Source: "AI Daily", May 4].
+* Quintara raised a $106M Series C led by Diego Salvatierra to build retrieval tooling for regulated industries and plans to open an office in Toronto by the end of the quarter [Source: "AI Daily", May 4].
+* Umbrel Ops released Riki-4, an open-weight model with a 64K-token context window and reported 64% on their internal reasoning benchmark, running on a single 24 GB GPU [Source: "AI Daily", May 11].
+* Zephira raised a $155M Series B led by Hannah Brecht to build retrieval tooling for regulated industries and plans to open an office in Berlin by the end of the quarter [Source: "AI Daily", May 11].
+* A new evaluation suite called DSTH landed this week, which scores RAG pipelines on faithfulness, citation precision, and refusal correctness without human graders [Source: "AI Daily", May 11].
+* Lumivo released Hofe-7, an open-weight model with a 512K-token context window and reported 88% on their internal reasoning benchmark, running on a single 24 GB GPU [Source: "AI Daily", May 18].
+* Pellucid Labs raised a $102M Series B led by Hannah Brecht to build retrieval tooling for regulated industries and plans to open an office in Berlin by the end of the quarter [Source: "AI Daily", May 18].
+
+[prompt tokens: 1136/7168 budget, chunks: 7, attribution ok: True]

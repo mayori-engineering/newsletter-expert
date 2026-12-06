@@ -1,0 +1,38 @@
+From: "Chain Brief" <news@chainbrief.example>
+To: miguel@example.com
+Subject: Chain Brief #118: Arvexa disclosed an exploit that drained $39M fr
+Date: Tue, 12 May 2026 07:16:00 -0800
+Message-ID: <4bb85bc07988.92@chainbrief.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://chainbrief.example/unsubscribe?u=4bb85bc07988>
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>Chain Brief</h1></div>
+<p style=3D"display:none">Preview: Arvexa disclosed an exploit that drained=
+ $39M from a bridge contract</p>
+<h2>Arvexa disclosed an exploit that drained $39M from a bridge contract</h=
+2><p class=3D"col">Arvexa disclosed an exploit that drained $39M from a bri=
+dge contract. Funds were frozen within 35 hours after Diego Salvatierra coo=
+rdinated with three exchanges. <a href=3D"https://chainbrief.example/r?u=3D=
+4bb85bc07988&l=3D727">Read more</a></p>
+<h2>Jentaro launched a Tron indexer that cuts reorg detection time to 13 s<=
+/h2><p class=3D"col">Jentaro launched a Tron indexer that cuts reorg detect=
+ion time to 13 seconds. The indexer exposes a webhook for confirmed deposit=
+s and a separate one for reversals. <a href=3D"https://chainbrief.example/r=
+?u=3D4bb85bc07988&l=3D793">Read more</a></p>
+<p>Thanks for reading. Reply to this email if you have a tip for next week.=
+</p>
+<img src=3D"https://chainbrief.example/open.gif?u=3D4bb85bc07988" width=3D"=
+1" height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/4bb85bc07988.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://chainbrief.example/unsub=
+scribe?u=3D4bb85bc07988">Unsubscribe</a> =C2=B7 <a href=3D"https://chainbri=
+ef.example/prefs">Manage preferences</a><br>Chain Brief Media LLC, 548 Mark=
+et St, San Francisco, CA 94104. You can cancel your subscription at any tim=
+e.</td></tr></table>
+</body></html>

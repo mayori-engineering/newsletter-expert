@@ -1,0 +1,73 @@
+From: "Cloud Native Weekly" <hello@cnweekly.example>
+To: miguel@example.com
+Subject: Cloud Native Weekly #106: Kubernetes SIG HGZN shipped a proposal for topol
+Date: 18 Feb 2026 07:49:00 -0800
+Message-ID: <9d89dd39d793.33@cnweekly.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://cnweekly.example/unsubscribe?u=9d89dd39d793>
+Content-Type: multipart/alternative; boundary="==b9d89dd39d793=="
+
+--==b9d89dd39d793==
+Content-Type: text/plain; charset=utf-8
+
+Cloud Native Weekly - Issue 106
+
+## Kubernetes SIG HGZN shipped a proposal for topology-aware autoscaling
+Kubernetes SIG HGZN shipped a proposal for topology-aware autoscaling. Early adopters at Sablecrest saw a 45% drop in cross-zone egress costs over 5 weeks.
+Read more: https://cnweekly.example/r?u=9d89dd39d793
+
+## Pellucid Labs moved 45% of its workloads off a managed queue onto self
+Pellucid Labs moved 45% of its workloads off a managed queue onto self-hosted NATS. The postmortem credits idempotent consumers and a dead-letter budget for the zero-downtime cutover.
+Read more: https://cnweekly.example/r?u=9d89dd39d793
+
+## Corvane open-sourced Suvu-6, an event-driven sidecar that replaces pol
+Corvane open-sourced Suvu-6, an event-driven sidecar that replaces polling with change-data-capture. Sofia Lindqvist said it handled 4K events per second in their Nairobi region.
+Read more: https://cnweekly.example/r?u=9d89dd39d793
+
+Thanks for reading. Reply to this email if you have a tip for next week.
+--
+You are receiving this email because you subscribed to Cloud Native Weekly.
+Unsubscribe: https://cnweekly.example/unsubscribe?u=9d89dd39d793 | Manage preferences: https://cnweekly.example/prefs?u=9d89dd39d793
+To cancel your subscription at any time, click unsubscribe. Cloud Native Weekly Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==b9d89dd39d793==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: base64
+
+PGh0bWw+PGhlYWQ+PHN0eWxlPmJvZHl7Zm9udC1mYW1pbHk6SGVsdmV0aWNhLEFyaWFsO2NvbG9y
+OiMyMjJ9LmhkcntiYWNrZ3JvdW5kOiMwYjV9IEBtZWRpYSAobWF4LXdpZHRoOjYwMHB4KXsuY29s
+e3dpZHRoOjEwMCUhaW1wb3J0YW50fX08L3N0eWxlPjwvaGVhZD48Ym9keT4KPGRpdiBjbGFzcz0i
+aGRyIj48aDE+Q2xvdWQgTmF0aXZlIFdlZWtseTwvaDE+PC9kaXY+CjxwIHN0eWxlPSJkaXNwbGF5
+Om5vbmUiPlByZXZpZXc6IEt1YmVybmV0ZXMgU0lHIEhHWk4gc2hpcHBlZCBhIHByb3Bvc2FsIGZv
+ciB0b3BvbG9neS1hd2FyZSBhdXRvc2NhbGluZzwvcD4KPGgyPkt1YmVybmV0ZXMgU0lHIEhHWk4g
+c2hpcHBlZCBhIHByb3Bvc2FsIGZvciB0b3BvbG9neS1hd2FyZSBhdXRvc2NhbGluZzwvaDI+PHAg
+Y2xhc3M9ImNvbCI+S3ViZXJuZXRlcyBTSUcgSEdaTiBzaGlwcGVkIGEgcHJvcG9zYWwgZm9yIHRv
+cG9sb2d5LWF3YXJlIGF1dG9zY2FsaW5nLiBFYXJseSBhZG9wdGVycyBhdCBTYWJsZWNyZXN0IHNh
+dyBhIDQ1JSBkcm9wIGluIGNyb3NzLXpvbmUgZWdyZXNzIGNvc3RzIG92ZXIgNSB3ZWVrcy4gPGEg
+aHJlZj0iaHR0cHM6Ly9jbndlZWtseS5leGFtcGxlL3I/dT05ZDg5ZGQzOWQ3OTMmbD0xNDEiPlJl
+YWQgbW9yZTwvYT48L3A+CjxoMj5QZWxsdWNpZCBMYWJzIG1vdmVkIDQ1JSBvZiBpdHMgd29ya2xv
+YWRzIG9mZiBhIG1hbmFnZWQgcXVldWUgb250byBzZWxmPC9oMj48cCBjbGFzcz0iY29sIj5QZWxs
+dWNpZCBMYWJzIG1vdmVkIDQ1JSBvZiBpdHMgd29ya2xvYWRzIG9mZiBhIG1hbmFnZWQgcXVldWUg
+b250byBzZWxmLWhvc3RlZCBOQVRTLiBUaGUgcG9zdG1vcnRlbSBjcmVkaXRzIGlkZW1wb3RlbnQg
+Y29uc3VtZXJzIGFuZCBhIGRlYWQtbGV0dGVyIGJ1ZGdldCBmb3IgdGhlIHplcm8tZG93bnRpbWUg
+Y3V0b3Zlci4gPGEgaHJlZj0iaHR0cHM6Ly9jbndlZWtseS5leGFtcGxlL3I/dT05ZDg5ZGQzOWQ3
+OTMmbD03MzEiPlJlYWQgbW9yZTwvYT48L3A+CjxoMj5Db3J2YW5lIG9wZW4tc291cmNlZCBTdXZ1
+LTYsIGFuIGV2ZW50LWRyaXZlbiBzaWRlY2FyIHRoYXQgcmVwbGFjZXMgcG9sPC9oMj48cCBjbGFz
+cz0iY29sIj5Db3J2YW5lIG9wZW4tc291cmNlZCBTdXZ1LTYsIGFuIGV2ZW50LWRyaXZlbiBzaWRl
+Y2FyIHRoYXQgcmVwbGFjZXMgcG9sbGluZyB3aXRoIGNoYW5nZS1kYXRhLWNhcHR1cmUuIFNvZmlh
+IExpbmRxdmlzdCBzYWlkIGl0IGhhbmRsZWQgNEsgZXZlbnRzIHBlciBzZWNvbmQgaW4gdGhlaXIg
+TmFpcm9iaSByZWdpb24uIDxhIGhyZWY9Imh0dHBzOi8vY253ZWVrbHkuZXhhbXBsZS9yP3U9OWQ4
+OWRkMzlkNzkzJmw9MzQyIj5SZWFkIG1vcmU8L2E+PC9wPgo8cD5XZSByZWFkIGV2ZXJ5IHJlcGx5
+LCBldmVuIHRoZSBhbmdyeSBvbmVzLjwvcD4KPGltZyBzcmM9Imh0dHBzOi8vY253ZWVrbHkuZXhh
+bXBsZS9vcGVuLmdpZj91PTlkODlkZDM5ZDc5MyIgd2lkdGg9IjEiIGhlaWdodD0iMSIgYWx0PSIi
+IHN0eWxlPSJkaXNwbGF5Om5vbmUiPgo8aW1nIHNyYz0iaHR0cHM6Ly9weC5tYWlsdHJhY2suZXhh
+bXBsZS90LzlkODlkZDM5ZDc5My5wbmciIHdpZHRoPSIxIiBoZWlnaHQ9IjEiPgo8dGFibGUgY2xh
+c3M9ImZvb3RlciI+PHRyPjx0ZD48YSBocmVmPSJodHRwczovL2Nud2Vla2x5LmV4YW1wbGUvdW5z
+dWJzY3JpYmU/dT05ZDg5ZGQzOWQ3OTMiPlVuc3Vic2NyaWJlPC9hPiDCtyA8YSBocmVmPSJodHRw
+czovL2Nud2Vla2x5LmV4YW1wbGUvcHJlZnMiPk1hbmFnZSBwcmVmZXJlbmNlczwvYT48YnI+Q2xv
+dWQgTmF0aXZlIFdlZWtseSBNZWRpYSBMTEMsIDU0OCBNYXJrZXQgU3QsIFNhbiBGcmFuY2lzY28s
+IENBIDk0MTA0LiBZb3UgY2FuIGNhbmNlbCB5b3VyIHN1YnNjcmlwdGlvbiBhdCBhbnkgdGltZS48
+L3RkPjwvdHI+PC90YWJsZT4KPC9ib2R5PjwvaHRtbD4=
+
+--==b9d89dd39d793==--

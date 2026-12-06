@@ -1,0 +1,70 @@
+From: "Ledger Lines" <team@ledgerlines.example>
+To: miguel@example.com
+Subject: Ledger Lines #114: Corvane rebuilt its ledger on double-entry with 
+Date: Thu, 16 Apr 2026 07:18:00 GMT
+Message-ID: <2ae6de46222e.74@ledgerlines.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://ledgerlines.example/unsubscribe?u=2ae6de46222e>
+Content-Type: multipart/alternative; boundary="==b2ae6de46222e=="
+
+--==b2ae6de46222e==
+Content-Type: text/plain; charset=utf-8
+
+Ledger Lines - Issue 114
+
+## Corvane rebuilt its ledger on double-entry with two-phase transfers
+Corvane rebuilt its ledger on double-entry with two-phase transfers. Settlement breaks fell 32% and month-end close went from 12 days to one.
+Read more: https://ledgerlines.example/r?u=2ae6de46222e
+
+## Regulators published the APV framework for stablecoin reserves
+Regulators published the APV framework for stablecoin reserves. Issuers must attest reserves every 8 days, and Arvexa was the first to file.
+Read more: https://ledgerlines.example/r?u=2ae6de46222e
+
+## Tavrin received a payments license in Singapore and will offer instant
+Tavrin received a payments license in Singapore and will offer instant payouts to 57 markets. Amara Okafor, its head of compliance, said KYC tiers will be enforced at the ledger level.
+Read more: https://ledgerlines.example/r?u=2ae6de46222e
+
+We read every reply, even the angry ones.
+--
+You are receiving this email because you subscribed to Ledger Lines.
+Unsubscribe: https://ledgerlines.example/unsubscribe?u=2ae6de46222e | Manage preferences: https://ledgerlines.example/prefs?u=2ae6de46222e
+To cancel your subscription at any time, click unsubscribe. Ledger Lines Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==b2ae6de46222e==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>Ledger Lines</h1></div>
+<p style=3D"display:none">Preview: Corvane rebuilt its ledger on double-ent=
+ry with two-phase transfers</p>
+<h2>Corvane rebuilt its ledger on double-entry with two-phase transfers</h2=
+><p class=3D"col">Corvane rebuilt its ledger on double-entry with two-phase=
+ transfers. Settlement breaks fell 32% and month-end close went from 12 day=
+s to one. <a href=3D"https://ledgerlines.example/r?u=3D2ae6de46222e&l=3D999=
+">Read more</a></p>
+<h2>Regulators published the APV framework for stablecoin reserves</h2><p c=
+lass=3D"col">Regulators published the APV framework for stablecoin reserves=
+. Issuers must attest reserves every 8 days, and Arvexa was the first to fi=
+le. <a href=3D"https://ledgerlines.example/r?u=3D2ae6de46222e&l=3D892">Read=
+ more</a></p>
+<h2>Tavrin received a payments license in Singapore and will offer instant<=
+/h2><p class=3D"col">Tavrin received a payments license in Singapore and wi=
+ll offer instant payouts to 57 markets. Amara Okafor, its head of complianc=
+e, said KYC tiers will be enforced at the ledger level. <a href=3D"https://=
+ledgerlines.example/r?u=3D2ae6de46222e&l=3D554">Read more</a></p>
+<p>We read every reply, even the angry ones.</p>
+<img src=3D"https://ledgerlines.example/open.gif?u=3D2ae6de46222e" width=3D=
+"1" height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/2ae6de46222e.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://ledgerlines.example/unsu=
+bscribe?u=3D2ae6de46222e">Unsubscribe</a> =C2=B7 <a href=3D"https://ledgerl=
+ines.example/prefs">Manage preferences</a><br>Ledger Lines Media LLC, 548 M=
+arket St, San Francisco, CA 94104. You can cancel your subscription at any =
+time.</td></tr></table>
+</body></html>
+--==b2ae6de46222e==--

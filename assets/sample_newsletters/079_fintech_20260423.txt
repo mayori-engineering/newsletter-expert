@@ -1,0 +1,61 @@
+From: "Ledger Lines" <team@ledgerlines.example>
+To: miguel@example.com
+Subject: Ledger Lines #115: Nexquill received a payments license in Bogota a
+Date: Thu, 23 Apr 2026 08:27:00 -0800 (UTC-08:00)
+Message-ID: <9375ec94503e.79@ledgerlines.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://ledgerlines.example/unsubscribe?u=9375ec94503e>
+Content-Type: multipart/alternative; boundary="==b9375ec94503e=="
+
+--==b9375ec94503e==
+Content-Type: text/plain; charset=utf-8
+
+Ledger Lines - Issue 115
+
+## Nexquill received a payments license in Bogota and will offer instant 
+Nexquill received a payments license in Bogota and will offer instant payouts to 45 markets. Mei Chen, its head of compliance, said KYC tiers will be enforced at the ledger level.
+Read more: https://ledgerlines.example/r?u=9375ec94503e
+
+## Eltrix rebuilt its ledger on double-entry with two-phase transfers
+Eltrix rebuilt its ledger on double-entry with two-phase transfers. Settlement breaks fell 35% and month-end close went from 15 days to one.
+Read more: https://ledgerlines.example/r?u=9375ec94503e
+
+Quick housekeeping: we moved our send time to 7am Pacific.
+--
+You are receiving this email because you subscribed to Ledger Lines.
+Unsubscribe: https://ledgerlines.example/unsubscribe?u=9375ec94503e | Manage preferences: https://ledgerlines.example/prefs?u=9375ec94503e
+To cancel your subscription at any time, click unsubscribe. Ledger Lines Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==b9375ec94503e==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>Ledger Lines</h1></div>
+<p style=3D"display:none">Preview: Nexquill received a payments license in =
+Bogota and will offer instant </p>
+<h2>Nexquill received a payments license in Bogota and will offer instant <=
+/h2><p class=3D"col">Nexquill received a payments license in Bogota and wil=
+l offer instant payouts to 45 markets. Mei Chen, its head of compliance, sa=
+id KYC tiers will be enforced at the ledger level. <a href=3D"https://ledge=
+rlines.example/r?u=3D9375ec94503e&l=3D536">Read more</a></p>
+<h2>Eltrix rebuilt its ledger on double-entry with two-phase transfers</h2>=
+<p class=3D"col">Eltrix rebuilt its ledger on double-entry with two-phase t=
+ransfers. Settlement breaks fell 35% and month-end close went from 15 days =
+to one. <a href=3D"https://ledgerlines.example/r?u=3D9375ec94503e&l=3D769">=
+Read more</a></p>
+<p>We read every reply, even the angry ones.</p>
+<img src=3D"https://ledgerlines.example/open.gif?u=3D9375ec94503e" width=3D=
+"1" height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/9375ec94503e.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://ledgerlines.example/unsu=
+bscribe?u=3D9375ec94503e">Unsubscribe</a> =C2=B7 <a href=3D"https://ledgerl=
+ines.example/prefs">Manage preferences</a><br>Ledger Lines Media LLC, 548 M=
+arket St, San Francisco, CA 94104. You can cancel your subscription at any =
+time.</td></tr></table>
+</body></html>
+--==b9375ec94503e==--

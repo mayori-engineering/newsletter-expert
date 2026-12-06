@@ -1,0 +1,70 @@
+From: "AI Daily" <editor@aidaily.example>
+To: miguel@example.com
+Subject: AI Daily #112: A new evaluation suite called AZV landed this we
+Date: 30 Mar 2026 07:37:00 -0800
+Message-ID: <ba5374b79620.61@aidaily.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://aidaily.example/unsubscribe?u=ba5374b79620>
+Content-Type: multipart/alternative; boundary="==bba5374b79620=="
+
+--==bba5374b79620==
+Content-Type: text/plain; charset=utf-8
+
+AI Daily - Issue 112
+
+## A new evaluation suite called AZV landed this week
+A new evaluation suite called AZV landed this week. AZV scores RAG pipelines on faithfulness, citation precision and refusal correctness without human graders. Lucia Ferraz maintains it.
+Read more: https://aidaily.example/r?u=ba5374b79620
+
+## Wyncrest raised a $171M Series A led by Priya Natarajan to build retri
+Wyncrest raised a $171M Series A led by Priya Natarajan to build retrieval tooling for regulated industries. The company plans to open an office in Austin by the end of the quarter.
+Read more: https://aidaily.example/r?u=ba5374b79620
+
+## Glimmera released Bita-6, an open-weight model with a 128K-token conte
+Glimmera released Bita-6, an open-weight model with a 128K-token context window. The team reports 87% on their internal reasoning benchmark and says it runs on a single 24 GB GPU.
+Read more: https://aidaily.example/r?u=ba5374b79620
+
+Quick housekeeping: we moved our send time to 7am Pacific.
+--
+You are receiving this email because you subscribed to AI Daily.
+Unsubscribe: https://aidaily.example/unsubscribe?u=ba5374b79620 | Manage preferences: https://aidaily.example/prefs?u=ba5374b79620
+To cancel your subscription at any time, click unsubscribe. AI Daily Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==bba5374b79620==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>AI Daily</h1></div>
+<p style=3D"display:none">Preview: A new evaluation suite called AZV landed=
+ this week</p>
+<h2>A new evaluation suite called AZV landed this week</h2><p class=3D"col"=
+>A new evaluation suite called AZV landed this week. AZV scores RAG pipelin=
+es on faithfulness, citation precision and refusal correctness without huma=
+n graders. Lucia Ferraz maintains it. <a href=3D"https://aidaily.example/r?=
+u=3Dba5374b79620&l=3D997">Read more</a></p>
+<h2>Wyncrest raised a $171M Series A led by Priya Natarajan to build retri<=
+/h2><p class=3D"col">Wyncrest raised a $171M Series A led by Priya Nataraja=
+n to build retrieval tooling for regulated industries. The company plans to=
+ open an office in Austin by the end of the quarter. <a href=3D"https://aid=
+aily.example/r?u=3Dba5374b79620&l=3D207">Read more</a></p>
+<h2>Glimmera released Bita-6, an open-weight model with a 128K-token conte<=
+/h2><p class=3D"col">Glimmera released Bita-6, an open-weight model with a =
+128K-token context window. The team reports 87% on their internal reasoning=
+ benchmark and says it runs on a single 24 GB GPU. <a href=3D"https://aidai=
+ly.example/r?u=3Dba5374b79620&l=3D367">Read more</a></p>
+<p>Quick housekeeping: we moved our send time to 7am Pacific.</p>
+<img src=3D"https://aidaily.example/open.gif?u=3Dba5374b79620" width=3D"1" =
+height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/ba5374b79620.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://aidaily.example/unsubscr=
+ibe?u=3Dba5374b79620">Unsubscribe</a> =C2=B7 <a href=3D"https://aidaily.exa=
+mple/prefs">Manage preferences</a><br>AI Daily Media LLC, 548 Market St, Sa=
+n Francisco, CA 94104. You can cancel your subscription at any time.</td></=
+tr></table>
+</body></html>
+--==bba5374b79620==--

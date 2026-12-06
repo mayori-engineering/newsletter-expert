@@ -1,0 +1,72 @@
+From: "Ledger Lines" <team@ledgerlines.example>
+To: miguel@example.com
+Subject: Ledger Lines #113: Moravent rebuilt its ledger on double-entry with
+Date: 09 Apr 2026 07:33:00 -0800
+Message-ID: <e4dc8b20ce3e.69@ledgerlines.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://ledgerlines.example/unsubscribe?u=e4dc8b20ce3e>
+Content-Type: multipart/alternative; boundary="==be4dc8b20ce3e=="
+
+--==be4dc8b20ce3e==
+Content-Type: text/plain; charset=utf-8
+
+Ledger Lines - Issue 113
+
+## Moravent rebuilt its ledger on double-entry with two-phase transfers
+Moravent rebuilt its ledger on double-entry with two-phase transfers. Settlement breaks fell 27% and month-end close went from 13 days to one.
+Read more: https://ledgerlines.example/r?u=e4dc8b20ce3e
+
+## Xandro received a payments license in Lisbon and will offer instant pa
+Xandro received a payments license in Lisbon and will offer instant payouts to 60 markets. Lucia Ferraz, its head of compliance, said KYC tiers will be enforced at the ledger level.
+Read more: https://ledgerlines.example/r?u=e4dc8b20ce3e
+
+## Regulators published the VKP framework for stablecoin reserves
+Regulators published the VKP framework for stablecoin reserves. Issuers must attest reserves every 35 days, and Brightquill was the first to file.
+Read more: https://ledgerlines.example/r?u=e4dc8b20ce3e
+
+We read every reply, even the angry ones.
+--
+You are receiving this email because you subscribed to Ledger Lines.
+Unsubscribe: https://ledgerlines.example/unsubscribe?u=e4dc8b20ce3e | Manage preferences: https://ledgerlines.example/prefs?u=e4dc8b20ce3e
+To cancel your subscription at any time, click unsubscribe. Ledger Lines Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==be4dc8b20ce3e==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: base64
+
+PGh0bWw+PGhlYWQ+PHN0eWxlPmJvZHl7Zm9udC1mYW1pbHk6SGVsdmV0aWNhLEFyaWFsO2NvbG9y
+OiMyMjJ9LmhkcntiYWNrZ3JvdW5kOiMwYjV9IEBtZWRpYSAobWF4LXdpZHRoOjYwMHB4KXsuY29s
+e3dpZHRoOjEwMCUhaW1wb3J0YW50fX08L3N0eWxlPjwvaGVhZD48Ym9keT4KPGRpdiBjbGFzcz0i
+aGRyIj48aDE+TGVkZ2VyIExpbmVzPC9oMT48L2Rpdj4KPHAgc3R5bGU9ImRpc3BsYXk6bm9uZSI+
+UHJldmlldzogTW9yYXZlbnQgcmVidWlsdCBpdHMgbGVkZ2VyIG9uIGRvdWJsZS1lbnRyeSB3aXRo
+IHR3by1waGFzZSB0cmFuc2ZlcnM8L3A+CjxoMj5Nb3JhdmVudCByZWJ1aWx0IGl0cyBsZWRnZXIg
+b24gZG91YmxlLWVudHJ5IHdpdGggdHdvLXBoYXNlIHRyYW5zZmVyczwvaDI+PHAgY2xhc3M9ImNv
+bCI+TW9yYXZlbnQgcmVidWlsdCBpdHMgbGVkZ2VyIG9uIGRvdWJsZS1lbnRyeSB3aXRoIHR3by1w
+aGFzZSB0cmFuc2ZlcnMuIFNldHRsZW1lbnQgYnJlYWtzIGZlbGwgMjclIGFuZCBtb250aC1lbmQg
+Y2xvc2Ugd2VudCBmcm9tIDEzIGRheXMgdG8gb25lLiA8YSBocmVmPSJodHRwczovL2xlZGdlcmxp
+bmVzLmV4YW1wbGUvcj91PWU0ZGM4YjIwY2UzZSZsPTgzNyI+UmVhZCBtb3JlPC9hPjwvcD4KPGgy
+PlhhbmRybyByZWNlaXZlZCBhIHBheW1lbnRzIGxpY2Vuc2UgaW4gTGlzYm9uIGFuZCB3aWxsIG9m
+ZmVyIGluc3RhbnQgcGE8L2gyPjxwIGNsYXNzPSJjb2wiPlhhbmRybyByZWNlaXZlZCBhIHBheW1l
+bnRzIGxpY2Vuc2UgaW4gTGlzYm9uIGFuZCB3aWxsIG9mZmVyIGluc3RhbnQgcGF5b3V0cyB0byA2
+MCBtYXJrZXRzLiBMdWNpYSBGZXJyYXosIGl0cyBoZWFkIG9mIGNvbXBsaWFuY2UsIHNhaWQgS1lD
+IHRpZXJzIHdpbGwgYmUgZW5mb3JjZWQgYXQgdGhlIGxlZGdlciBsZXZlbC4gPGEgaHJlZj0iaHR0
+cHM6Ly9sZWRnZXJsaW5lcy5leGFtcGxlL3I/dT1lNGRjOGIyMGNlM2UmbD04ODkiPlJlYWQgbW9y
+ZTwvYT48L3A+CjxoMj5SZWd1bGF0b3JzIHB1Ymxpc2hlZCB0aGUgVktQIGZyYW1ld29yayBmb3Ig
+c3RhYmxlY29pbiByZXNlcnZlczwvaDI+PHAgY2xhc3M9ImNvbCI+UmVndWxhdG9ycyBwdWJsaXNo
+ZWQgdGhlIFZLUCBmcmFtZXdvcmsgZm9yIHN0YWJsZWNvaW4gcmVzZXJ2ZXMuIElzc3VlcnMgbXVz
+dCBhdHRlc3QgcmVzZXJ2ZXMgZXZlcnkgMzUgZGF5cywgYW5kIEJyaWdodHF1aWxsIHdhcyB0aGUg
+Zmlyc3QgdG8gZmlsZS4gPGEgaHJlZj0iaHR0cHM6Ly9sZWRnZXJsaW5lcy5leGFtcGxlL3I/dT1l
+NGRjOGIyMGNlM2UmbD0zNTQiPlJlYWQgbW9yZTwvYT48L3A+CjxwPldlIHJlYWQgZXZlcnkgcmVw
+bHksIGV2ZW4gdGhlIGFuZ3J5IG9uZXMuPC9wPgo8aW1nIHNyYz0iaHR0cHM6Ly9sZWRnZXJsaW5l
+cy5leGFtcGxlL29wZW4uZ2lmP3U9ZTRkYzhiMjBjZTNlIiB3aWR0aD0iMSIgaGVpZ2h0PSIxIiBh
+bHQ9IiIgc3R5bGU9ImRpc3BsYXk6bm9uZSI+CjxpbWcgc3JjPSJodHRwczovL3B4Lm1haWx0cmFj
+ay5leGFtcGxlL3QvZTRkYzhiMjBjZTNlLnBuZyIgd2lkdGg9IjEiIGhlaWdodD0iMSI+Cjx0YWJs
+ZSBjbGFzcz0iZm9vdGVyIj48dHI+PHRkPjxhIGhyZWY9Imh0dHBzOi8vbGVkZ2VybGluZXMuZXhh
+bXBsZS91bnN1YnNjcmliZT91PWU0ZGM4YjIwY2UzZSI+VW5zdWJzY3JpYmU8L2E+IMK3IDxhIGhy
+ZWY9Imh0dHBzOi8vbGVkZ2VybGluZXMuZXhhbXBsZS9wcmVmcyI+TWFuYWdlIHByZWZlcmVuY2Vz
+PC9hPjxicj5MZWRnZXIgTGluZXMgTWVkaWEgTExDLCA1NDggTWFya2V0IFN0LCBTYW4gRnJhbmNp
+c2NvLCBDQSA5NDEwNC4gWW91IGNhbiBjYW5jZWwgeW91ciBzdWJzY3JpcHRpb24gYXQgYW55IHRp
+bWUuPC90ZD48L3RyPjwvdGFibGU+CjwvYm9keT48L2h0bWw+
+
+--==be4dc8b20ce3e==--

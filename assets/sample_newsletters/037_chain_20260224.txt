@@ -1,0 +1,70 @@
+From: "Chain Brief" <news@chainbrief.example>
+To: miguel@example.com
+Subject: Chain Brief #107: Validators on Solana approved proposal MLZZ-18, 
+Date: 24 Feb 2026 07:51:00 -0800
+Message-ID: <6d7dd3b59af7.37@chainbrief.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://chainbrief.example/unsubscribe?u=6d7dd3b59af7>
+Content-Type: multipart/alternative; boundary="==b6d7dd3b59af7=="
+
+--==b6d7dd3b59af7==
+Content-Type: text/plain; charset=utf-8
+
+Chain Brief - Issue 107
+
+## Validators on Solana approved proposal MLZZ-18, which raises the block
+Validators on Solana approved proposal MLZZ-18, which raises the block gas limit by 55%. Lucia Ferraz argued the change mostly benefits stablecoin settlement volume.
+Read more: https://chainbrief.example/r?u=6d7dd3b59af7
+
+## Wyncrest launched a Base indexer that cuts reorg detection time to 11 
+Wyncrest launched a Base indexer that cuts reorg detection time to 11 seconds. The indexer exposes a webhook for confirmed deposits and a separate one for reversals.
+Read more: https://chainbrief.example/r?u=6d7dd3b59af7
+
+## Xandro disclosed an exploit that drained $138M from a bridge contract
+Xandro disclosed an exploit that drained $138M from a bridge contract. Funds were frozen within 59 hours after Omar Haddad coordinated with three exchanges.
+Read more: https://chainbrief.example/r?u=6d7dd3b59af7
+
+Quick housekeeping: we moved our send time to 7am Pacific.
+--
+You are receiving this email because you subscribed to Chain Brief.
+Unsubscribe: https://chainbrief.example/unsubscribe?u=6d7dd3b59af7 | Manage preferences: https://chainbrief.example/prefs?u=6d7dd3b59af7
+To cancel your subscription at any time, click unsubscribe. Chain Brief Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==b6d7dd3b59af7==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>Chain Brief</h1></div>
+<p style=3D"display:none">Preview: Validators on Solana approved proposal M=
+LZZ-18, which raises the block</p>
+<h2>Validators on Solana approved proposal MLZZ-18, which raises the block<=
+/h2><p class=3D"col">Validators on Solana approved proposal MLZZ-18, which =
+raises the block gas limit by 55%. Lucia Ferraz argued the change mostly be=
+nefits stablecoin settlement volume. <a href=3D"https://chainbrief.example/=
+r?u=3D6d7dd3b59af7&l=3D550">Read more</a></p>
+<h2>Wyncrest launched a Base indexer that cuts reorg detection time to 11 <=
+/h2><p class=3D"col">Wyncrest launched a Base indexer that cuts reorg detec=
+tion time to 11 seconds. The indexer exposes a webhook for confirmed deposi=
+ts and a separate one for reversals. <a href=3D"https://chainbrief.example/=
+r?u=3D6d7dd3b59af7&l=3D154">Read more</a></p>
+<h2>Xandro disclosed an exploit that drained $138M from a bridge contract</=
+h2><p class=3D"col">Xandro disclosed an exploit that drained $138M from a b=
+ridge contract. Funds were frozen within 59 hours after Omar Haddad coordin=
+ated with three exchanges. <a href=3D"https://chainbrief.example/r?u=3D6d7d=
+d3b59af7&l=3D169">Read more</a></p>
+<p>We read every reply, even the angry ones.</p>
+<img src=3D"https://chainbrief.example/open.gif?u=3D6d7dd3b59af7" width=3D"=
+1" height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/6d7dd3b59af7.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://chainbrief.example/unsub=
+scribe?u=3D6d7dd3b59af7">Unsubscribe</a> =C2=B7 <a href=3D"https://chainbri=
+ef.example/prefs">Manage preferences</a><br>Chain Brief Media LLC, 548 Mark=
+et St, San Francisco, CA 94104. You can cancel your subscription at any tim=
+e.</td></tr></table>
+</body></html>
+--==b6d7dd3b59af7==--

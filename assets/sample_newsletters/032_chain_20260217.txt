@@ -1,0 +1,42 @@
+From: "Chain Brief" <news@chainbrief.example>
+To: miguel@example.com
+Subject: Chain Brief #106: Corvane launched a Solana indexer that cuts reor
+Date: Tue, 17 Feb 2026 07:20:00 -0800
+Message-ID: <ef4a5299e505.32@chainbrief.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://chainbrief.example/unsubscribe?u=ef4a5299e505>
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>Chain Brief</h1></div>
+<p style=3D"display:none">Preview: Corvane launched a Solana indexer that c=
+uts reorg detection time to 7 </p>
+<h2>Corvane launched a Solana indexer that cuts reorg detection time to 7 <=
+/h2><p class=3D"col">Corvane launched a Solana indexer that cuts reorg dete=
+ction time to 7 seconds. The indexer exposes a webhook for confirmed deposi=
+ts and a separate one for reversals. <a href=3D"https://chainbrief.example/=
+r?u=3Def4a5299e505&l=3D145">Read more</a></p>
+<h2>Validators on Ethereum approved proposal LSCB-30, which raises the blo<=
+/h2><p class=3D"col">Validators on Ethereum approved proposal LSCB-30, whic=
+h raises the block gas limit by 62%. Hannah Brecht argued the change mostly=
+ benefits stablecoin settlement volume. <a href=3D"https://chainbrief.examp=
+le/r?u=3Def4a5299e505&l=3D100">Read more</a></p>
+<h2>Pellucid Labs disclosed an exploit that drained $92M from a bridge con<=
+/h2><p class=3D"col">Pellucid Labs disclosed an exploit that drained $92M f=
+rom a bridge contract. Funds were frozen within 19 hours after Amara Okafor=
+ coordinated with three exchanges. <a href=3D"https://chainbrief.example/r?=
+u=3Def4a5299e505&l=3D52">Read more</a></p>
+<p>We read every reply, even the angry ones.</p>
+<img src=3D"https://chainbrief.example/open.gif?u=3Def4a5299e505" width=3D"=
+1" height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/ef4a5299e505.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://chainbrief.example/unsub=
+scribe?u=3Def4a5299e505">Unsubscribe</a> =C2=B7 <a href=3D"https://chainbri=
+ef.example/prefs">Manage preferences</a><br>Chain Brief Media LLC, 548 Mark=
+et St, San Francisco, CA 94104. You can cancel your subscription at any tim=
+e.</td></tr></table>
+</body></html>

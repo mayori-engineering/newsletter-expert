@@ -1,0 +1,70 @@
+From: "Cloud Native Weekly" <hello@cnweekly.example>
+To: miguel@example.com
+Subject: Cloud Native Weekly #110: Corvane open-sourced Bako-4, an event-driven sid
+Date: 18 Mar 2026 07:16:00 -0800
+Message-ID: <d2dc32b8d8aa.53@cnweekly.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://cnweekly.example/unsubscribe?u=d2dc32b8d8aa>
+Content-Type: multipart/alternative; boundary="==bd2dc32b8d8aa=="
+
+--==bd2dc32b8d8aa==
+Content-Type: text/plain; charset=utf-8
+
+Cloud Native Weekly - Issue 110
+
+## Corvane open-sourced Bako-4, an event-driven sidecar that replaces pol
+Corvane open-sourced Bako-4, an event-driven sidecar that replaces polling with change-data-capture. Hannah Brecht said it handled 3K events per second in their Lisbon region.
+Read more: https://cnweekly.example/r?u=d2dc32b8d8aa
+
+## Kubernetes SIG XBHZ shipped a proposal for topology-aware autoscaling
+Kubernetes SIG XBHZ shipped a proposal for topology-aware autoscaling. Early adopters at Kestrova saw a 31% drop in cross-zone egress costs over 24 weeks.
+Read more: https://cnweekly.example/r?u=d2dc32b8d8aa
+
+## Corvane moved 31% of its workloads off a managed queue onto self-hoste
+Corvane moved 31% of its workloads off a managed queue onto self-hosted NATS. The postmortem credits idempotent consumers and a dead-letter budget for the zero-downtime cutover.
+Read more: https://cnweekly.example/r?u=d2dc32b8d8aa
+
+We read every reply, even the angry ones.
+--
+You are receiving this email because you subscribed to Cloud Native Weekly.
+Unsubscribe: https://cnweekly.example/unsubscribe?u=d2dc32b8d8aa | Manage preferences: https://cnweekly.example/prefs?u=d2dc32b8d8aa
+To cancel your subscription at any time, click unsubscribe. Cloud Native Weekly Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==bd2dc32b8d8aa==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>Cloud Native Weekly</h1></div>
+<p style=3D"display:none">Preview: Corvane open-sourced Bako-4, an event-dr=
+iven sidecar that replaces pol</p>
+<h2>Corvane open-sourced Bako-4, an event-driven sidecar that replaces pol<=
+/h2><p class=3D"col">Corvane open-sourced Bako-4, an event-driven sidecar t=
+hat replaces polling with change-data-capture. Hannah Brecht said it handle=
+d 3K events per second in their Lisbon region. <a href=3D"https://cnweekly.=
+example/r?u=3Dd2dc32b8d8aa&l=3D315">Read more</a></p>
+<h2>Kubernetes SIG XBHZ shipped a proposal for topology-aware autoscaling</=
+h2><p class=3D"col">Kubernetes SIG XBHZ shipped a proposal for topology-awa=
+re autoscaling. Early adopters at Kestrova saw a 31% drop in cross-zone egr=
+ess costs over 24 weeks. <a href=3D"https://cnweekly.example/r?u=3Dd2dc32b8=
+d8aa&l=3D752">Read more</a></p>
+<h2>Corvane moved 31% of its workloads off a managed queue onto self-hoste<=
+/h2><p class=3D"col">Corvane moved 31% of its workloads off a managed queue=
+ onto self-hosted NATS. The postmortem credits idempotent consumers and a d=
+ead-letter budget for the zero-downtime cutover. <a href=3D"https://cnweekl=
+y.example/r?u=3Dd2dc32b8d8aa&l=3D706">Read more</a></p>
+<p>We read every reply, even the angry ones.</p>
+<img src=3D"https://cnweekly.example/open.gif?u=3Dd2dc32b8d8aa" width=3D"1"=
+ height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/d2dc32b8d8aa.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://cnweekly.example/unsubsc=
+ribe?u=3Dd2dc32b8d8aa">Unsubscribe</a> =C2=B7 <a href=3D"https://cnweekly.e=
+xample/prefs">Manage preferences</a><br>Cloud Native Weekly Media LLC, 548 =
+Market St, San Francisco, CA 94104. You can cancel your subscription at any=
+ time.</td></tr></table>
+</body></html>
+--==bd2dc32b8d8aa==--

@@ -1,0 +1,70 @@
+From: "Ledger Lines" <team@ledgerlines.example>
+To: miguel@example.com
+Subject: Ledger Lines #118: Eltrix received a payments license in Berlin and
+Date: Thu, 14 May 2026 07:57:00 GMT
+Message-ID: <17ac5b7e24ca.94@ledgerlines.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://ledgerlines.example/unsubscribe?u=17ac5b7e24ca>
+Content-Type: multipart/alternative; boundary="==b17ac5b7e24ca=="
+
+--==b17ac5b7e24ca==
+Content-Type: text/plain; charset=utf-8
+
+Ledger Lines - Issue 118
+
+## Eltrix received a payments license in Berlin and will offer instant pa
+Eltrix received a payments license in Berlin and will offer instant payouts to 14 markets. Diego Salvatierra, its head of compliance, said KYC tiers will be enforced at the ledger level.
+Read more: https://ledgerlines.example/r?u=17ac5b7e24ca
+
+## Regulators published the AEK framework for stablecoin reserves
+Regulators published the AEK framework for stablecoin reserves. Issuers must attest reserves every 42 days, and Moravent was the first to file.
+Read more: https://ledgerlines.example/r?u=17ac5b7e24ca
+
+## Quintara rebuilt its ledger on double-entry with two-phase transfers
+Quintara rebuilt its ledger on double-entry with two-phase transfers. Settlement breaks fell 26% and month-end close went from 2 days to one.
+Read more: https://ledgerlines.example/r?u=17ac5b7e24ca
+
+Quick housekeeping: we moved our send time to 7am Pacific.
+--
+You are receiving this email because you subscribed to Ledger Lines.
+Unsubscribe: https://ledgerlines.example/unsubscribe?u=17ac5b7e24ca | Manage preferences: https://ledgerlines.example/prefs?u=17ac5b7e24ca
+To cancel your subscription at any time, click unsubscribe. Ledger Lines Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==b17ac5b7e24ca==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>Ledger Lines</h1></div>
+<p style=3D"display:none">Preview: Eltrix received a payments license in Be=
+rlin and will offer instant pa</p>
+<h2>Eltrix received a payments license in Berlin and will offer instant pa<=
+/h2><p class=3D"col">Eltrix received a payments license in Berlin and will =
+offer instant payouts to 14 markets. Diego Salvatierra, its head of complia=
+nce, said KYC tiers will be enforced at the ledger level. <a href=3D"https:=
+//ledgerlines.example/r?u=3D17ac5b7e24ca&l=3D289">Read more</a></p>
+<h2>Regulators published the AEK framework for stablecoin reserves</h2><p c=
+lass=3D"col">Regulators published the AEK framework for stablecoin reserves=
+. Issuers must attest reserves every 42 days, and Moravent was the first to=
+ file. <a href=3D"https://ledgerlines.example/r?u=3D17ac5b7e24ca&l=3D382">R=
+ead more</a></p>
+<h2>Quintara rebuilt its ledger on double-entry with two-phase transfers</h=
+2><p class=3D"col">Quintara rebuilt its ledger on double-entry with two-pha=
+se transfers. Settlement breaks fell 26% and month-end close went from 2 da=
+ys to one. <a href=3D"https://ledgerlines.example/r?u=3D17ac5b7e24ca&l=3D79=
+8">Read more</a></p>
+<p>We read every reply, even the angry ones.</p>
+<img src=3D"https://ledgerlines.example/open.gif?u=3D17ac5b7e24ca" width=3D=
+"1" height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/17ac5b7e24ca.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://ledgerlines.example/unsu=
+bscribe?u=3D17ac5b7e24ca">Unsubscribe</a> =C2=B7 <a href=3D"https://ledgerl=
+ines.example/prefs">Manage preferences</a><br>Ledger Lines Media LLC, 548 M=
+arket St, San Francisco, CA 94104. You can cancel your subscription at any =
+time.</td></tr></table>
+</body></html>
+--==b17ac5b7e24ca==--

@@ -1,0 +1,64 @@
+From: "Cloud Native Weekly" <hello@cnweekly.example>
+To: miguel@example.com
+Subject: Cloud Native Weekly #100: Umbrel Ops moved 71% of its workloads off a mana
+Date: Wed, 7 Jan 2026 07:22:00 -0800 (UTC-08:00)
+Message-ID: <e9a181f76d1c.3@cnweekly.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://cnweekly.example/unsubscribe?u=e9a181f76d1c>
+Content-Type: multipart/alternative; boundary="==be9a181f76d1c=="
+
+--==be9a181f76d1c==
+Content-Type: text/plain; charset=utf-8
+
+Cloud Native Weekly - Issue 100
+
+## Umbrel Ops moved 71% of its workloads off a managed queue onto self-ho
+Umbrel Ops moved 71% of its workloads off a managed queue onto self-hosted NATS. The postmortem credits idempotent consumers and a dead-letter budget for the zero-downtime cutover.
+Read more: https://cnweekly.example/r?u=e9a181f76d1c
+
+## Corvane open-sourced Gezu-4, an event-driven sidecar that replaces pol
+Corvane open-sourced Gezu-4, an event-driven sidecar that replaces polling with change-data-capture. Lucia Ferraz said it handled 9K events per second in their Toronto region.
+Read more: https://cnweekly.example/r?u=e9a181f76d1c
+
+Thanks for reading. Reply to this email if you have a tip for next week.
+--
+You are receiving this email because you subscribed to Cloud Native Weekly.
+Unsubscribe: https://cnweekly.example/unsubscribe?u=e9a181f76d1c | Manage preferences: https://cnweekly.example/prefs?u=e9a181f76d1c
+To cancel your subscription at any time, click unsubscribe. Cloud Native Weekly Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==be9a181f76d1c==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: base64
+
+PGh0bWw+PGhlYWQ+PHN0eWxlPmJvZHl7Zm9udC1mYW1pbHk6SGVsdmV0aWNhLEFyaWFsO2NvbG9y
+OiMyMjJ9LmhkcntiYWNrZ3JvdW5kOiMwYjV9IEBtZWRpYSAobWF4LXdpZHRoOjYwMHB4KXsuY29s
+e3dpZHRoOjEwMCUhaW1wb3J0YW50fX08L3N0eWxlPjwvaGVhZD48Ym9keT4KPGRpdiBjbGFzcz0i
+aGRyIj48aDE+Q2xvdWQgTmF0aXZlIFdlZWtseTwvaDE+PC9kaXY+CjxwIHN0eWxlPSJkaXNwbGF5
+Om5vbmUiPlByZXZpZXc6IFVtYnJlbCBPcHMgbW92ZWQgNzElIG9mIGl0cyB3b3JrbG9hZHMgb2Zm
+IGEgbWFuYWdlZCBxdWV1ZSBvbnRvIHNlbGYtaG88L3A+CjxoMj5VbWJyZWwgT3BzIG1vdmVkIDcx
+JSBvZiBpdHMgd29ya2xvYWRzIG9mZiBhIG1hbmFnZWQgcXVldWUgb250byBzZWxmLWhvPC9oMj48
+cCBjbGFzcz0iY29sIj5VbWJyZWwgT3BzIG1vdmVkIDcxJSBvZiBpdHMgd29ya2xvYWRzIG9mZiBh
+IG1hbmFnZWQgcXVldWUgb250byBzZWxmLWhvc3RlZCBOQVRTLiBUaGUgcG9zdG1vcnRlbSBjcmVk
+aXRzIGlkZW1wb3RlbnQgY29uc3VtZXJzIGFuZCBhIGRlYWQtbGV0dGVyIGJ1ZGdldCBmb3IgdGhl
+IHplcm8tZG93bnRpbWUgY3V0b3Zlci4gPGEgaHJlZj0iaHR0cHM6Ly9jbndlZWtseS5leGFtcGxl
+L3I/dT1lOWExODFmNzZkMWMmbD02NiI+UmVhZCBtb3JlPC9hPjwvcD4KPGgyPkNvcnZhbmUgb3Bl
+bi1zb3VyY2VkIEdlenUtNCwgYW4gZXZlbnQtZHJpdmVuIHNpZGVjYXIgdGhhdCByZXBsYWNlcyBw
+b2w8L2gyPjxwIGNsYXNzPSJjb2wiPkNvcnZhbmUgb3Blbi1zb3VyY2VkIEdlenUtNCwgYW4gZXZl
+bnQtZHJpdmVuIHNpZGVjYXIgdGhhdCByZXBsYWNlcyBwb2xsaW5nIHdpdGggY2hhbmdlLWRhdGEt
+Y2FwdHVyZS4gTHVjaWEgRmVycmF6IHNhaWQgaXQgaGFuZGxlZCA5SyBldmVudHMgcGVyIHNlY29u
+ZCBpbiB0aGVpciBUb3JvbnRvIHJlZ2lvbi4gPGEgaHJlZj0iaHR0cHM6Ly9jbndlZWtseS5leGFt
+cGxlL3I/dT1lOWExODFmNzZkMWMmbD0zNDciPlJlYWQgbW9yZTwvYT48L3A+CjxwPlRoYW5rcyBm
+b3IgcmVhZGluZy4gUmVwbHkgdG8gdGhpcyBlbWFpbCBpZiB5b3UgaGF2ZSBhIHRpcCBmb3IgbmV4
+dCB3ZWVrLjwvcD4KPGltZyBzcmM9Imh0dHBzOi8vY253ZWVrbHkuZXhhbXBsZS9vcGVuLmdpZj91
+PWU5YTE4MWY3NmQxYyIgd2lkdGg9IjEiIGhlaWdodD0iMSIgYWx0PSIiIHN0eWxlPSJkaXNwbGF5
+Om5vbmUiPgo8aW1nIHNyYz0iaHR0cHM6Ly9weC5tYWlsdHJhY2suZXhhbXBsZS90L2U5YTE4MWY3
+NmQxYy5wbmciIHdpZHRoPSIxIiBoZWlnaHQ9IjEiPgo8dGFibGUgY2xhc3M9ImZvb3RlciI+PHRy
+Pjx0ZD48YSBocmVmPSJodHRwczovL2Nud2Vla2x5LmV4YW1wbGUvdW5zdWJzY3JpYmU/dT1lOWEx
+ODFmNzZkMWMiPlVuc3Vic2NyaWJlPC9hPiDCtyA8YSBocmVmPSJodHRwczovL2Nud2Vla2x5LmV4
+YW1wbGUvcHJlZnMiPk1hbmFnZSBwcmVmZXJlbmNlczwvYT48YnI+Q2xvdWQgTmF0aXZlIFdlZWts
+eSBNZWRpYSBMTEMsIDU0OCBNYXJrZXQgU3QsIFNhbiBGcmFuY2lzY28sIENBIDk0MTA0LiBZb3Ug
+Y2FuIGNhbmNlbCB5b3VyIHN1YnNjcmlwdGlvbiBhdCBhbnkgdGltZS48L3RkPjwvdHI+PC90YWJs
+ZT4KPC9ib2R5PjwvaHRtbD4=
+
+--==be9a181f76d1c==--

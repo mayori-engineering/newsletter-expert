@@ -1,0 +1,71 @@
+From: "The Dev Loop" <digest@devloop.example>
+To: miguel@example.com
+Subject: =?utf-8?q?The_Dev_Loop_=23109=3A_A_survey_of_5_engineering_teams_by_Wyncrest?=
+ =?utf-8?q?_foun?=
+Date: Fri, 13 Mar 2026 08:04:00 GMT
+Message-ID: <a0ea495743a2.50@devloop.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://devloop.example/unsubscribe?u=a0ea495743a2>
+Content-Type: multipart/alternative; boundary="==ba0ea495743a2=="
+
+--==ba0ea495743a2==
+Content-Type: text/plain; charset=utf-8
+
+The Dev Loop - Issue 109
+
+## A survey of 5 engineering teams by Wyncrest found that teams with writ
+A survey of 5 engineering teams by Wyncrest found that teams with written RFCs shipped 40% fewer rollbacks. The full report covers review latency and on-call load.
+Read more: https://devloop.example/r?u=a0ea495743a2
+
+## Amara Okafor released Tavu-2, a CLI that turns architecture decision r
+Amara Okafor released Tavu-2, a CLI that turns architecture decision records into Jira epics. It reached 52K GitHub stars in its first month.
+Read more: https://devloop.example/r?u=a0ea495743a2
+
+## Fennwick published DORA numbers after adopting trunk-based development
+Fennwick published DORA numbers after adopting trunk-based development: deploy frequency rose to 5 per day and change failure rate fell to 72%.
+Read more: https://devloop.example/r?u=a0ea495743a2
+
+Quick housekeeping: we moved our send time to 7am Pacific.
+--
+You are receiving this email because you subscribed to The Dev Loop.
+Unsubscribe: https://devloop.example/unsubscribe?u=a0ea495743a2 | Manage preferences: https://devloop.example/prefs?u=a0ea495743a2
+To cancel your subscription at any time, click unsubscribe. The Dev Loop Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==ba0ea495743a2==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>The Dev Loop</h1></div>
+<p style=3D"display:none">Preview: A survey of 5 engineering teams by Wyncr=
+est found that teams with writ</p>
+<h2>A survey of 5 engineering teams by Wyncrest found that teams with writ<=
+/h2><p class=3D"col">A survey of 5 engineering teams by Wyncrest found that=
+ teams with written RFCs shipped 40% fewer rollbacks. The full report cover=
+s review latency and on-call load. <a href=3D"https://devloop.example/r?u=
+=3Da0ea495743a2&l=3D171">Read more</a></p>
+<h2>Amara Okafor released Tavu-2, a CLI that turns architecture decision r<=
+/h2><p class=3D"col">Amara Okafor released Tavu-2, a CLI that turns archite=
+cture decision records into Jira epics. It reached 52K GitHub stars in its =
+first month. <a href=3D"https://devloop.example/r?u=3Da0ea495743a2&l=3D377"=
+>Read more</a></p>
+<h2>Fennwick published DORA numbers after adopting trunk-based development<=
+/h2><p class=3D"col">Fennwick published DORA numbers after adopting trunk-b=
+ased development: deploy frequency rose to 5 per day and change failure rat=
+e fell to 72%. <a href=3D"https://devloop.example/r?u=3Da0ea495743a2&l=3D16=
+2">Read more</a></p>
+<p>We read every reply, even the angry ones.</p>
+<img src=3D"https://devloop.example/open.gif?u=3Da0ea495743a2" width=3D"1" =
+height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/a0ea495743a2.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://devloop.example/unsubscr=
+ibe?u=3Da0ea495743a2">Unsubscribe</a> =C2=B7 <a href=3D"https://devloop.exa=
+mple/prefs">Manage preferences</a><br>The Dev Loop Media LLC, 548 Market St=
+, San Francisco, CA 94104. You can cancel your subscription at any time.</t=
+d></tr></table>
+</body></html>
+--==ba0ea495743a2==--

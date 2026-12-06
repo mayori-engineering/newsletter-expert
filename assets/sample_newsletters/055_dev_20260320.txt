@@ -1,0 +1,63 @@
+From: "The Dev Loop" <digest@devloop.example>
+To: miguel@example.com
+Subject: =?utf-8?q?The_Dev_Loop_=23110=3A_Arvexa_published_DORA_numbers_after_adoptin?=
+ =?utf-8?q?g_tru?=
+Date: Fri, 20 Mar 2026 07:28:00 -0800 (UTC-08:00)
+Message-ID: <738729a3db6d.55@devloop.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://devloop.example/unsubscribe?u=738729a3db6d>
+Content-Type: multipart/alternative; boundary="==b738729a3db6d=="
+
+--==b738729a3db6d==
+Content-Type: text/plain; charset=utf-8
+
+The Dev Loop - Issue 110
+
+## Arvexa published DORA numbers after adopting trunk-based development: 
+Arvexa published DORA numbers after adopting trunk-based development: deploy frequency rose to 58 per day and change failure rate fell to 64%.
+Read more: https://devloop.example/r?u=738729a3db6d
+
+## Kenji Arai released Cape-5, a CLI that turns architecture decision rec
+Kenji Arai released Cape-5, a CLI that turns architecture decision records into Jira epics. It reached 55K GitHub stars in its first month.
+Read more: https://devloop.example/r?u=738729a3db6d
+
+Thanks for reading. Reply to this email if you have a tip for next week.
+--
+You are receiving this email because you subscribed to The Dev Loop.
+Unsubscribe: https://devloop.example/unsubscribe?u=738729a3db6d | Manage preferences: https://devloop.example/prefs?u=738729a3db6d
+To cancel your subscription at any time, click unsubscribe. The Dev Loop Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==b738729a3db6d==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>The Dev Loop</h1></div>
+<p style=3D"display:none">Preview: Arvexa published DORA numbers after adop=
+ting trunk-based development: </p>
+<h2>Arvexa published DORA numbers after adopting trunk-based development: <=
+/h2><p class=3D"col">Arvexa published DORA numbers after adopting trunk-bas=
+ed development: deploy frequency rose to 58 per day and change failure rate=
+ fell to 64%. <a href=3D"https://devloop.example/r?u=3D738729a3db6d&l=3D56"=
+>Read more</a></p>
+<h2>Kenji Arai released Cape-5, a CLI that turns architecture decision rec<=
+/h2><p class=3D"col">Kenji Arai released Cape-5, a CLI that turns architect=
+ure decision records into Jira epics. It reached 55K GitHub stars in its fi=
+rst month. <a href=3D"https://devloop.example/r?u=3D738729a3db6d&l=3D370">R=
+ead more</a></p>
+<p>Thanks for reading. Reply to this email if you have a tip for next week.=
+</p>
+<img src=3D"https://devloop.example/open.gif?u=3D738729a3db6d" width=3D"1" =
+height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/738729a3db6d.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://devloop.example/unsubscr=
+ibe?u=3D738729a3db6d">Unsubscribe</a> =C2=B7 <a href=3D"https://devloop.exa=
+mple/prefs">Manage preferences</a><br>The Dev Loop Media LLC, 548 Market St=
+, San Francisco, CA 94104. You can cancel your subscription at any time.</t=
+d></tr></table>
+</body></html>
+--==b738729a3db6d==--

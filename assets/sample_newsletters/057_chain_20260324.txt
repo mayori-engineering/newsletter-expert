@@ -1,0 +1,63 @@
+From: "Chain Brief" <news@chainbrief.example>
+To: miguel@example.com
+Subject: Chain Brief #111: Validators on Ethereum approved proposal FKP-41,
+Date: 24 Mar 2026 08:06:00 -0800
+Message-ID: <6b6ac81c8d31.57@chainbrief.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://chainbrief.example/unsubscribe?u=6b6ac81c8d31>
+Content-Type: multipart/alternative; boundary="==b6b6ac81c8d31=="
+
+--==b6b6ac81c8d31==
+Content-Type: text/plain; charset=utf-8
+
+Chain Brief - Issue 111
+
+## Validators on Ethereum approved proposal FKP-41, which raises the bloc
+Validators on Ethereum approved proposal FKP-41, which raises the block gas limit by 60%. Hannah Brecht argued the change mostly benefits stablecoin settlement volume.
+Read more: https://chainbrief.example/r?u=6b6ac81c8d31
+
+## Brightquill launched a Tron indexer that cuts reorg detection time to 
+Brightquill launched a Tron indexer that cuts reorg detection time to 49 seconds. The indexer exposes a webhook for confirmed deposits and a separate one for reversals.
+Read more: https://chainbrief.example/r?u=6b6ac81c8d31
+
+We read every reply, even the angry ones.
+--
+You are receiving this email because you subscribed to Chain Brief.
+Unsubscribe: https://chainbrief.example/unsubscribe?u=6b6ac81c8d31 | Manage preferences: https://chainbrief.example/prefs?u=6b6ac81c8d31
+To cancel your subscription at any time, click unsubscribe. Chain Brief Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==b6b6ac81c8d31==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: base64
+
+PGh0bWw+PGhlYWQ+PHN0eWxlPmJvZHl7Zm9udC1mYW1pbHk6SGVsdmV0aWNhLEFyaWFsO2NvbG9y
+OiMyMjJ9LmhkcntiYWNrZ3JvdW5kOiMwYjV9IEBtZWRpYSAobWF4LXdpZHRoOjYwMHB4KXsuY29s
+e3dpZHRoOjEwMCUhaW1wb3J0YW50fX08L3N0eWxlPjwvaGVhZD48Ym9keT4KPGRpdiBjbGFzcz0i
+aGRyIj48aDE+Q2hhaW4gQnJpZWY8L2gxPjwvZGl2Pgo8cCBzdHlsZT0iZGlzcGxheTpub25lIj5Q
+cmV2aWV3OiBWYWxpZGF0b3JzIG9uIEV0aGVyZXVtIGFwcHJvdmVkIHByb3Bvc2FsIEZLUC00MSwg
+d2hpY2ggcmFpc2VzIHRoZSBibG9jPC9wPgo8aDI+VmFsaWRhdG9ycyBvbiBFdGhlcmV1bSBhcHBy
+b3ZlZCBwcm9wb3NhbCBGS1AtNDEsIHdoaWNoIHJhaXNlcyB0aGUgYmxvYzwvaDI+PHAgY2xhc3M9
+ImNvbCI+VmFsaWRhdG9ycyBvbiBFdGhlcmV1bSBhcHByb3ZlZCBwcm9wb3NhbCBGS1AtNDEsIHdo
+aWNoIHJhaXNlcyB0aGUgYmxvY2sgZ2FzIGxpbWl0IGJ5IDYwJS4gSGFubmFoIEJyZWNodCBhcmd1
+ZWQgdGhlIGNoYW5nZSBtb3N0bHkgYmVuZWZpdHMgc3RhYmxlY29pbiBzZXR0bGVtZW50IHZvbHVt
+ZS4gPGEgaHJlZj0iaHR0cHM6Ly9jaGFpbmJyaWVmLmV4YW1wbGUvcj91PTZiNmFjODFjOGQzMSZs
+PTI3NiI+UmVhZCBtb3JlPC9hPjwvcD4KPGgyPkJyaWdodHF1aWxsIGxhdW5jaGVkIGEgVHJvbiBp
+bmRleGVyIHRoYXQgY3V0cyByZW9yZyBkZXRlY3Rpb24gdGltZSB0byA8L2gyPjxwIGNsYXNzPSJj
+b2wiPkJyaWdodHF1aWxsIGxhdW5jaGVkIGEgVHJvbiBpbmRleGVyIHRoYXQgY3V0cyByZW9yZyBk
+ZXRlY3Rpb24gdGltZSB0byA0OSBzZWNvbmRzLiBUaGUgaW5kZXhlciBleHBvc2VzIGEgd2ViaG9v
+ayBmb3IgY29uZmlybWVkIGRlcG9zaXRzIGFuZCBhIHNlcGFyYXRlIG9uZSBmb3IgcmV2ZXJzYWxz
+LiA8YSBocmVmPSJodHRwczovL2NoYWluYnJpZWYuZXhhbXBsZS9yP3U9NmI2YWM4MWM4ZDMxJmw9
+NzQ3Ij5SZWFkIG1vcmU8L2E+PC9wPgo8cD5XZSByZWFkIGV2ZXJ5IHJlcGx5LCBldmVuIHRoZSBh
+bmdyeSBvbmVzLjwvcD4KPGltZyBzcmM9Imh0dHBzOi8vY2hhaW5icmllZi5leGFtcGxlL29wZW4u
+Z2lmP3U9NmI2YWM4MWM4ZDMxIiB3aWR0aD0iMSIgaGVpZ2h0PSIxIiBhbHQ9IiIgc3R5bGU9ImRp
+c3BsYXk6bm9uZSI+CjxpbWcgc3JjPSJodHRwczovL3B4Lm1haWx0cmFjay5leGFtcGxlL3QvNmI2
+YWM4MWM4ZDMxLnBuZyIgd2lkdGg9IjEiIGhlaWdodD0iMSI+Cjx0YWJsZSBjbGFzcz0iZm9vdGVy
+Ij48dHI+PHRkPjxhIGhyZWY9Imh0dHBzOi8vY2hhaW5icmllZi5leGFtcGxlL3Vuc3Vic2NyaWJl
+P3U9NmI2YWM4MWM4ZDMxIj5VbnN1YnNjcmliZTwvYT4gwrcgPGEgaHJlZj0iaHR0cHM6Ly9jaGFp
+bmJyaWVmLmV4YW1wbGUvcHJlZnMiPk1hbmFnZSBwcmVmZXJlbmNlczwvYT48YnI+Q2hhaW4gQnJp
+ZWYgTWVkaWEgTExDLCA1NDggTWFya2V0IFN0LCBTYW4gRnJhbmNpc2NvLCBDQSA5NDEwNC4gWW91
+IGNhbiBjYW5jZWwgeW91ciBzdWJzY3JpcHRpb24gYXQgYW55IHRpbWUuPC90ZD48L3RyPjwvdGFi
+bGU+CjwvYm9keT48L2h0bWw+
+
+--==b6b6ac81c8d31==--

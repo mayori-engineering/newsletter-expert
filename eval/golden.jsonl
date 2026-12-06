@@ -1,0 +1,105 @@
+{"question": "How much did Eltrix raise and who led the round?", "message_id": "<06671c80317f.1@aidaily.example>", "newsletter": "AI Daily", "date": "2026-01-05", "expect": "27M"}
+{"question": "How much was drained in the Rivenhold bridge exploit?", "message_id": "<efc8b3aa7efe.2@chainbrief.example>", "newsletter": "Chain Brief", "date": "2026-01-06", "expect": "18M"}
+{"question": "What did Umbrel Ops credit for its zero-downtime queue migration?", "message_id": "<e9a181f76d1c.3@cnweekly.example>", "newsletter": "Cloud Native Weekly", "date": "2026-01-07", "expect": "idempotent"}
+{"question": "Where did Wyncrest get its payments license?", "message_id": "<3ae88dcdcd03.4@ledgerlines.example>", "newsletter": "Ledger Lines", "date": "2026-01-08", "expect": "Toronto"}
+{"question": "What does the Vitu-9 CLI do?", "message_id": "<61042a25a888.5@devloop.example>", "newsletter": "The Dev Loop", "date": "2026-01-09", "expect": "Jira"}
+{"question": "What does the HNL evaluation suite measure?", "message_id": "<655243ff5011.6@aidaily.example>", "newsletter": "AI Daily", "date": "2026-01-12", "expect": "faithfulness"}
+{"question": "How fast is reorg detection in the Yarrowbit Ethereum indexer?", "message_id": "<6c6fa2607723.7@chainbrief.example>", "newsletter": "Chain Brief", "date": "2026-01-13", "expect": "4 seconds"}
+{"question": "What did Dunemark credit for its zero-downtime queue migration?", "message_id": "<8268a43825b5.8@cnweekly.example>", "newsletter": "Cloud Native Weekly", "date": "2026-01-14", "expect": "idempotent"}
+{"question": "Where did Halcyra get its payments license?", "message_id": "<55ce9e87e04c.9@ledgerlines.example>", "newsletter": "Ledger Lines", "date": "2026-01-15", "expect": "Toronto"}
+{"question": "What does the Vane-6 CLI do?", "message_id": "<3f4bc074718e.10@devloop.example>", "newsletter": "The Dev Loop", "date": "2026-01-16", "expect": "Jira"}
+{"question": "How much did Kestrova raise and who led the round?", "message_id": "<42990cdf742b.11@aidaily.example>", "newsletter": "AI Daily", "date": "2026-01-19", "expect": "8M"}
+{"question": "How fast is reorg detection in the Orbisant Base indexer?", "message_id": "<272ab5122df8.12@chainbrief.example>", "newsletter": "Chain Brief", "date": "2026-01-20", "expect": "15 seconds"}
+{"question": "What cost reduction did Xandro see from topology-aware autoscaling?", "message_id": "<c31ef36cb62b.13@cnweekly.example>", "newsletter": "Cloud Native Weekly", "date": "2026-01-21", "expect": "25%"}
+{"question": "How often must issuers attest reserves under the DSLP framework?", "message_id": "<3bc1aff8754d.14@ledgerlines.example>", "newsletter": "Ledger Lines", "date": "2026-01-22", "expect": "34 days"}
+{"question": "What did the Nexquill survey find about teams with written RFCs?", "message_id": "<1dad52c21221.15@devloop.example>", "newsletter": "The Dev Loop", "date": "2026-01-23", "expect": "39%"}
+{"question": "How much did Glimmera raise and who led the round?", "message_id": "<c34b8d4a75b8.16@aidaily.example>", "newsletter": "AI Daily", "date": "2026-01-26", "expect": "125M"}
+{"question": "How much was drained in the Fennwick bridge exploit?", "message_id": "<697c87fa841a.17@chainbrief.example>", "newsletter": "Chain Brief", "date": "2026-01-27", "expect": "63M"}
+{"question": "What cost reduction did Zephira see from topology-aware autoscaling?", "message_id": "<6a5ebf5ae7e6.18@cnweekly.example>", "newsletter": "Cloud Native Weekly", "date": "2026-01-28", "expect": "59%"}
+{"question": "How much did settlement breaks fall after Dunemark rebuilt its ledger?", "message_id": "<0b9b23c86d30.19@ledgerlines.example>", "newsletter": "Ledger Lines", "date": "2026-01-29", "expect": "56%"}
+{"question": "What change failure rate did Kestrova report after trunk-based development?", "message_id": "<d46e11906f50.20@devloop.example>", "newsletter": "The Dev Loop", "date": "2026-01-30", "expect": "31%"}
+{"question": "What does the MKNE evaluation suite measure?", "message_id": "<6e219afd4015.21@aidaily.example>", "newsletter": "AI Daily", "date": "2026-02-02", "expect": "faithfulness"}
+{"question": "What did proposal AFEZ-6 change on Base?", "message_id": "<d86a59a1120e.22@chainbrief.example>", "newsletter": "Chain Brief", "date": "2026-02-03", "expect": "27%"}
+{"question": "What cost reduction did Jentaro see from topology-aware autoscaling?", "message_id": "<4d29345512f7.23@cnweekly.example>", "newsletter": "Cloud Native Weekly", "date": "2026-02-04", "expect": "18%"}
+{"question": "Where did Quintara get its payments license?", "message_id": "<554338b8f24e.24@ledgerlines.example>", "newsletter": "Ledger Lines", "date": "2026-02-05", "expect": "Singapore"}
+{"question": "What did the Orbisant survey find about teams with written RFCs?", "message_id": "<fa34dd3f7d7e.25@devloop.example>", "newsletter": "The Dev Loop", "date": "2026-02-06", "expect": "29%"}
+{"question": "What does the GMT evaluation suite measure?", "message_id": "<6457a981b098.26@aidaily.example>", "newsletter": "AI Daily", "date": "2026-02-09", "expect": "faithfulness"}
+{"question": "What did proposal KBT-37 change on Tron?", "message_id": "<88b43be79df4.27@chainbrief.example>", "newsletter": "Chain Brief", "date": "2026-02-10", "expect": "22%"}
+{"question": "What did Zephira credit for its zero-downtime queue migration?", "message_id": "<519507374c86.28@cnweekly.example>", "newsletter": "Cloud Native Weekly", "date": "2026-02-11", "expect": "idempotent"}
+{"question": "How often must issuers attest reserves under the ANCN framework?", "message_id": "<5a529d642932.29@ledgerlines.example>", "newsletter": "Ledger Lines", "date": "2026-02-12", "expect": "48 days"}
+{"question": "What did the Zephira survey find about teams with written RFCs?", "message_id": "<2fd3f945f2fd.30@devloop.example>", "newsletter": "The Dev Loop", "date": "2026-02-13", "expect": "66%"}
+{"question": "What does the NCXX evaluation suite measure?", "message_id": "<c6644303cbc1.31@aidaily.example>", "newsletter": "AI Daily", "date": "2026-02-16", "expect": "faithfulness"}
+{"question": "How fast is reorg detection in the Corvane Solana indexer?", "message_id": "<ef4a5299e505.32@chainbrief.example>", "newsletter": "Chain Brief", "date": "2026-02-17", "expect": "7 seconds"}
+{"question": "What cost reduction did Sablecrest see from topology-aware autoscaling?", "message_id": "<9d89dd39d793.33@cnweekly.example>", "newsletter": "Cloud Native Weekly", "date": "2026-02-18", "expect": "45%"}
+{"question": "How often must issuers attest reserves under the ANMD framework?", "message_id": "<262074fd33d1.34@ledgerlines.example>", "newsletter": "Ledger Lines", "date": "2026-02-19", "expect": "39 days"}
+{"question": "What did the Glimmera survey find about teams with written RFCs?", "message_id": "<ad055ab28d4a.35@devloop.example>", "newsletter": "The Dev Loop", "date": "2026-02-20", "expect": "57%"}
+{"question": "What context window does Cete-2 have?", "message_id": "<a5594910fade.36@aidaily.example>", "newsletter": "AI Daily", "date": "2026-02-23", "expect": "512K"}
+{"question": "What did proposal MLZZ-18 change on Solana?", "message_id": "<6d7dd3b59af7.37@chainbrief.example>", "newsletter": "Chain Brief", "date": "2026-02-24", "expect": "55%"}
+{"question": "What cost reduction did Quintara see from topology-aware autoscaling?", "message_id": "<1dc1711c7673.38@cnweekly.example>", "newsletter": "Cloud Native Weekly", "date": "2026-02-25", "expect": "63%"}
+{"question": "How often must issuers attest reserves under the BNPV framework?", "message_id": "<93d551a3ac26.39@ledgerlines.example>", "newsletter": "Ledger Lines", "date": "2026-02-26", "expect": "46 days"}
+{"question": "What change failure rate did Xandro report after trunk-based development?", "message_id": "<e8b3f4ff3f3a.40@devloop.example>", "newsletter": "The Dev Loop", "date": "2026-02-27", "expect": "72%"}
+{"question": "What context window does Boge-3 have?", "message_id": "<0f09f50d7a37.41@aidaily.example>", "newsletter": "AI Daily", "date": "2026-03-02", "expect": "128K"}
+{"question": "What did proposal AGZE-6 change on Base?", "message_id": "<6f14d867888b.42@chainbrief.example>", "newsletter": "Chain Brief", "date": "2026-03-03", "expect": "47%"}
+{"question": "What cost reduction did Moravent see from topology-aware autoscaling?", "message_id": "<5c565111d31d.43@cnweekly.example>", "newsletter": "Cloud Native Weekly", "date": "2026-03-04", "expect": "17%"}
+{"question": "How much did settlement breaks fall after Tavrin rebuilt its ledger?", "message_id": "<982af966d59f.44@ledgerlines.example>", "newsletter": "Ledger Lines", "date": "2026-03-05", "expect": "34%"}
+{"question": "What does the Dali-4 CLI do?", "message_id": "<ec6a81b15db9.45@devloop.example>", "newsletter": "The Dev Loop", "date": "2026-03-06", "expect": "Jira"}
+{"question": "What does the PZDN evaluation suite measure?", "message_id": "<34ae36fce0ac.46@aidaily.example>", "newsletter": "AI Daily", "date": "2026-03-09", "expect": "faithfulness"}
+{"question": "What did proposal ZDK-54 change on Arbitrum?", "message_id": "<6a667de1bf5d.47@chainbrief.example>", "newsletter": "Chain Brief", "date": "2026-03-10", "expect": "55%"}
+{"question": "What did Quintara credit for its zero-downtime queue migration?", "message_id": "<93f38c1c8b05.48@cnweekly.example>", "newsletter": "Cloud Native Weekly", "date": "2026-03-11", "expect": "idempotent"}
+{"question": "Where did Umbrel Ops get its payments license?", "message_id": "<ca8450834fef.49@ledgerlines.example>", "newsletter": "Ledger Lines", "date": "2026-03-12", "expect": "Seoul"}
+{"question": "What did the Wyncrest survey find about teams with written RFCs?", "message_id": "<a0ea495743a2.50@devloop.example>", "newsletter": "The Dev Loop", "date": "2026-03-13", "expect": "40%"}
+{"question": "What does the HMHR evaluation suite measure?", "message_id": "<92ebe4eec67c.51@aidaily.example>", "newsletter": "AI Daily", "date": "2026-03-16", "expect": "faithfulness"}
+{"question": "How fast is reorg detection in the Brightquill Arbitrum indexer?", "message_id": "<34871a9c672a.52@chainbrief.example>", "newsletter": "Chain Brief", "date": "2026-03-17", "expect": "5 seconds"}
+{"question": "What throughput did Bako-4 handle?", "message_id": "<d2dc32b8d8aa.53@cnweekly.example>", "newsletter": "Cloud Native Weekly", "date": "2026-03-18", "expect": "3K"}
+{"question": "How often must issuers attest reserves under the MFCM framework?", "message_id": "<ba942d7e4a45.54@ledgerlines.example>", "newsletter": "Ledger Lines", "date": "2026-03-19", "expect": "2 days"}
+{"question": "What change failure rate did Arvexa report after trunk-based development?", "message_id": "<738729a3db6d.55@devloop.example>", "newsletter": "The Dev Loop", "date": "2026-03-20", "expect": "64%"}
+{"question": "What does the CXPF evaluation suite measure?", "message_id": "<4b67166ecfe3.56@aidaily.example>", "newsletter": "AI Daily", "date": "2026-03-23", "expect": "faithfulness"}
+{"question": "What did proposal FKP-41 change on Ethereum?", "message_id": "<6b6ac81c8d31.57@chainbrief.example>", "newsletter": "Chain Brief", "date": "2026-03-24", "expect": "60%"}
+{"question": "What throughput did Zura-4 handle?", "message_id": "<16dba543148e.58@cnweekly.example>", "newsletter": "Cloud Native Weekly", "date": "2026-03-25", "expect": "4K"}
+{"question": "How much did settlement breaks fall after Fennwick rebuilt its ledger?", "message_id": "<48fa1723ecdb.59@ledgerlines.example>", "newsletter": "Ledger Lines", "date": "2026-03-26", "expect": "48%"}
+{"question": "What does the Cuki-5 CLI do?", "message_id": "<ff5a7f53d344.60@devloop.example>", "newsletter": "The Dev Loop", "date": "2026-03-27", "expect": "Jira"}
+{"question": "What does the AZV evaluation suite measure?", "message_id": "<ba5374b79620.61@aidaily.example>", "newsletter": "AI Daily", "date": "2026-03-30", "expect": "faithfulness"}
+{"question": "How much was drained in the Glimmera bridge exploit?", "message_id": "<290e4b9c22f4.62@chainbrief.example>", "newsletter": "Chain Brief", "date": "2026-03-31", "expect": "150M"}
+{"question": "What cost reduction did Fennwick see from topology-aware autoscaling?", "message_id": "<e0e344afecb7.63@cnweekly.example>", "newsletter": "Cloud Native Weekly", "date": "2026-04-01", "expect": "70%"}
+{"question": "Where did Corvane get its payments license?", "message_id": "<f85b54b58635.64@ledgerlines.example>", "newsletter": "Ledger Lines", "date": "2026-04-02", "expect": "Bogota"}
+{"question": "What change failure rate did Veltrix report after trunk-based development?", "message_id": "<2c74941c23fa.65@devloop.example>", "newsletter": "The Dev Loop", "date": "2026-04-03", "expect": "49%"}
+{"question": "How much did Brightquill raise and who led the round?", "message_id": "<ab3f1d5e6aee.66@aidaily.example>", "newsletter": "AI Daily", "date": "2026-04-06", "expect": "136M"}
+{"question": "What did proposal XLEL-2 change on Tron?", "message_id": "<80b9ed94898b.67@chainbrief.example>", "newsletter": "Chain Brief", "date": "2026-04-07", "expect": "27%"}
+{"question": "What cost reduction did Ivorline see from topology-aware autoscaling?", "message_id": "<a509761579e7.68@cnweekly.example>", "newsletter": "Cloud Native Weekly", "date": "2026-04-08", "expect": "48%"}
+{"question": "How much did settlement breaks fall after Moravent rebuilt its ledger?", "message_id": "<e4dc8b20ce3e.69@ledgerlines.example>", "newsletter": "Ledger Lines", "date": "2026-04-09", "expect": "27%"}
+{"question": "What did the Pellucid Labs survey find about teams with written RFCs?", "message_id": "<9aade31db345.70@devloop.example>", "newsletter": "The Dev Loop", "date": "2026-04-10", "expect": "30%"}
+{"question": "How much did Moravent raise and who led the round?", "message_id": "<af82b9644e4f.71@aidaily.example>", "newsletter": "AI Daily", "date": "2026-04-13", "expect": "159M"}
+{"question": "How much was drained in the Zephira bridge exploit?", "message_id": "<3425c145d6ba.72@chainbrief.example>", "newsletter": "Chain Brief", "date": "2026-04-14", "expect": "157M"}
+{"question": "What throughput did Mosu-9 handle?", "message_id": "<80cf1287e313.73@cnweekly.example>", "newsletter": "Cloud Native Weekly", "date": "2026-04-15", "expect": "45K"}
+{"question": "How much did settlement breaks fall after Corvane rebuilt its ledger?", "message_id": "<2ae6de46222e.74@ledgerlines.example>", "newsletter": "Ledger Lines", "date": "2026-04-16", "expect": "32%"}
+{"question": "What did the Umbrel Ops survey find about teams with written RFCs?", "message_id": "<229671e15b9f.75@devloop.example>", "newsletter": "The Dev Loop", "date": "2026-04-17", "expect": "26%"}
+{"question": "How much did Yarrowbit raise and who led the round?", "message_id": "<d76fe54c8739.76@aidaily.example>", "newsletter": "AI Daily", "date": "2026-04-20", "expect": "28M"}
+{"question": "How much was drained in the Veltrix bridge exploit?", "message_id": "<58e9c1b6edd4.77@chainbrief.example>", "newsletter": "Chain Brief", "date": "2026-04-21", "expect": "108M"}
+{"question": "What did Lumivo credit for its zero-downtime queue migration?", "message_id": "<a82986b4852c.78@cnweekly.example>", "newsletter": "Cloud Native Weekly", "date": "2026-04-22", "expect": "idempotent"}
+{"question": "Where did Nexquill get its payments license?", "message_id": "<9375ec94503e.79@ledgerlines.example>", "newsletter": "Ledger Lines", "date": "2026-04-23", "expect": "Bogota"}
+{"question": "What change failure rate did Sablecrest report after trunk-based development?", "message_id": "<9f7f7ba79d05.80@devloop.example>", "newsletter": "The Dev Loop", "date": "2026-04-24", "expect": "58%"}
+{"question": "What does the LVE evaluation suite measure?", "message_id": "<ad91f5ea4128.81@aidaily.example>", "newsletter": "AI Daily", "date": "2026-04-27", "expect": "faithfulness"}
+{"question": "How fast is reorg detection in the Yarrowbit Solana indexer?", "message_id": "<317929ede760.82@chainbrief.example>", "newsletter": "Chain Brief", "date": "2026-04-28", "expect": "40 seconds"}
+{"question": "What throughput did Vafe-4 handle?", "message_id": "<2a9e761ad914.83@cnweekly.example>", "newsletter": "Cloud Native Weekly", "date": "2026-04-29", "expect": "22K"}
+{"question": "How often must issuers attest reserves under the HLG framework?", "message_id": "<92451bfb3b3d.84@ledgerlines.example>", "newsletter": "Ledger Lines", "date": "2026-04-30", "expect": "9 days"}
+{"question": "What does the Poni-4 CLI do?", "message_id": "<8188719b2dd6.85@devloop.example>", "newsletter": "The Dev Loop", "date": "2026-05-01", "expect": "Jira"}
+{"question": "What context window does Sepi-9 have?", "message_id": "<f28b3b504fda.86@aidaily.example>", "newsletter": "AI Daily", "date": "2026-05-04", "expect": "512K"}
+{"question": "How much was drained in the Nexquill bridge exploit?", "message_id": "<faeec8c8ccf9.87@chainbrief.example>", "newsletter": "Chain Brief", "date": "2026-05-05", "expect": "19M"}
+{"question": "What throughput did Zemo-7 handle?", "message_id": "<39ca5af56a23.88@cnweekly.example>", "newsletter": "Cloud Native Weekly", "date": "2026-05-06", "expect": "35K"}
+{"question": "Where did Lumivo get its payments license?", "message_id": "<453455c06c8e.89@ledgerlines.example>", "newsletter": "Ledger Lines", "date": "2026-05-07", "expect": "Austin"}
+{"question": "What did the Tavrin survey find about teams with written RFCs?", "message_id": "<530166ea0949.90@devloop.example>", "newsletter": "The Dev Loop", "date": "2026-05-08", "expect": "35%"}
+{"question": "What context window does Riki-4 have?", "message_id": "<63282d9563ed.91@aidaily.example>", "newsletter": "AI Daily", "date": "2026-05-11", "expect": "64K"}
+{"question": "How much was drained in the Arvexa bridge exploit?", "message_id": "<4bb85bc07988.92@chainbrief.example>", "newsletter": "Chain Brief", "date": "2026-05-12", "expect": "39M"}
+{"question": "What did Nexquill credit for its zero-downtime queue migration?", "message_id": "<55bdfb334e61.93@cnweekly.example>", "newsletter": "Cloud Native Weekly", "date": "2026-05-13", "expect": "idempotent"}
+{"question": "Where did Eltrix get its payments license?", "message_id": "<17ac5b7e24ca.94@ledgerlines.example>", "newsletter": "Ledger Lines", "date": "2026-05-14", "expect": "Berlin"}
+{"question": "What change failure rate did Dunemark report after trunk-based development?", "message_id": "<ebc0571ec230.95@devloop.example>", "newsletter": "The Dev Loop", "date": "2026-05-15", "expect": "53%"}
+{"question": "What context window does Hofe-7 have?", "message_id": "<b9b0f93c8859.96@aidaily.example>", "newsletter": "AI Daily", "date": "2026-05-18", "expect": "512K"}
+{"question": "What did proposal PDH-48 change on Base?", "message_id": "<ffac0345eeda.97@chainbrief.example>", "newsletter": "Chain Brief", "date": "2026-05-19", "expect": "72%"}
+{"question": "What throughput did Fiha-7 handle?", "message_id": "<3c103f63a065.98@cnweekly.example>", "newsletter": "Cloud Native Weekly", "date": "2026-05-20", "expect": "26K"}
+{"question": "Where did Arvexa get its payments license?", "message_id": "<3d0d67e6d49a.99@ledgerlines.example>", "newsletter": "Ledger Lines", "date": "2026-05-21", "expect": "Singapore"}
+{"question": "What does the Kefe-5 CLI do?", "message_id": "<c5ef1f4d88ce.100@devloop.example>", "newsletter": "The Dev Loop", "date": "2026-05-22", "expect": "Jira"}
+{"question": "What was the closing price of Bitcoin on March 3, 2026?", "message_id": null, "newsletter": null, "date": null, "expect": "Information not found"}
+{"question": "Who won the 2026 World Cup final?", "message_id": null, "newsletter": null, "date": null, "expect": "Information not found"}
+{"question": "What is the recipe for the AI Daily team's sourdough bread?", "message_id": null, "newsletter": null, "date": null, "expect": "Information not found"}
+{"question": "How do I cancel my gym membership?", "message_id": null, "newsletter": null, "date": null, "expect": "Information not found"}
+{"question": "What salary does Arvexa pay senior engineers?", "message_id": null, "newsletter": null, "date": null, "expect": "Information not found"}

@@ -1,0 +1,62 @@
+From: "The Dev Loop" <digest@devloop.example>
+To: miguel@example.com
+Subject: =?utf-8?q?The_Dev_Loop_=23104=3A_A_survey_of_35_engineering_teams_by_Orbisan?=
+ =?utf-8?q?t_fou?=
+Date: 06 Feb 2026 08:22:00 -0800
+Message-ID: <fa34dd3f7d7e.25@devloop.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://devloop.example/unsubscribe?u=fa34dd3f7d7e>
+Content-Type: multipart/alternative; boundary="==bfa34dd3f7d7e=="
+
+--==bfa34dd3f7d7e==
+Content-Type: text/plain; charset=utf-8
+
+The Dev Loop - Issue 104
+
+## A survey of 35 engineering teams by Orbisant found that teams with wri
+A survey of 35 engineering teams by Orbisant found that teams with written RFCs shipped 29% fewer rollbacks. The full report covers review latency and on-call load.
+Read more: https://devloop.example/r?u=fa34dd3f7d7e
+
+## Tomasz Wiel released Riso-7, a CLI that turns architecture decision re
+Tomasz Wiel released Riso-7, a CLI that turns architecture decision records into Jira epics. It reached 44K GitHub stars in its first month.
+Read more: https://devloop.example/r?u=fa34dd3f7d7e
+
+We read every reply, even the angry ones.
+--
+You are receiving this email because you subscribed to The Dev Loop.
+Unsubscribe: https://devloop.example/unsubscribe?u=fa34dd3f7d7e | Manage preferences: https://devloop.example/prefs?u=fa34dd3f7d7e
+To cancel your subscription at any time, click unsubscribe. The Dev Loop Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==bfa34dd3f7d7e==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>The Dev Loop</h1></div>
+<p style=3D"display:none">Preview: A survey of 35 engineering teams by Orbi=
+sant found that teams with wri</p>
+<h2>A survey of 35 engineering teams by Orbisant found that teams with wri<=
+/h2><p class=3D"col">A survey of 35 engineering teams by Orbisant found tha=
+t teams with written RFCs shipped 29% fewer rollbacks. The full report cove=
+rs review latency and on-call load. <a href=3D"https://devloop.example/r?u=
+=3Dfa34dd3f7d7e&l=3D318">Read more</a></p>
+<h2>Tomasz Wiel released Riso-7, a CLI that turns architecture decision re<=
+/h2><p class=3D"col">Tomasz Wiel released Riso-7, a CLI that turns architec=
+ture decision records into Jira epics. It reached 44K GitHub stars in its f=
+irst month. <a href=3D"https://devloop.example/r?u=3Dfa34dd3f7d7e&l=3D991">=
+Read more</a></p>
+<p>Quick housekeeping: we moved our send time to 7am Pacific.</p>
+<img src=3D"https://devloop.example/open.gif?u=3Dfa34dd3f7d7e" width=3D"1" =
+height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/fa34dd3f7d7e.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://devloop.example/unsubscr=
+ibe?u=3Dfa34dd3f7d7e">Unsubscribe</a> =C2=B7 <a href=3D"https://devloop.exa=
+mple/prefs">Manage preferences</a><br>The Dev Loop Media LLC, 548 Market St=
+, San Francisco, CA 94104. You can cancel your subscription at any time.</t=
+d></tr></table>
+</body></html>
+--==bfa34dd3f7d7e==--

@@ -1,0 +1,38 @@
+From: "The Dev Loop" <digest@devloop.example>
+To: miguel@example.com
+Subject: =?utf-8?q?The_Dev_Loop_=23107=3A_Xandro_published_DORA_numbers_after_adoptin?=
+ =?utf-8?q?g_tru?=
+Date: Fri, 27 Feb 2026 07:38:00 -0800
+Message-ID: <e8b3f4ff3f3a.40@devloop.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://devloop.example/unsubscribe?u=e8b3f4ff3f3a>
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>The Dev Loop</h1></div>
+<p style=3D"display:none">Preview: Xandro published DORA numbers after adop=
+ting trunk-based development: </p>
+<h2>Xandro published DORA numbers after adopting trunk-based development: <=
+/h2><p class=3D"col">Xandro published DORA numbers after adopting trunk-bas=
+ed development: deploy frequency rose to 34 per day and change failure rate=
+ fell to 72%. <a href=3D"https://devloop.example/r?u=3De8b3f4ff3f3a&l=3D939=
+">Read more</a></p>
+<h2>A survey of 10 engineering teams by Jentaro found that teams with writ<=
+/h2><p class=3D"col">A survey of 10 engineering teams by Jentaro found that=
+ teams with written RFCs shipped 71% fewer rollbacks. The full report cover=
+s review latency and on-call load. <a href=3D"https://devloop.example/r?u=
+=3De8b3f4ff3f3a&l=3D911">Read more</a></p>
+<p>Quick housekeeping: we moved our send time to 7am Pacific.</p>
+<img src=3D"https://devloop.example/open.gif?u=3De8b3f4ff3f3a" width=3D"1" =
+height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/e8b3f4ff3f3a.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://devloop.example/unsubscr=
+ibe?u=3De8b3f4ff3f3a">Unsubscribe</a> =C2=B7 <a href=3D"https://devloop.exa=
+mple/prefs">Manage preferences</a><br>The Dev Loop Media LLC, 548 Market St=
+, San Francisco, CA 94104. You can cancel your subscription at any time.</t=
+d></tr></table>
+</body></html>

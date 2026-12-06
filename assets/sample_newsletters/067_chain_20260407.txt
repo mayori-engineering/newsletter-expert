@@ -1,0 +1,62 @@
+From: "Chain Brief" <news@chainbrief.example>
+To: miguel@example.com
+Subject: Chain Brief #113: Validators on Tron approved proposal XLEL-2, whi
+Date: Tue, 7 Apr 2026 07:45:00 -0800 (UTC-08:00)
+Message-ID: <80b9ed94898b.67@chainbrief.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://chainbrief.example/unsubscribe?u=80b9ed94898b>
+Content-Type: multipart/alternative; boundary="==b80b9ed94898b=="
+
+--==b80b9ed94898b==
+Content-Type: text/plain; charset=utf-8
+
+Chain Brief - Issue 113
+
+## Validators on Tron approved proposal XLEL-2, which raises the block ga
+Validators on Tron approved proposal XLEL-2, which raises the block gas limit by 27%. Lucia Ferraz argued the change mostly benefits stablecoin settlement volume.
+Read more: https://chainbrief.example/r?u=80b9ed94898b
+
+## Dunemark disclosed an exploit that drained $92M from a bridge contract
+Dunemark disclosed an exploit that drained $92M from a bridge contract. Funds were frozen within 9 hours after Diego Salvatierra coordinated with three exchanges.
+Read more: https://chainbrief.example/r?u=80b9ed94898b
+
+Quick housekeeping: we moved our send time to 7am Pacific.
+--
+You are receiving this email because you subscribed to Chain Brief.
+Unsubscribe: https://chainbrief.example/unsubscribe?u=80b9ed94898b | Manage preferences: https://chainbrief.example/prefs?u=80b9ed94898b
+To cancel your subscription at any time, click unsubscribe. Chain Brief Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==b80b9ed94898b==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>Chain Brief</h1></div>
+<p style=3D"display:none">Preview: Validators on Tron approved proposal XLE=
+L-2, which raises the block ga</p>
+<h2>Validators on Tron approved proposal XLEL-2, which raises the block ga<=
+/h2><p class=3D"col">Validators on Tron approved proposal XLEL-2, which rai=
+ses the block gas limit by 27%. Lucia Ferraz argued the change mostly benef=
+its stablecoin settlement volume. <a href=3D"https://chainbrief.example/r?u=
+=3D80b9ed94898b&l=3D819">Read more</a></p>
+<h2>Dunemark disclosed an exploit that drained $92M from a bridge contract<=
+/h2><p class=3D"col">Dunemark disclosed an exploit that drained $92M from a=
+ bridge contract. Funds were frozen within 9 hours after Diego Salvatierra =
+coordinated with three exchanges. <a href=3D"https://chainbrief.example/r?u=
+=3D80b9ed94898b&l=3D581">Read more</a></p>
+<p>Thanks for reading. Reply to this email if you have a tip for next week.=
+</p>
+<img src=3D"https://chainbrief.example/open.gif?u=3D80b9ed94898b" width=3D"=
+1" height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/80b9ed94898b.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://chainbrief.example/unsub=
+scribe?u=3D80b9ed94898b">Unsubscribe</a> =C2=B7 <a href=3D"https://chainbri=
+ef.example/prefs">Manage preferences</a><br>Chain Brief Media LLC, 548 Mark=
+et St, San Francisco, CA 94104. You can cancel your subscription at any tim=
+e.</td></tr></table>
+</body></html>
+--==b80b9ed94898b==--

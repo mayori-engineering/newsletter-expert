@@ -1,0 +1,63 @@
+From: "Chain Brief" <news@chainbrief.example>
+To: miguel@example.com
+Subject: Chain Brief #105: Validators on Tron approved proposal KBT-37, whi
+Date: Tue, 10 Feb 2026 07:57:00 -0800 (UTC-08:00)
+Message-ID: <88b43be79df4.27@chainbrief.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://chainbrief.example/unsubscribe?u=88b43be79df4>
+Content-Type: multipart/alternative; boundary="==b88b43be79df4=="
+
+--==b88b43be79df4==
+Content-Type: text/plain; charset=utf-8
+
+Chain Brief - Issue 105
+
+## Validators on Tron approved proposal KBT-37, which raises the block ga
+Validators on Tron approved proposal KBT-37, which raises the block gas limit by 22%. Amara Okafor argued the change mostly benefits stablecoin settlement volume.
+Read more: https://chainbrief.example/r?u=88b43be79df4
+
+## Wyncrest disclosed an exploit that drained $41M from a bridge contract
+Wyncrest disclosed an exploit that drained $41M from a bridge contract. Funds were frozen within 34 hours after Tomasz Wiel coordinated with three exchanges.
+Read more: https://chainbrief.example/r?u=88b43be79df4
+
+Thanks for reading. Reply to this email if you have a tip for next week.
+--
+You are receiving this email because you subscribed to Chain Brief.
+Unsubscribe: https://chainbrief.example/unsubscribe?u=88b43be79df4 | Manage preferences: https://chainbrief.example/prefs?u=88b43be79df4
+To cancel your subscription at any time, click unsubscribe. Chain Brief Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==b88b43be79df4==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: base64
+
+PGh0bWw+PGhlYWQ+PHN0eWxlPmJvZHl7Zm9udC1mYW1pbHk6SGVsdmV0aWNhLEFyaWFsO2NvbG9y
+OiMyMjJ9LmhkcntiYWNrZ3JvdW5kOiMwYjV9IEBtZWRpYSAobWF4LXdpZHRoOjYwMHB4KXsuY29s
+e3dpZHRoOjEwMCUhaW1wb3J0YW50fX08L3N0eWxlPjwvaGVhZD48Ym9keT4KPGRpdiBjbGFzcz0i
+aGRyIj48aDE+Q2hhaW4gQnJpZWY8L2gxPjwvZGl2Pgo8cCBzdHlsZT0iZGlzcGxheTpub25lIj5Q
+cmV2aWV3OiBWYWxpZGF0b3JzIG9uIFRyb24gYXBwcm92ZWQgcHJvcG9zYWwgS0JULTM3LCB3aGlj
+aCByYWlzZXMgdGhlIGJsb2NrIGdhPC9wPgo8aDI+VmFsaWRhdG9ycyBvbiBUcm9uIGFwcHJvdmVk
+IHByb3Bvc2FsIEtCVC0zNywgd2hpY2ggcmFpc2VzIHRoZSBibG9jayBnYTwvaDI+PHAgY2xhc3M9
+ImNvbCI+VmFsaWRhdG9ycyBvbiBUcm9uIGFwcHJvdmVkIHByb3Bvc2FsIEtCVC0zNywgd2hpY2gg
+cmFpc2VzIHRoZSBibG9jayBnYXMgbGltaXQgYnkgMjIlLiBBbWFyYSBPa2Fmb3IgYXJndWVkIHRo
+ZSBjaGFuZ2UgbW9zdGx5IGJlbmVmaXRzIHN0YWJsZWNvaW4gc2V0dGxlbWVudCB2b2x1bWUuIDxh
+IGhyZWY9Imh0dHBzOi8vY2hhaW5icmllZi5leGFtcGxlL3I/dT04OGI0M2JlNzlkZjQmbD0zOTYi
+PlJlYWQgbW9yZTwvYT48L3A+CjxoMj5XeW5jcmVzdCBkaXNjbG9zZWQgYW4gZXhwbG9pdCB0aGF0
+IGRyYWluZWQgJDQxTSBmcm9tIGEgYnJpZGdlIGNvbnRyYWN0PC9oMj48cCBjbGFzcz0iY29sIj5X
+eW5jcmVzdCBkaXNjbG9zZWQgYW4gZXhwbG9pdCB0aGF0IGRyYWluZWQgJDQxTSBmcm9tIGEgYnJp
+ZGdlIGNvbnRyYWN0LiBGdW5kcyB3ZXJlIGZyb3plbiB3aXRoaW4gMzQgaG91cnMgYWZ0ZXIgVG9t
+YXN6IFdpZWwgY29vcmRpbmF0ZWQgd2l0aCB0aHJlZSBleGNoYW5nZXMuIDxhIGhyZWY9Imh0dHBz
+Oi8vY2hhaW5icmllZi5leGFtcGxlL3I/dT04OGI0M2JlNzlkZjQmbD04NCI+UmVhZCBtb3JlPC9h
+PjwvcD4KPHA+V2UgcmVhZCBldmVyeSByZXBseSwgZXZlbiB0aGUgYW5ncnkgb25lcy48L3A+Cjxp
+bWcgc3JjPSJodHRwczovL2NoYWluYnJpZWYuZXhhbXBsZS9vcGVuLmdpZj91PTg4YjQzYmU3OWRm
+NCIgd2lkdGg9IjEiIGhlaWdodD0iMSIgYWx0PSIiIHN0eWxlPSJkaXNwbGF5Om5vbmUiPgo8aW1n
+IHNyYz0iaHR0cHM6Ly9weC5tYWlsdHJhY2suZXhhbXBsZS90Lzg4YjQzYmU3OWRmNC5wbmciIHdp
+ZHRoPSIxIiBoZWlnaHQ9IjEiPgo8dGFibGUgY2xhc3M9ImZvb3RlciI+PHRyPjx0ZD48YSBocmVm
+PSJodHRwczovL2NoYWluYnJpZWYuZXhhbXBsZS91bnN1YnNjcmliZT91PTg4YjQzYmU3OWRmNCI+
+VW5zdWJzY3JpYmU8L2E+IMK3IDxhIGhyZWY9Imh0dHBzOi8vY2hhaW5icmllZi5leGFtcGxlL3By
+ZWZzIj5NYW5hZ2UgcHJlZmVyZW5jZXM8L2E+PGJyPkNoYWluIEJyaWVmIE1lZGlhIExMQywgNTQ4
+IE1hcmtldCBTdCwgU2FuIEZyYW5jaXNjbywgQ0EgOTQxMDQuIFlvdSBjYW4gY2FuY2VsIHlvdXIg
+c3Vic2NyaXB0aW9uIGF0IGFueSB0aW1lLjwvdGQ+PC90cj48L3RhYmxlPgo8L2JvZHk+PC9odG1s
+Pg==
+
+--==b88b43be79df4==--

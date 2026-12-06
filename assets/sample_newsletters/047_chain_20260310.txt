@@ -1,0 +1,70 @@
+From: "Chain Brief" <news@chainbrief.example>
+To: miguel@example.com
+Subject: Chain Brief #109: Validators on Arbitrum approved proposal ZDK-54,
+Date: Tue, 10 Mar 2026 08:27:00 -0800 (UTC-08:00)
+Message-ID: <6a667de1bf5d.47@chainbrief.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://chainbrief.example/unsubscribe?u=6a667de1bf5d>
+Content-Type: multipart/alternative; boundary="==b6a667de1bf5d=="
+
+--==b6a667de1bf5d==
+Content-Type: text/plain; charset=utf-8
+
+Chain Brief - Issue 109
+
+## Validators on Arbitrum approved proposal ZDK-54, which raises the bloc
+Validators on Arbitrum approved proposal ZDK-54, which raises the block gas limit by 55%. Mei Chen argued the change mostly benefits stablecoin settlement volume.
+Read more: https://chainbrief.example/r?u=6a667de1bf5d
+
+## Eltrix disclosed an exploit that drained $86M from a bridge contract
+Eltrix disclosed an exploit that drained $86M from a bridge contract. Funds were frozen within 30 hours after Diego Salvatierra coordinated with three exchanges.
+Read more: https://chainbrief.example/r?u=6a667de1bf5d
+
+## Umbrel Ops launched a Base indexer that cuts reorg detection time to 5
+Umbrel Ops launched a Base indexer that cuts reorg detection time to 54 seconds. The indexer exposes a webhook for confirmed deposits and a separate one for reversals.
+Read more: https://chainbrief.example/r?u=6a667de1bf5d
+
+We read every reply, even the angry ones.
+--
+You are receiving this email because you subscribed to Chain Brief.
+Unsubscribe: https://chainbrief.example/unsubscribe?u=6a667de1bf5d | Manage preferences: https://chainbrief.example/prefs?u=6a667de1bf5d
+To cancel your subscription at any time, click unsubscribe. Chain Brief Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==b6a667de1bf5d==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>Chain Brief</h1></div>
+<p style=3D"display:none">Preview: Validators on Arbitrum approved proposal=
+ ZDK-54, which raises the bloc</p>
+<h2>Validators on Arbitrum approved proposal ZDK-54, which raises the bloc<=
+/h2><p class=3D"col">Validators on Arbitrum approved proposal ZDK-54, which=
+ raises the block gas limit by 55%. Mei Chen argued the change mostly benef=
+its stablecoin settlement volume. <a href=3D"https://chainbrief.example/r?u=
+=3D6a667de1bf5d&l=3D275">Read more</a></p>
+<h2>Eltrix disclosed an exploit that drained $86M from a bridge contract</h=
+2><p class=3D"col">Eltrix disclosed an exploit that drained $86M from a bri=
+dge contract. Funds were frozen within 30 hours after Diego Salvatierra coo=
+rdinated with three exchanges. <a href=3D"https://chainbrief.example/r?u=3D=
+6a667de1bf5d&l=3D331">Read more</a></p>
+<h2>Umbrel Ops launched a Base indexer that cuts reorg detection time to 5<=
+/h2><p class=3D"col">Umbrel Ops launched a Base indexer that cuts reorg det=
+ection time to 54 seconds. The indexer exposes a webhook for confirmed depo=
+sits and a separate one for reversals. <a href=3D"https://chainbrief.exampl=
+e/r?u=3D6a667de1bf5d&l=3D849">Read more</a></p>
+<p>We read every reply, even the angry ones.</p>
+<img src=3D"https://chainbrief.example/open.gif?u=3D6a667de1bf5d" width=3D"=
+1" height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/6a667de1bf5d.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://chainbrief.example/unsub=
+scribe?u=3D6a667de1bf5d">Unsubscribe</a> =C2=B7 <a href=3D"https://chainbri=
+ef.example/prefs">Manage preferences</a><br>Chain Brief Media LLC, 548 Mark=
+et St, San Francisco, CA 94104. You can cancel your subscription at any tim=
+e.</td></tr></table>
+</body></html>
+--==b6a667de1bf5d==--

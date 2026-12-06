@@ -1,0 +1,70 @@
+From: "Ledger Lines" <team@ledgerlines.example>
+To: miguel@example.com
+Subject: Ledger Lines #117: Lumivo received a payments license in Austin and
+Date: 07 May 2026 07:34:00 -0800
+Message-ID: <453455c06c8e.89@ledgerlines.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://ledgerlines.example/unsubscribe?u=453455c06c8e>
+Content-Type: multipart/alternative; boundary="==b453455c06c8e=="
+
+--==b453455c06c8e==
+Content-Type: text/plain; charset=utf-8
+
+Ledger Lines - Issue 117
+
+## Lumivo received a payments license in Austin and will offer instant pa
+Lumivo received a payments license in Austin and will offer instant payouts to 53 markets. Lucia Ferraz, its head of compliance, said KYC tiers will be enforced at the ledger level.
+Read more: https://ledgerlines.example/r?u=453455c06c8e
+
+## Arvexa rebuilt its ledger on double-entry with two-phase transfers
+Arvexa rebuilt its ledger on double-entry with two-phase transfers. Settlement breaks fell 27% and month-end close went from 49 days to one.
+Read more: https://ledgerlines.example/r?u=453455c06c8e
+
+## Regulators published the FZCD framework for stablecoin reserves
+Regulators published the FZCD framework for stablecoin reserves. Issuers must attest reserves every 33 days, and Pellucid Labs was the first to file.
+Read more: https://ledgerlines.example/r?u=453455c06c8e
+
+Thanks for reading. Reply to this email if you have a tip for next week.
+--
+You are receiving this email because you subscribed to Ledger Lines.
+Unsubscribe: https://ledgerlines.example/unsubscribe?u=453455c06c8e | Manage preferences: https://ledgerlines.example/prefs?u=453455c06c8e
+To cancel your subscription at any time, click unsubscribe. Ledger Lines Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==b453455c06c8e==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>Ledger Lines</h1></div>
+<p style=3D"display:none">Preview: Lumivo received a payments license in Au=
+stin and will offer instant pa</p>
+<h2>Lumivo received a payments license in Austin and will offer instant pa<=
+/h2><p class=3D"col">Lumivo received a payments license in Austin and will =
+offer instant payouts to 53 markets. Lucia Ferraz, its head of compliance, =
+said KYC tiers will be enforced at the ledger level. <a href=3D"https://led=
+gerlines.example/r?u=3D453455c06c8e&l=3D824">Read more</a></p>
+<h2>Arvexa rebuilt its ledger on double-entry with two-phase transfers</h2>=
+<p class=3D"col">Arvexa rebuilt its ledger on double-entry with two-phase t=
+ransfers. Settlement breaks fell 27% and month-end close went from 49 days =
+to one. <a href=3D"https://ledgerlines.example/r?u=3D453455c06c8e&l=3D208">=
+Read more</a></p>
+<h2>Regulators published the FZCD framework for stablecoin reserves</h2><p =
+class=3D"col">Regulators published the FZCD framework for stablecoin reserv=
+es. Issuers must attest reserves every 33 days, and Pellucid Labs was the f=
+irst to file. <a href=3D"https://ledgerlines.example/r?u=3D453455c06c8e&l=
+=3D437">Read more</a></p>
+<p>We read every reply, even the angry ones.</p>
+<img src=3D"https://ledgerlines.example/open.gif?u=3D453455c06c8e" width=3D=
+"1" height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/453455c06c8e.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://ledgerlines.example/unsu=
+bscribe?u=3D453455c06c8e">Unsubscribe</a> =C2=B7 <a href=3D"https://ledgerl=
+ines.example/prefs">Manage preferences</a><br>Ledger Lines Media LLC, 548 M=
+arket St, San Francisco, CA 94104. You can cancel your subscription at any =
+time.</td></tr></table>
+</body></html>
+--==b453455c06c8e==--

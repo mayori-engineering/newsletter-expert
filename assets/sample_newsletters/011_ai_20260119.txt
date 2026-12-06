@@ -1,0 +1,70 @@
+From: "AI Daily" <editor@aidaily.example>
+To: miguel@example.com
+Subject: AI Daily #102: Kestrova raised a $8M Series C led by Omar Hadda
+Date: Mon, 19 Jan 2026 07:23:00 -0800 (UTC-08:00)
+Message-ID: <42990cdf742b.11@aidaily.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://aidaily.example/unsubscribe?u=42990cdf742b>
+Content-Type: multipart/alternative; boundary="==b42990cdf742b=="
+
+--==b42990cdf742b==
+Content-Type: text/plain; charset=utf-8
+
+AI Daily - Issue 102
+
+## Kestrova raised a $8M Series C led by Omar Haddad to build retrieval t
+Kestrova raised a $8M Series C led by Omar Haddad to build retrieval tooling for regulated industries. The company plans to open an office in Lisbon by the end of the quarter.
+Read more: https://aidaily.example/r?u=42990cdf742b
+
+## Tavrin released Gego-3, an open-weight model with a 128K-token context
+Tavrin released Gego-3, an open-weight model with a 128K-token context window. The team reports 90% on their internal reasoning benchmark and says it runs on a single 24 GB GPU.
+Read more: https://aidaily.example/r?u=42990cdf742b
+
+## A new evaluation suite called VMA landed this week
+A new evaluation suite called VMA landed this week. VMA scores RAG pipelines on faithfulness, citation precision and refusal correctness without human graders. Diego Salvatierra maintains it.
+Read more: https://aidaily.example/r?u=42990cdf742b
+
+Thanks for reading. Reply to this email if you have a tip for next week.
+--
+You are receiving this email because you subscribed to AI Daily.
+Unsubscribe: https://aidaily.example/unsubscribe?u=42990cdf742b | Manage preferences: https://aidaily.example/prefs?u=42990cdf742b
+To cancel your subscription at any time, click unsubscribe. AI Daily Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==b42990cdf742b==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>AI Daily</h1></div>
+<p style=3D"display:none">Preview: Kestrova raised a $8M Series C led by Om=
+ar Haddad to build retrieval t</p>
+<h2>Kestrova raised a $8M Series C led by Omar Haddad to build retrieval t<=
+/h2><p class=3D"col">Kestrova raised a $8M Series C led by Omar Haddad to b=
+uild retrieval tooling for regulated industries. The company plans to open =
+an office in Lisbon by the end of the quarter. <a href=3D"https://aidaily.e=
+xample/r?u=3D42990cdf742b&l=3D444">Read more</a></p>
+<h2>Tavrin released Gego-3, an open-weight model with a 128K-token context<=
+/h2><p class=3D"col">Tavrin released Gego-3, an open-weight model with a 12=
+8K-token context window. The team reports 90% on their internal reasoning b=
+enchmark and says it runs on a single 24 GB GPU. <a href=3D"https://aidaily=
+.example/r?u=3D42990cdf742b&l=3D984">Read more</a></p>
+<h2>A new evaluation suite called VMA landed this week</h2><p class=3D"col"=
+>A new evaluation suite called VMA landed this week. VMA scores RAG pipelin=
+es on faithfulness, citation precision and refusal correctness without huma=
+n graders. Diego Salvatierra maintains it. <a href=3D"https://aidaily.examp=
+le/r?u=3D42990cdf742b&l=3D371">Read more</a></p>
+<p>Quick housekeeping: we moved our send time to 7am Pacific.</p>
+<img src=3D"https://aidaily.example/open.gif?u=3D42990cdf742b" width=3D"1" =
+height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/42990cdf742b.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://aidaily.example/unsubscr=
+ibe?u=3D42990cdf742b">Unsubscribe</a> =C2=B7 <a href=3D"https://aidaily.exa=
+mple/prefs">Manage preferences</a><br>AI Daily Media LLC, 548 Market St, Sa=
+n Francisco, CA 94104. You can cancel your subscription at any time.</td></=
+tr></table>
+</body></html>
+--==b42990cdf742b==--

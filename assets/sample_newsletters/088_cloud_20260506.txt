@@ -1,0 +1,37 @@
+From: "Cloud Native Weekly" <hello@cnweekly.example>
+To: miguel@example.com
+Subject: Cloud Native Weekly #117: Sablecrest open-sourced Zemo-7, an event-driven 
+Date: Wed, 06 May 2026 07:49:00 -0800
+Message-ID: <39ca5af56a23.88@cnweekly.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://cnweekly.example/unsubscribe?u=39ca5af56a23>
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>Cloud Native Weekly</h1></div>
+<p style=3D"display:none">Preview: Sablecrest open-sourced Zemo-7, an event=
+-driven sidecar that replaces </p>
+<h2>Sablecrest open-sourced Zemo-7, an event-driven sidecar that replaces <=
+/h2><p class=3D"col">Sablecrest open-sourced Zemo-7, an event-driven sideca=
+r that replaces polling with change-data-capture. Sofia Lindqvist said it h=
+andled 35K events per second in their Austin region. <a href=3D"https://cnw=
+eekly.example/r?u=3D39ca5af56a23&l=3D626">Read more</a></p>
+<h2>Kubernetes SIG SPMV shipped a proposal for topology-aware autoscaling</=
+h2><p class=3D"col">Kubernetes SIG SPMV shipped a proposal for topology-awa=
+re autoscaling. Early adopters at Pellucid Labs saw a 54% drop in cross-zon=
+e egress costs over 8 weeks. <a href=3D"https://cnweekly.example/r?u=3D39ca=
+5af56a23&l=3D941">Read more</a></p>
+<p>Quick housekeeping: we moved our send time to 7am Pacific.</p>
+<img src=3D"https://cnweekly.example/open.gif?u=3D39ca5af56a23" width=3D"1"=
+ height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/39ca5af56a23.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://cnweekly.example/unsubsc=
+ribe?u=3D39ca5af56a23">Unsubscribe</a> =C2=B7 <a href=3D"https://cnweekly.e=
+xample/prefs">Manage preferences</a><br>Cloud Native Weekly Media LLC, 548 =
+Market St, San Francisco, CA 94104. You can cancel your subscription at any=
+ time.</td></tr></table>
+</body></html>

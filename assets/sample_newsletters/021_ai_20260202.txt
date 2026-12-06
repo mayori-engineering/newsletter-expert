@@ -1,0 +1,63 @@
+From: "AI Daily" <editor@aidaily.example>
+To: miguel@example.com
+Subject: AI Daily #104: A new evaluation suite called MKNE landed this w
+Date: 02 Feb 2026 08:04:00 -0800
+Message-ID: <6e219afd4015.21@aidaily.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://aidaily.example/unsubscribe?u=6e219afd4015>
+Content-Type: multipart/alternative; boundary="==b6e219afd4015=="
+
+--==b6e219afd4015==
+Content-Type: text/plain; charset=utf-8
+
+AI Daily - Issue 104
+
+## A new evaluation suite called MKNE landed this week
+A new evaluation suite called MKNE landed this week. MKNE scores RAG pipelines on faithfulness, citation precision and refusal correctness without human graders. Tomasz Wiel maintains it.
+Read more: https://aidaily.example/r?u=6e219afd4015
+
+## Corvane released Dofi-4, an open-weight model with a 64K-token context
+Corvane released Dofi-4, an open-weight model with a 64K-token context window. The team reports 82% on their internal reasoning benchmark and says it runs on a single 24 GB GPU.
+Read more: https://aidaily.example/r?u=6e219afd4015
+
+Thanks for reading. Reply to this email if you have a tip for next week.
+--
+You are receiving this email because you subscribed to AI Daily.
+Unsubscribe: https://aidaily.example/unsubscribe?u=6e219afd4015 | Manage preferences: https://aidaily.example/prefs?u=6e219afd4015
+To cancel your subscription at any time, click unsubscribe. AI Daily Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==b6e219afd4015==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: base64
+
+PGh0bWw+PGhlYWQ+PHN0eWxlPmJvZHl7Zm9udC1mYW1pbHk6SGVsdmV0aWNhLEFyaWFsO2NvbG9y
+OiMyMjJ9LmhkcntiYWNrZ3JvdW5kOiMwYjV9IEBtZWRpYSAobWF4LXdpZHRoOjYwMHB4KXsuY29s
+e3dpZHRoOjEwMCUhaW1wb3J0YW50fX08L3N0eWxlPjwvaGVhZD48Ym9keT4KPGRpdiBjbGFzcz0i
+aGRyIj48aDE+QUkgRGFpbHk8L2gxPjwvZGl2Pgo8cCBzdHlsZT0iZGlzcGxheTpub25lIj5QcmV2
+aWV3OiBBIG5ldyBldmFsdWF0aW9uIHN1aXRlIGNhbGxlZCBNS05FIGxhbmRlZCB0aGlzIHdlZWs8
+L3A+CjxoMj5BIG5ldyBldmFsdWF0aW9uIHN1aXRlIGNhbGxlZCBNS05FIGxhbmRlZCB0aGlzIHdl
+ZWs8L2gyPjxwIGNsYXNzPSJjb2wiPkEgbmV3IGV2YWx1YXRpb24gc3VpdGUgY2FsbGVkIE1LTkUg
+bGFuZGVkIHRoaXMgd2Vlay4gTUtORSBzY29yZXMgUkFHIHBpcGVsaW5lcyBvbiBmYWl0aGZ1bG5l
+c3MsIGNpdGF0aW9uIHByZWNpc2lvbiBhbmQgcmVmdXNhbCBjb3JyZWN0bmVzcyB3aXRob3V0IGh1
+bWFuIGdyYWRlcnMuIFRvbWFzeiBXaWVsIG1haW50YWlucyBpdC4gPGEgaHJlZj0iaHR0cHM6Ly9h
+aWRhaWx5LmV4YW1wbGUvcj91PTZlMjE5YWZkNDAxNSZsPTY3MyI+UmVhZCBtb3JlPC9hPjwvcD4K
+PGgyPkNvcnZhbmUgcmVsZWFzZWQgRG9maS00LCBhbiBvcGVuLXdlaWdodCBtb2RlbCB3aXRoIGEg
+NjRLLXRva2VuIGNvbnRleHQ8L2gyPjxwIGNsYXNzPSJjb2wiPkNvcnZhbmUgcmVsZWFzZWQgRG9m
+aS00LCBhbiBvcGVuLXdlaWdodCBtb2RlbCB3aXRoIGEgNjRLLXRva2VuIGNvbnRleHQgd2luZG93
+LiBUaGUgdGVhbSByZXBvcnRzIDgyJSBvbiB0aGVpciBpbnRlcm5hbCByZWFzb25pbmcgYmVuY2ht
+YXJrIGFuZCBzYXlzIGl0IHJ1bnMgb24gYSBzaW5nbGUgMjQgR0IgR1BVLiA8YSBocmVmPSJodHRw
+czovL2FpZGFpbHkuZXhhbXBsZS9yP3U9NmUyMTlhZmQ0MDE1Jmw9NDk0Ij5SZWFkIG1vcmU8L2E+
+PC9wPgo8cD5UaGFua3MgZm9yIHJlYWRpbmcuIFJlcGx5IHRvIHRoaXMgZW1haWwgaWYgeW91IGhh
+dmUgYSB0aXAgZm9yIG5leHQgd2Vlay48L3A+CjxpbWcgc3JjPSJodHRwczovL2FpZGFpbHkuZXhh
+bXBsZS9vcGVuLmdpZj91PTZlMjE5YWZkNDAxNSIgd2lkdGg9IjEiIGhlaWdodD0iMSIgYWx0PSIi
+IHN0eWxlPSJkaXNwbGF5Om5vbmUiPgo8aW1nIHNyYz0iaHR0cHM6Ly9weC5tYWlsdHJhY2suZXhh
+bXBsZS90LzZlMjE5YWZkNDAxNS5wbmciIHdpZHRoPSIxIiBoZWlnaHQ9IjEiPgo8dGFibGUgY2xh
+c3M9ImZvb3RlciI+PHRyPjx0ZD48YSBocmVmPSJodHRwczovL2FpZGFpbHkuZXhhbXBsZS91bnN1
+YnNjcmliZT91PTZlMjE5YWZkNDAxNSI+VW5zdWJzY3JpYmU8L2E+IMK3IDxhIGhyZWY9Imh0dHBz
+Oi8vYWlkYWlseS5leGFtcGxlL3ByZWZzIj5NYW5hZ2UgcHJlZmVyZW5jZXM8L2E+PGJyPkFJIERh
+aWx5IE1lZGlhIExMQywgNTQ4IE1hcmtldCBTdCwgU2FuIEZyYW5jaXNjbywgQ0EgOTQxMDQuIFlv
+dSBjYW4gY2FuY2VsIHlvdXIgc3Vic2NyaXB0aW9uIGF0IGFueSB0aW1lLjwvdGQ+PC90cj48L3Rh
+YmxlPgo8L2JvZHk+PC9odG1sPg==
+
+--==b6e219afd4015==--

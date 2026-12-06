@@ -1,0 +1,73 @@
+From: "Chain Brief" <news@chainbrief.example>
+To: miguel@example.com
+Subject: Chain Brief #108: Validators on Base approved proposal AGZE-6, whi
+Date: Tue, 03 Mar 2026 08:03:00 GMT
+Message-ID: <6f14d867888b.42@chainbrief.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://chainbrief.example/unsubscribe?u=6f14d867888b>
+Content-Type: multipart/alternative; boundary="==b6f14d867888b=="
+
+--==b6f14d867888b==
+Content-Type: text/plain; charset=utf-8
+
+Chain Brief - Issue 108
+
+## Validators on Base approved proposal AGZE-6, which raises the block ga
+Validators on Base approved proposal AGZE-6, which raises the block gas limit by 47%. Priya Natarajan argued the change mostly benefits stablecoin settlement volume.
+Read more: https://chainbrief.example/r?u=6f14d867888b
+
+## Fennwick launched a Solana indexer that cuts reorg detection time to 2
+Fennwick launched a Solana indexer that cuts reorg detection time to 23 seconds. The indexer exposes a webhook for confirmed deposits and a separate one for reversals.
+Read more: https://chainbrief.example/r?u=6f14d867888b
+
+## Yarrowbit disclosed an exploit that drained $145M from a bridge contra
+Yarrowbit disclosed an exploit that drained $145M from a bridge contract. Funds were frozen within 19 hours after Diego Salvatierra coordinated with three exchanges.
+Read more: https://chainbrief.example/r?u=6f14d867888b
+
+We read every reply, even the angry ones.
+--
+You are receiving this email because you subscribed to Chain Brief.
+Unsubscribe: https://chainbrief.example/unsubscribe?u=6f14d867888b | Manage preferences: https://chainbrief.example/prefs?u=6f14d867888b
+To cancel your subscription at any time, click unsubscribe. Chain Brief Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==b6f14d867888b==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: base64
+
+PGh0bWw+PGhlYWQ+PHN0eWxlPmJvZHl7Zm9udC1mYW1pbHk6SGVsdmV0aWNhLEFyaWFsO2NvbG9y
+OiMyMjJ9LmhkcntiYWNrZ3JvdW5kOiMwYjV9IEBtZWRpYSAobWF4LXdpZHRoOjYwMHB4KXsuY29s
+e3dpZHRoOjEwMCUhaW1wb3J0YW50fX08L3N0eWxlPjwvaGVhZD48Ym9keT4KPGRpdiBjbGFzcz0i
+aGRyIj48aDE+Q2hhaW4gQnJpZWY8L2gxPjwvZGl2Pgo8cCBzdHlsZT0iZGlzcGxheTpub25lIj5Q
+cmV2aWV3OiBWYWxpZGF0b3JzIG9uIEJhc2UgYXBwcm92ZWQgcHJvcG9zYWwgQUdaRS02LCB3aGlj
+aCByYWlzZXMgdGhlIGJsb2NrIGdhPC9wPgo8aDI+VmFsaWRhdG9ycyBvbiBCYXNlIGFwcHJvdmVk
+IHByb3Bvc2FsIEFHWkUtNiwgd2hpY2ggcmFpc2VzIHRoZSBibG9jayBnYTwvaDI+PHAgY2xhc3M9
+ImNvbCI+VmFsaWRhdG9ycyBvbiBCYXNlIGFwcHJvdmVkIHByb3Bvc2FsIEFHWkUtNiwgd2hpY2gg
+cmFpc2VzIHRoZSBibG9jayBnYXMgbGltaXQgYnkgNDclLiBQcml5YSBOYXRhcmFqYW4gYXJndWVk
+IHRoZSBjaGFuZ2UgbW9zdGx5IGJlbmVmaXRzIHN0YWJsZWNvaW4gc2V0dGxlbWVudCB2b2x1bWUu
+IDxhIGhyZWY9Imh0dHBzOi8vY2hhaW5icmllZi5leGFtcGxlL3I/dT02ZjE0ZDg2Nzg4OGImbD03
+MjkiPlJlYWQgbW9yZTwvYT48L3A+CjxoMj5GZW5ud2ljayBsYXVuY2hlZCBhIFNvbGFuYSBpbmRl
+eGVyIHRoYXQgY3V0cyByZW9yZyBkZXRlY3Rpb24gdGltZSB0byAyPC9oMj48cCBjbGFzcz0iY29s
+Ij5GZW5ud2ljayBsYXVuY2hlZCBhIFNvbGFuYSBpbmRleGVyIHRoYXQgY3V0cyByZW9yZyBkZXRl
+Y3Rpb24gdGltZSB0byAyMyBzZWNvbmRzLiBUaGUgaW5kZXhlciBleHBvc2VzIGEgd2ViaG9vayBm
+b3IgY29uZmlybWVkIGRlcG9zaXRzIGFuZCBhIHNlcGFyYXRlIG9uZSBmb3IgcmV2ZXJzYWxzLiA8
+YSBocmVmPSJodHRwczovL2NoYWluYnJpZWYuZXhhbXBsZS9yP3U9NmYxNGQ4Njc4ODhiJmw9ODAz
+Ij5SZWFkIG1vcmU8L2E+PC9wPgo8aDI+WWFycm93Yml0IGRpc2Nsb3NlZCBhbiBleHBsb2l0IHRo
+YXQgZHJhaW5lZCAkMTQ1TSBmcm9tIGEgYnJpZGdlIGNvbnRyYTwvaDI+PHAgY2xhc3M9ImNvbCI+
+WWFycm93Yml0IGRpc2Nsb3NlZCBhbiBleHBsb2l0IHRoYXQgZHJhaW5lZCAkMTQ1TSBmcm9tIGEg
+YnJpZGdlIGNvbnRyYWN0LiBGdW5kcyB3ZXJlIGZyb3plbiB3aXRoaW4gMTkgaG91cnMgYWZ0ZXIg
+RGllZ28gU2FsdmF0aWVycmEgY29vcmRpbmF0ZWQgd2l0aCB0aHJlZSBleGNoYW5nZXMuIDxhIGhy
+ZWY9Imh0dHBzOi8vY2hhaW5icmllZi5leGFtcGxlL3I/dT02ZjE0ZDg2Nzg4OGImbD02NTAiPlJl
+YWQgbW9yZTwvYT48L3A+CjxwPlRoYW5rcyBmb3IgcmVhZGluZy4gUmVwbHkgdG8gdGhpcyBlbWFp
+bCBpZiB5b3UgaGF2ZSBhIHRpcCBmb3IgbmV4dCB3ZWVrLjwvcD4KPGltZyBzcmM9Imh0dHBzOi8v
+Y2hhaW5icmllZi5leGFtcGxlL29wZW4uZ2lmP3U9NmYxNGQ4Njc4ODhiIiB3aWR0aD0iMSIgaGVp
+Z2h0PSIxIiBhbHQ9IiIgc3R5bGU9ImRpc3BsYXk6bm9uZSI+CjxpbWcgc3JjPSJodHRwczovL3B4
+Lm1haWx0cmFjay5leGFtcGxlL3QvNmYxNGQ4Njc4ODhiLnBuZyIgd2lkdGg9IjEiIGhlaWdodD0i
+MSI+Cjx0YWJsZSBjbGFzcz0iZm9vdGVyIj48dHI+PHRkPjxhIGhyZWY9Imh0dHBzOi8vY2hhaW5i
+cmllZi5leGFtcGxlL3Vuc3Vic2NyaWJlP3U9NmYxNGQ4Njc4ODhiIj5VbnN1YnNjcmliZTwvYT4g
+wrcgPGEgaHJlZj0iaHR0cHM6Ly9jaGFpbmJyaWVmLmV4YW1wbGUvcHJlZnMiPk1hbmFnZSBwcmVm
+ZXJlbmNlczwvYT48YnI+Q2hhaW4gQnJpZWYgTWVkaWEgTExDLCA1NDggTWFya2V0IFN0LCBTYW4g
+RnJhbmNpc2NvLCBDQSA5NDEwNC4gWW91IGNhbiBjYW5jZWwgeW91ciBzdWJzY3JpcHRpb24gYXQg
+YW55IHRpbWUuPC90ZD48L3RyPjwvdGFibGU+CjwvYm9keT48L2h0bWw+
+
+--==b6f14d867888b==--

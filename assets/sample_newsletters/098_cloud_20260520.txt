@@ -1,0 +1,70 @@
+From: "Cloud Native Weekly" <hello@cnweekly.example>
+To: miguel@example.com
+Subject: Cloud Native Weekly #119: Jentaro open-sourced Fiha-7, an event-driven sid
+Date: Wed, 20 May 2026 07:31:00 GMT
+Message-ID: <3c103f63a065.98@cnweekly.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://cnweekly.example/unsubscribe?u=3c103f63a065>
+Content-Type: multipart/alternative; boundary="==b3c103f63a065=="
+
+--==b3c103f63a065==
+Content-Type: text/plain; charset=utf-8
+
+Cloud Native Weekly - Issue 119
+
+## Jentaro open-sourced Fiha-7, an event-driven sidecar that replaces pol
+Jentaro open-sourced Fiha-7, an event-driven sidecar that replaces polling with change-data-capture. Mei Chen said it handled 26K events per second in their Seoul region.
+Read more: https://cnweekly.example/r?u=3c103f63a065
+
+## Kubernetes SIG GSKX shipped a proposal for topology-aware autoscaling
+Kubernetes SIG GSKX shipped a proposal for topology-aware autoscaling. Early adopters at Nexquill saw a 64% drop in cross-zone egress costs over 56 weeks.
+Read more: https://cnweekly.example/r?u=3c103f63a065
+
+## Sablecrest moved 45% of its workloads off a managed queue onto self-ho
+Sablecrest moved 45% of its workloads off a managed queue onto self-hosted NATS. The postmortem credits idempotent consumers and a dead-letter budget for the zero-downtime cutover.
+Read more: https://cnweekly.example/r?u=3c103f63a065
+
+Quick housekeeping: we moved our send time to 7am Pacific.
+--
+You are receiving this email because you subscribed to Cloud Native Weekly.
+Unsubscribe: https://cnweekly.example/unsubscribe?u=3c103f63a065 | Manage preferences: https://cnweekly.example/prefs?u=3c103f63a065
+To cancel your subscription at any time, click unsubscribe. Cloud Native Weekly Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==b3c103f63a065==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>Cloud Native Weekly</h1></div>
+<p style=3D"display:none">Preview: Jentaro open-sourced Fiha-7, an event-dr=
+iven sidecar that replaces pol</p>
+<h2>Jentaro open-sourced Fiha-7, an event-driven sidecar that replaces pol<=
+/h2><p class=3D"col">Jentaro open-sourced Fiha-7, an event-driven sidecar t=
+hat replaces polling with change-data-capture. Mei Chen said it handled 26K=
+ events per second in their Seoul region. <a href=3D"https://cnweekly.examp=
+le/r?u=3D3c103f63a065&l=3D165">Read more</a></p>
+<h2>Kubernetes SIG GSKX shipped a proposal for topology-aware autoscaling</=
+h2><p class=3D"col">Kubernetes SIG GSKX shipped a proposal for topology-awa=
+re autoscaling. Early adopters at Nexquill saw a 64% drop in cross-zone egr=
+ess costs over 56 weeks. <a href=3D"https://cnweekly.example/r?u=3D3c103f63=
+a065&l=3D263">Read more</a></p>
+<h2>Sablecrest moved 45% of its workloads off a managed queue onto self-ho<=
+/h2><p class=3D"col">Sablecrest moved 45% of its workloads off a managed qu=
+eue onto self-hosted NATS. The postmortem credits idempotent consumers and =
+a dead-letter budget for the zero-downtime cutover. <a href=3D"https://cnwe=
+ekly.example/r?u=3D3c103f63a065&l=3D704">Read more</a></p>
+<p>Quick housekeeping: we moved our send time to 7am Pacific.</p>
+<img src=3D"https://cnweekly.example/open.gif?u=3D3c103f63a065" width=3D"1"=
+ height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/3c103f63a065.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://cnweekly.example/unsubsc=
+ribe?u=3D3c103f63a065">Unsubscribe</a> =C2=B7 <a href=3D"https://cnweekly.e=
+xample/prefs">Manage preferences</a><br>Cloud Native Weekly Media LLC, 548 =
+Market St, San Francisco, CA 94104. You can cancel your subscription at any=
+ time.</td></tr></table>
+</body></html>
+--==b3c103f63a065==--

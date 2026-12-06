@@ -1,0 +1,70 @@
+From: "AI Daily" <editor@aidaily.example>
+To: miguel@example.com
+Subject: AI Daily #100: Eltrix raised a $27M Series A led by Lucia Ferra
+Date: 05 Jan 2026 08:21:00 -0800
+Message-ID: <06671c80317f.1@aidaily.example>
+MIME-Version: 1.0
+List-Unsubscribe: <https://aidaily.example/unsubscribe?u=06671c80317f>
+Content-Type: multipart/alternative; boundary="==b06671c80317f=="
+
+--==b06671c80317f==
+Content-Type: text/plain; charset=utf-8
+
+AI Daily - Issue 100
+
+## Eltrix raised a $27M Series A led by Lucia Ferraz to build retrieval t
+Eltrix raised a $27M Series A led by Lucia Ferraz to build retrieval tooling for regulated industries. The company plans to open an office in Lisbon by the end of the quarter.
+Read more: https://aidaily.example/r?u=06671c80317f
+
+## Zephira released Beti-6, an open-weight model with a 128K-token contex
+Zephira released Beti-6, an open-weight model with a 128K-token context window. The team reports 74% on their internal reasoning benchmark and says it runs on a single 24 GB GPU.
+Read more: https://aidaily.example/r?u=06671c80317f
+
+## A new evaluation suite called HDP landed this week
+A new evaluation suite called HDP landed this week. HDP scores RAG pipelines on faithfulness, citation precision and refusal correctness without human graders. Lucia Ferraz maintains it.
+Read more: https://aidaily.example/r?u=06671c80317f
+
+Thanks for reading. Reply to this email if you have a tip for next week.
+--
+You are receiving this email because you subscribed to AI Daily.
+Unsubscribe: https://aidaily.example/unsubscribe?u=06671c80317f | Manage preferences: https://aidaily.example/prefs?u=06671c80317f
+To cancel your subscription at any time, click unsubscribe. AI Daily Media LLC, 548 Market St, San Francisco, CA 94104.
+This message may contain confidential information. If you received it in error, please delete it.
+
+--==b06671c80317f==
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><style>body{font-family:Helvetica,Arial;color:#222}.hdr{backgro=
+und:#0b5} @media (max-width:600px){.col{width:100%!important}}</style></hea=
+d><body>
+<div class=3D"hdr"><h1>AI Daily</h1></div>
+<p style=3D"display:none">Preview: Eltrix raised a $27M Series A led by Luc=
+ia Ferraz to build retrieval t</p>
+<h2>Eltrix raised a $27M Series A led by Lucia Ferraz to build retrieval t<=
+/h2><p class=3D"col">Eltrix raised a $27M Series A led by Lucia Ferraz to b=
+uild retrieval tooling for regulated industries. The company plans to open =
+an office in Lisbon by the end of the quarter. <a href=3D"https://aidaily.e=
+xample/r?u=3D06671c80317f&l=3D380">Read more</a></p>
+<h2>Zephira released Beti-6, an open-weight model with a 128K-token contex<=
+/h2><p class=3D"col">Zephira released Beti-6, an open-weight model with a 1=
+28K-token context window. The team reports 74% on their internal reasoning =
+benchmark and says it runs on a single 24 GB GPU. <a href=3D"https://aidail=
+y.example/r?u=3D06671c80317f&l=3D364">Read more</a></p>
+<h2>A new evaluation suite called HDP landed this week</h2><p class=3D"col"=
+>A new evaluation suite called HDP landed this week. HDP scores RAG pipelin=
+es on faithfulness, citation precision and refusal correctness without huma=
+n graders. Lucia Ferraz maintains it. <a href=3D"https://aidaily.example/r?=
+u=3D06671c80317f&l=3D215">Read more</a></p>
+<p>Quick housekeeping: we moved our send time to 7am Pacific.</p>
+<img src=3D"https://aidaily.example/open.gif?u=3D06671c80317f" width=3D"1" =
+height=3D"1" alt=3D"" style=3D"display:none">
+<img src=3D"https://px.mailtrack.example/t/06671c80317f.png" width=3D"1" he=
+ight=3D"1">
+<table class=3D"footer"><tr><td><a href=3D"https://aidaily.example/unsubscr=
+ibe?u=3D06671c80317f">Unsubscribe</a> =C2=B7 <a href=3D"https://aidaily.exa=
+mple/prefs">Manage preferences</a><br>AI Daily Media LLC, 548 Market St, Sa=
+n Francisco, CA 94104. You can cancel your subscription at any time.</td></=
+tr></table>
+</body></html>
+--==b06671c80317f==--
